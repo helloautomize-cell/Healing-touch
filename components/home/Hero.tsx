@@ -62,8 +62,9 @@ export default function Hero() {
               alt={s.alt}
               fill
               sizes="(min-width: 900px) 55vw, 100vw"
+              quality={70}
               style={{ objectPosition: s.pos }}
-              {...(i === 0 ? { priority: true } : { loading: "lazy" as const })}
+              {...(i === 0 ? { priority: true, fetchPriority: "high" as const } : { loading: "lazy" as const })}
             />
             <figcaption className="sr">{s.cap}</figcaption>
           </figure>

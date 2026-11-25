@@ -20,6 +20,16 @@ export default function SiteEffects() {
     const $ = (s: string, c?: Element | Document) => (c ?? d).querySelector(s);
     const $$ = (s: string, c?: Element | Document) => Array.from((c ?? d).querySelectorAll(s));
     const clamp = (v: number, a: number, b: number) => Math.min(Math.max(v, a), b);
+    // Defer non-critical setup (DOM surgery, pointer FX) off the first-paint path.
+    const defer = (fn: () => void) => {
+      const ric = (
+        window as Window & {
+          requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number;
+        }
+      ).requestIdleCallback;
+      if (ric) ric(fn, { timeout: 1500 });
+      else setTimeout(fn, 150);
+    };
 
     /* ---------- scroll loop: progress bar, header state, registered tickers ---------- */
     const prog = $("#progress");
@@ -78,8 +88,9 @@ export default function SiteEffects() {
       el.textContent = String(y);
     });
     if ("IntersectionObserver" in window && !reduce) {
-      rv.forEach((el) => {
-        if (el.getBoundingClientRect().top > innerHeight * 0.92) el.classList.add("pre");
+      const tops = rv.map((el) => el.getBoundingClientRect().top);
+      rv.forEach((el, i) => {
+        if (tops[i] > innerHeight * 0.92) el.classList.add("pre");
       });
       const io = new IntersectionObserver(
         (es) => {
@@ -106,8 +117,9 @@ export default function SiteEffects() {
     const px = $$("[data-parallax]");
     if (px.length && !reduce) {
       tickers.push(() => {
-        px.forEach((el) => {
-          const r = el.parentElement!.getBoundingClientRect();
+        const rects = px.map((el) => el.parentElement!.getBoundingClientRect());
+        px.forEach((el, i) => {
+          const r = rects[i];
           if (r.bottom < 0 || r.top > innerHeight) return;
           const s = +(el.getAttribute("data-parallax") || 0.12);
           const c = r.top + r.height / 2 - innerHeight / 2;
@@ -117,7 +129,7 @@ export default function SiteEffects() {
     }
 
     /* ---------- scroll-lit words ---------- */
-    $$(".scrub").forEach((p) => {
+    defer(() => $$(".scrub").forEach((p) => {
       if (reduce) return;
       const walker = d.createTreeWalker(p, NodeFilter.SHOW_TEXT);
       const nodes: Text[] = [];
@@ -146,7 +158,7 @@ export default function SiteEffects() {
         const lit = Math.round(pr * ws.length);
         ws.forEach((w, i) => w.classList.toggle("lit", i < lit));
       });
-    });
+    }));
 
     /* ---------- stacking cards ---------- */
     $$(".stack").forEach((st) => {
@@ -157,15 +169,15 @@ export default function SiteEffects() {
           cards.forEach((c) => (c.style.transform = ""));
           return;
         }
+        const rects = cards.map((c) => c.getBoundingClientRect());
+        const tops = cards.map((c) => parseFloat(getComputedStyle(c).top) || 100);
         cards.forEach((c, i) => {
-          const next = cards[i + 1];
-          if (!next) {
+          const r = rects[i + 1];
+          if (!r) {
             c.style.transform = "";
             return;
           }
-          const r = next.getBoundingClientRect();
-          const top = parseFloat(getComputedStyle(c).top) || 100;
-          const p = clamp(1 - (r.top - top) / innerHeight, 0, 1);
+          const p = clamp(1 - (r.top - tops[i]) / innerHeight, 0, 1);
           c.style.transform = `scale(${(1 - p * 0.06).toFixed(3)})`;
           c.style.filter = `brightness(${(1 - p * 0.08).toFixed(3)})`;
         });
@@ -173,34 +185,45 @@ export default function SiteEffects() {
     });
 
     /* ---------- sideways pinned scroll ---------- */
-    $$(".hscroll").forEach((w) => {
-      const row = $(".h-row", w) as HTMLElement | null;
-      if (!row) return;
+    const hPairs = $$(".hscroll")
+      .map((w) => {
+        const row = $(".h-row", w) as HTMLElement | null;
+        return row ? ([w as HTMLElement, row] as [HTMLElement, HTMLElement]) : null;
+      })
+      .filter((p): p is [HTMLElement, HTMLElement] => !!p);
+    if (hPairs.length) {
       const size = () => {
         if (reduce || innerWidth < 900) {
-          (w as HTMLElement).style.height = "";
-          row.style.transform = "";
-          w.classList.add("off");
+          hPairs.forEach(([w, row]) => {
+            w.style.height = "";
+            row.style.transform = "";
+            w.classList.add("off");
+          });
           return;
         }
-        w.classList.remove("off");
-        (w as HTMLElement).style.height = `${row.scrollWidth - innerWidth + innerHeight + 80}px`;
+        const widths = hPairs.map(([, row]) => row.scrollWidth);
+        hPairs.forEach(([w], i) => {
+          w.classList.remove("off");
+          w.style.height = `${widths[i] - innerWidth + innerHeight + 80}px`;
+        });
       };
       size();
       addEventListener("resize", size);
-      tickers.push(() => {
-        if (w.classList.contains("off")) return;
-        const r = w.getBoundingClientRect();
-        const total = (w as HTMLElement).offsetHeight - innerHeight;
-        const p = clamp(-r.top / total, 0, 1);
-        row.style.transform = `translate3d(${(-p * (row.scrollWidth - innerWidth + 64)).toFixed(1)}px,0,0)`;
-        const bar = $(".h-bar i", w) as HTMLElement | null;
-        if (bar) bar.style.width = `${p * 100}%`;
+      hPairs.forEach(([w, row]) => {
+        tickers.push(() => {
+          if (w.classList.contains("off")) return;
+          const r = w.getBoundingClientRect();
+          const total = w.offsetHeight - innerHeight;
+          const p = clamp(-r.top / total, 0, 1);
+          row.style.transform = `translate3d(${(-p * (row.scrollWidth - innerWidth + 64)).toFixed(1)}px,0,0)`;
+          const bar = $(".h-bar i", w) as HTMLElement | null;
+          if (bar) bar.style.width = `${p * 100}%`;
+        });
       });
-    });
+    }
 
     /* ---------- spotlight, glow, tilt, magnetic ---------- */
-    if (fine && !reduce) {
+    if (fine && !reduce) defer(() => {
       $$(".spot-light,.glowy").forEach((p) => {
         p.addEventListener("pointermove", (e) => {
           const r = p.getBoundingClientRect();
@@ -229,7 +252,7 @@ export default function SiteEffects() {
         });
         el.addEventListener("pointerleave", () => (el.style.transform = ""));
       });
-    }
+    });
 
     /* ---------- doctor spreads reveal ---------- */
     const drs = $$(".drx,.dr3");

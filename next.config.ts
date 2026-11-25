@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
+  // Inline page CSS into the HTML so no render-blocking stylesheet request
+  // exists on slow connections (Lighthouse: ~530ms on the critical path).
+  experimental: { inlineCss: true },
   images: {
     formats: ["image/avif", "image/webp"],
   },
