@@ -1,0 +1,19 @@
+/* Healing Touch Hospital: website colour tokens (draft for approval, 21 November 2026).
+   Kit M5 D4 names. Values derived from the logo. */
+:root{
+  --paper:#FBF7EF;        /* page background */
+  --paper-2:#F3ECDD;      /* alternate bands */
+  --ink:#14283A;          /* all text, never pure black */
+  --ink-2:#4A5866;        /* soft text */
+  --line:#E2D8C6;         /* hairlines */
+  --accent:#A8480A;       /* italic accent words, active states, Book button */
+  --panel:#0C3550;        /* dark chapter panels (max 2 per page) */
+  --panel-ink:#F6EFE2;    /* text on panels */
+  --panel-accent:#F2A25C; /* accent words on panels */
+  --alert:#C0262D;        /* emergency notices only */
+  --success:#1E7A4C;      /* open-now dot, sent states */
+  /* Logo colours: inside the logo and the six-colour signature rule only */
+  --h-orange:#E67817; --h-purple:#8E2077; --h-yellow:#F6C200;
+  --h-blue:#0A7CC2; --h-red:#A40200; --h-green:#49AE6E;
+  --logo-name-red:#E2231A; --logo-ring-blue:#2A9AD8; --logo-band:#FDF6B5; --logo-cream:#FDFBE8;
+}

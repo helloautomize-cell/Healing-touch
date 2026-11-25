@@ -1,0 +1,16 @@
+{
+  "name": "Healing Touch Hospital, Jalandhar",
+  "short_name": "Healing Touch",
+  "description": "Gut surgery and women's care in Urban Estate, Jalandhar",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "icons": [
+    {
+      "src": "/images/brand/logo-mark-favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
