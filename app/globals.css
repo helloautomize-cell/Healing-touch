@@ -128,8 +128,8 @@ html.js .reveal.pre{opacity:.001;transform:translateY(14px)}
 .anno b{font-weight:600}
 .anno.a2{top:44%;right:8%;animation-delay:-2s}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.shot{display:flex;align-items:center;gap:14px;background:rgba(20,40,58,.62);backdrop-filter:blur(10px);color:#fff;border-radius:999px;padding:8px 8px 8px 18px;font-size:14px}
-.shot .n{font-family:var(--label);font-size:12px;letter-spacing:.1em;opacity:.8}
+.shot{display:flex;align-items:center;gap:14px;background:rgba(14,30,46,.8);backdrop-filter:blur(10px);color:#fff;border-radius:999px;padding:8px 8px 8px 18px;font-size:14px}
+.shot .n{font-family:var(--label);font-size:12px;letter-spacing:.1em;color:#d9e2ec}
 .shot .segs{display:flex;gap:4px}
 .shot .segs button{width:44px;height:32px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
 .shot .segs button i{display:block;width:100%;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
