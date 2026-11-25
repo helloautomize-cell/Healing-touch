@@ -1,13 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import * as Dialog from "@radix-ui/react-dialog";
+import dynamic from "next/dynamic";
 import { SITE } from "@/lib/site-config";
 import { bookUrl } from "@/lib/whatsapp";
 import { bookingContextFor } from "@/lib/booking-context";
-import { Calendar, Close, Phone, WhatsApp } from "@/components/ui/icons";
+import { Calendar, Phone, WhatsApp } from "@/components/ui/icons";
 
 const FIELD = "input,textarea,select,[contenteditable='true']";
+
+// Radix Dialog code loads on first open, not with the initial bundle.
+const CallSheet = dynamic(() => import("./CallSheet"));
 
 /**
  * Book / Call / WhatsApp bar below 1024px, safe-area padded (M2 3.1).
@@ -16,6 +19,8 @@ const FIELD = "input,textarea,select,[contenteditable='true']";
  */
 export default function MobileBar() {
   const [typing, setTyping] = useState(false);
+  const [callOpen, setCallOpen] = useState(false);
+  const [callMounted, setCallMounted] = useState(false);
   const [ctx, setCtx] = useState<{ unit: string; reason: string } | undefined>();
   const [title, setTitle] = useState("");
   useEffect(() => {
@@ -59,40 +64,20 @@ export default function MobileBar() {
             Call
           </a>
         ) : (
-          <Dialog.Root>
-            <Dialog.Trigger asChild>
-              <button type="button">
-                <Phone />
-                Call
-              </button>
-            </Dialog.Trigger>
-            <Dialog.Portal>
-              <Dialog.Overlay className="cs-ov" />
-              <Dialog.Content className="cs" aria-label="Call the hospital">
-                <Dialog.Title>Call the hospital</Dialog.Title>
-                <Dialog.Description className="sr">
-                  Choose which number to call.
-                </Dialog.Description>
-                <div className="cs-nums">
-                  {SITE.phones.map((p, i) => (
-                    <a key={p.tel} href={`tel:${p.tel}`}>
-                      <Phone />
-                      <span>
-                        <b>{p.label}</b>
-                        <small>{i === 0 ? "Main line" : "Second line"}</small>
-                      </span>
-                    </a>
-                  ))}
-                </div>
-                <Dialog.Close asChild>
-                  <button type="button" className="btn" aria-label="Close">
-                    <Close />
-                    Close
-                  </button>
-                </Dialog.Close>
-              </Dialog.Content>
-            </Dialog.Portal>
-          </Dialog.Root>
+          <>
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              onClick={() => {
+                setCallMounted(true);
+                setCallOpen(true);
+              }}
+            >
+              <Phone />
+              Call
+            </button>
+            {callMounted && <CallSheet open={callOpen} onOpenChange={setCallOpen} />}
+          </>
         )}
         <a
           href={bookUrl(title || undefined)}

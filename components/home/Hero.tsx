@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { SITE } from "@/lib/site-config";
+import { HERO_SRC, HERO_SRCSET, HERO_SIZES } from "@/lib/hero-image";
 import { bookUrl } from "@/lib/whatsapp";
 import { Arrow, Phone } from "@/components/ui/icons";
 import StatusChip from "@/components/site/StatusChip";
@@ -57,15 +58,29 @@ export default function Hero() {
       <div className="hero-media" id="heroMedia">
         {SHOTS.map((s, i) => (
           <figure key={s.src} className={i === cur ? "on" : ""} data-cap={s.cap}>
-            <Image
-              src={s.src}
-              alt={s.alt}
-              fill
-              sizes="(min-width: 900px) 55vw, 100vw"
-              quality={70}
-              style={{ objectPosition: s.pos }}
-              {...(i === 0 ? { priority: true, fetchPriority: "high" as const } : { loading: "lazy" as const })}
-            />
+            {i === 0 ? (
+              // LCP still: static pre-encoded AVIF, no /_next/image latency.
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={HERO_SRC}
+                srcSet={HERO_SRCSET}
+                sizes={HERO_SIZES}
+                fetchPriority="high"
+                decoding="async"
+                alt={s.alt}
+                style={{ objectPosition: s.pos }}
+              />
+            ) : (
+              <Image
+                src={s.src}
+                alt={s.alt}
+                fill
+                sizes="(min-width: 900px) 55vw, 100vw"
+                quality={70}
+                loading="lazy"
+                style={{ objectPosition: s.pos }}
+              />
+            )}
             <figcaption className="sr">{s.cap}</figcaption>
           </figure>
         ))}

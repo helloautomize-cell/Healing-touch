@@ -8,6 +8,7 @@ import Carousel from "@/components/home/Carousel";
 import Doctors from "@/components/home/Doctors";
 import { Why, Steps, Library, Faq, Cta, Visit } from "@/components/home/Sections";
 import { getContent } from "@/lib/content";
+import { HERO_SRC, HERO_SRCSET, HERO_SIZES } from "@/lib/hero-image";
 import { pageJsonLd } from "@/lib/seo/schema";
 import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
@@ -28,6 +29,14 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: pageJsonLd("index") }}
+      />
+      <link
+        rel="preload"
+        as="image"
+        href={HERO_SRC}
+        imageSrcSet={HERO_SRCSET}
+        imageSizes={HERO_SIZES}
+        fetchPriority="high"
       />
       <Hero />
       <Why />
