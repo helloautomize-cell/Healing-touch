@@ -42,22 +42,30 @@ export default function CookieBanner() {
   useEffect(() => {
     const c = getConsent();
     if (c === "yes") loadGA(SITE.gaId);
-    const t =
-      c !== "yes" && c !== "no"
-        ? setTimeout(() => {
-            setVisible(true);
-            requestAnimationFrame(() => setOn(true));
-          }, 1200)
-        : null;
-    const open = () => {
+    const show = () => {
       setVisible(true);
       requestAnimationFrame(() => setOn(true));
     };
+    // Mount when the main thread is idle so the banner's re-render never
+    // competes with the LCP paint on weak CPUs.
+    const ric = (
+      window as Window & {
+        requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number;
+        cancelIdleCallback?: (id: number) => void;
+      }
+    );
+    let idleId: number | null = null;
+    let t: ReturnType<typeof setTimeout> | null = null;
+    if (c !== "yes" && c !== "no") {
+      if (ric.requestIdleCallback) idleId = ric.requestIdleCallback(show, { timeout: 4500 });
+      else t = setTimeout(show, 2500);
+    }
     const onClick = (e: MouseEvent) => {
-      if ((e.target as HTMLElement).closest("[data-cookie-settings]")) open();
+      if ((e.target as HTMLElement).closest("[data-cookie-settings]")) show();
     };
     document.addEventListener("click", onClick);
     return () => {
+      if (idleId !== null) ric.cancelIdleCallback?.(idleId);
       if (t) clearTimeout(t);
       document.removeEventListener("click", onClick);
     };
