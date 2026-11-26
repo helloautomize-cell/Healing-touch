@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 // Body for /guides/<slug>/ answer pages. Same markup and classes as the
 // gallstones guide, with a service icon in place of the hero illustration.
-import type { JSX, ReactNode } from "react";
+import { Fragment, type JSX, type ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { Spot } from "@/components/illustrations";
@@ -97,10 +97,10 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
             </ul>
           </div>{" "}
 {a.sections.map((s, i) => (
-  <div key={i}>
+  <Fragment key={i}>
 <h2 className="reveal">{s.h}</h2>
 {s.blocks.map((b, j) => <Block key={j} b={b} />)}
-  </div>
+  </Fragment>
 ))}{" "}<h2 className="reveal">From the clinic</h2>{" "}<p><Inline text={a.clinic} /></p>{" "}<div className="urgent">
 <h3>{a.urgentLead}</h3><ul>
 {a.urgent.map((u, i) => <li key={i}><Inline text={u} /></li>)}
