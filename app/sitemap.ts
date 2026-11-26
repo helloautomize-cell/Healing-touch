@@ -3,6 +3,7 @@
 import type { MetadataRoute } from "next";
 import { execSync } from "node:child_process";
 import { allContent, type ContentPage } from "@/lib/content";
+import { ANSWERS } from "@/content/answers/data";
 import { SITE_URL } from "@/lib/seo/url";
 import { readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -49,7 +50,7 @@ function pageImages(page: ContentPage): string[] {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // /styleguide is noindex, 404 is not a route: excluded by construction.
-  return allContent()
+  const pages: MetadataRoute.Sitemap = allContent()
     .filter((page) => page.fm.url !== "(not-found)")
     .map((page) => ({
       url: `${SITE_URL}${page.fm.url}`,
@@ -58,4 +59,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: page.fm.url === "/" ? 1 : page.fm.group === "Core" ? 0.8 : 0.7,
       images: pageImages(page),
     }));
+  const answers: MetadataRoute.Sitemap = ANSWERS.map((a) => ({
+    url: `${SITE_URL}/guides/${a.slug}/`,
+    lastModified: a.date,
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
+  return [...pages, ...answers];
 }

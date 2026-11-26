@@ -6,6 +6,12 @@ import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { Scene } from "@/components/illustrations";
 import Link from "next/link";
 import { Spot } from "@/components/illustrations";
+import { answersByDate } from "@/content/answers/data";
+
+const DOC_IMG = [
+  { name: "Dr. Kanwal Jeet Singh", src: "/images/doctors/dr-kanwal-jeet-singh.jpg", w: 1312, h: 1199 },
+  { name: "Dr. Nivedita Singh", src: "/images/doctors/dr-nivedita-singh.jpg", w: 1122, h: 1402 },
+] as const;
 
 export default function HealthLibraryBody(): JSX.Element {
   return (
@@ -28,9 +34,22 @@ Most gallstones never cause trouble. Here is how to tell when they need treatmen
               </p><div className="meta"><img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" width={1312} height={1199} />Dr. Kanwal Jeet Singh · 6 min read</div>
             </div>
           </Link>
-        </div>{" "}<p className="muted center" style={{ "marginTop": "22px", "fontSize": "16px" }}>
-More guides are on the way. Each one is published only after the doctor has reviewed it.
-        </p>
+        </div>{" "}<div className="sec-head reveal rule-draw" style={{ "marginTop": "clamp(40px,5vw,64px)" }}>
+<span className="eyebrow">Patient questions</span><h2>{"Answers from our "}<em>doctors</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p>Short, direct answers to the questions patients ask us most often.</p>
+        </div>{" "}<div className="cards" data-cascade="60">
+{answersByDate().map((a) => {
+  const d = DOC_IMG[a.doctor];
+  return (
+<Link key={a.slug} className="post-card tilt" href={`/guides/${a.slug}/`} data-cat={a.doctor === 0 ? "gut" : "women"}>
+<div className="cov"><Spot k={a.icon} cls="spot" /></div><div className="bd">
+<span className="eyebrow">{a.category}</span><h2>{a.h1}</h2><p className="muted" style={{ "margin": "0" }}>
+{a.description}
+              </p><div className="meta"><img src={d.src} alt="" width={d.w} height={d.h} loading="lazy" />{d.name} · {a.readMin} min read</div>
+            </div>
+          </Link>
+  );
+})}
+        </div>
       </div>
     </section>{" "}<section className="band sheet">
 <div className="wrap">
