@@ -85,7 +85,7 @@ function doctorOpeningHours(): Node {
 export function clinicNode(full = false): Node {
   const hours = openingHours();
   const base: Node = {
-    "@type": ["MedicalClinic", "LocalBusiness"],
+    "@type": "Hospital",
     "@id": `${SITE_URL}/#clinic`,
     name: SITE.name,
     url: SITE_URL,
