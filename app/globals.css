@@ -87,6 +87,22 @@ nav.main a:hover{background:var(--paper-2)}
 
 /* Sections */
 section{padding-block:clamp(72px,9vw,128px)}
+main > section{contain:layout}
+main > section:not(.hero),footer.site{content-visibility:auto;contain-intrinsic-size:auto 1200px}
+#services{contain-intrinsic-size:auto 2400px}
+#hospital{contain-intrinsic-size:auto 2650px}
+#doctors{contain-intrinsic-size:auto 3650px}
+footer.site{contain-intrinsic-size:auto 2000px}
+@media (min-width:900px){
+  main > section:not(.hero),footer.site{contain-intrinsic-size:auto 750px}
+  #why{contain-intrinsic-size:auto 1200px}
+  #story{contain-intrinsic-size:auto 2850px}
+  #explainer{contain-intrinsic-size:auto 1100px}
+  #services{contain-intrinsic-size:auto 1850px}
+  #hospital{contain-intrinsic-size:auto 1700px}
+  #doctors{contain-intrinsic-size:auto 2050px}
+  footer.site{contain-intrinsic-size:auto 1000px}
+}
 .band{background:var(--paper-2)}
 .sheet{border-radius:40px 40px 0 0}
 .sec-head{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,56px);max-width:780px}

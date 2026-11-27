@@ -30,6 +30,11 @@ export default function SiteEffects() {
       if (ric) ric(fn, { timeout: 1500 });
       else setTimeout(fn, 150);
     };
+    const afterCritical = (fn: () => void) => {
+      const run = () => defer(fn);
+      if (d.readyState === "complete") run();
+      else addEventListener("load", run, { once: true });
+    };
 
     /* ---------- scroll loop: progress bar, header state, registered tickers ---------- */
     const prog = $("#progress");
@@ -54,64 +59,67 @@ export default function SiteEffects() {
     addEventListener("scroll", onScroll, { passive: true });
     addEventListener("resize", frame);
 
-    /* ---------- reveals: fade-up once, waterfall cascade ---------- */
-    $$("[data-cascade]").forEach((p) => {
-      const step = +(p.getAttribute("data-cascade") || 90);
-      Array.from(p.children).forEach((c, i) => {
-        c.classList.add("fall");
-        (c as HTMLElement).style.setProperty("--i", String(i));
-        (c as HTMLElement).style.setProperty("--step", `${step}ms`);
+    afterCritical(() => {
+      /* ---------- reveals: fade-up once, waterfall cascade ---------- */
+      $$("[data-cascade]").forEach((p) => {
+        const step = +(p.getAttribute("data-cascade") || 90);
+        Array.from(p.children).forEach((c, i) => {
+          c.classList.add("fall");
+          (c as HTMLElement).style.setProperty("--i", String(i));
+          (c as HTMLElement).style.setProperty("--step", `${step}ms`);
+        });
       });
-    });
-    const rv = $$(".reveal,.fall,.wipe,.draw,.rule-draw,[data-count]");
-    const count = (el: Element) => {
-      const to = +(el.getAttribute("data-count") || 0);
-      const from = +(el.getAttribute("data-from") || 0);
-      let t0: number | null = null;
-      const dur = 1400;
-      const f = (t: number) => {
-        if (!t0) t0 = t;
-        let p = clamp((t - t0) / dur, 0, 1);
-        p = 1 - Math.pow(1 - p, 3);
-        el.textContent = String(Math.round(from + (to - from) * p));
-        if (p < 1) requestAnimationFrame(f);
+      const rv = $$(".reveal,.fall,.wipe,.draw,.rule-draw,[data-count]");
+      const count = (el: Element) => {
+        const to = +(el.getAttribute("data-count") || 0);
+        const from = +(el.getAttribute("data-from") || 0);
+        let t0: number | null = null;
+        const dur = 1400;
+        const f = (t: number) => {
+          if (!t0) t0 = t;
+          let p = clamp((t - t0) / dur, 0, 1);
+          p = 1 - Math.pow(1 - p, 3);
+          el.textContent = String(Math.round(from + (to - from) * p));
+          if (p < 1) requestAnimationFrame(f);
+        };
+        requestAnimationFrame(f);
       };
-      requestAnimationFrame(f);
-    };
-    // years since founding, real arithmetic
-    $$("[data-years-since]").forEach((el) => {
-      const p = (el.getAttribute("data-years-since") || `${SITE.founded.year}-${SITE.founded.month}`).split("-");
-      const now = new Date();
-      let y = now.getFullYear() - +p[0];
-      if (now.getMonth() + 1 < +p[1]) y--;
-      el.setAttribute("data-count", String(y));
-      el.textContent = String(y);
-    });
-    if ("IntersectionObserver" in window && !reduce) {
-      const tops = rv.map((el) => el.getBoundingClientRect().top);
-      rv.forEach((el, i) => {
-        if (tops[i] > innerHeight * 0.92) el.classList.add("pre");
+      // years since founding, real arithmetic
+      $$("[data-years-since]").forEach((el) => {
+        const p = (el.getAttribute("data-years-since") || `${SITE.founded.year}-${SITE.founded.month}`).split("-");
+        const now = new Date();
+        let y = now.getFullYear() - +p[0];
+        if (now.getMonth() + 1 < +p[1]) y--;
+        el.setAttribute("data-count", String(y));
+        el.textContent = String(y);
       });
-      const io = new IntersectionObserver(
-        (es) => {
-          es.forEach((e) => {
-            if (e.isIntersecting) {
-              const el = e.target;
-              el.classList.remove("pre");
-              el.classList.add("in");
-              io.unobserve(el);
-              if (el.hasAttribute("data-count")) count(el);
-            }
-          });
-        },
-        { rootMargin: "0px 0px -8% 0px" },
-      );
-      rv.forEach((el) => io.observe(el));
-      setTimeout(() => rv.forEach((el) => (el.classList.remove("pre"), el.classList.add("in"))), 9000);
-    } else {
-      rv.forEach((el) => el.classList.add("in"));
-      if (reduce) $$("[data-count]").forEach((el) => (el.textContent = el.getAttribute("data-count")));
-    }
+      if ("IntersectionObserver" in window && !reduce) {
+        const tops = rv.map((el) => el.getBoundingClientRect().top);
+        rv.forEach((el, i) => {
+          if (tops[i] > innerHeight * 0.92) el.classList.add("pre");
+        });
+        const io = new IntersectionObserver(
+          (es) => {
+            es.forEach((e) => {
+              if (e.isIntersecting) {
+                const el = e.target;
+                el.classList.remove("pre");
+                el.classList.add("in");
+                io.unobserve(el);
+                if (el.hasAttribute("data-count")) count(el);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px" },
+        );
+        rv.forEach((el) => io.observe(el));
+        setTimeout(() => rv.forEach((el) => (el.classList.remove("pre"), el.classList.add("in"))), 9000);
+      } else {
+        rv.forEach((el) => el.classList.add("in"));
+        if (reduce) $$("[data-count]").forEach((el) => (el.textContent = el.getAttribute("data-count")));
+      }
+
+    });
 
     /* ---------- parallax photos ---------- */
     const px = $$("[data-parallax]");
@@ -207,7 +215,7 @@ export default function SiteEffects() {
           w.style.height = `${widths[i] - innerWidth + innerHeight + 80}px`;
         });
       };
-      size();
+      afterCritical(size);
       addEventListener("resize", size);
       hPairs.forEach(([w, row]) => {
         tickers.push(() => {
@@ -444,7 +452,7 @@ export default function SiteEffects() {
     };
     d.addEventListener("click", onClickTrack);
 
-    frame();
+    afterCritical(frame);
     return () => {
       d.removeEventListener("click", onClickTrack);
       removeEventListener("scroll", onScroll);

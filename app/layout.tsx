@@ -12,20 +12,22 @@ import CookieBanner from "@/components/site/CookieBanner";
 import SiteEffects from "@/components/site/SiteEffects";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
-// Only Figtree and Newsreader are preloaded (kit Part 2). Plex Mono and
-// Gurmukhi load on demand via variable fonts.
+// Fonts use swap fallbacks instead of competing with the hero image for
+// the first-request bandwidth. Plex Mono and Gurmukhi also load on demand.
 const newsreader = Newsreader({
   subsets: ["latin"],
   weight: ["400", "500"],
   style: ["normal", "italic"],
   variable: "--font-newsreader",
   display: "swap",
+  preload: false,
 });
 const figtree = Figtree({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-figtree",
   display: "swap",
+  preload: false,
 });
 const plexMono = IBM_Plex_Mono({
   subsets: ["latin"],

@@ -210,7 +210,7 @@ export default function Header() {
         <div className="wrap">
           <Link className="brand" href="/">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="logo" src="/images/brand/logo-emblem.svg" alt="" width="48" height="61" />
+            <img className="logo" src="/images/brand/logo-emblem.svg" alt="" width="48" height="61" fetchPriority="low" decoding="async" />
             <div>
               <b>{SITE.shortName}</b>
               <span>{SITE.tagline}</span>

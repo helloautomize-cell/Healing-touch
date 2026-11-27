@@ -34,18 +34,25 @@ const SHOTS = [
 
 export default function Hero() {
   const [cur, setCur] = useState(0);
+  const [slidesReady, setSlidesReady] = useState(false);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
   const n = SHOTS.length;
 
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const t = setTimeout(() => setSlidesReady(true), 1200);
+    return () => clearTimeout(t);
+  }, []);
+
+  useEffect(() => {
+    if (!slidesReady || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     timer.current = setInterval(() => setCur((c) => (c + 1) % n), 6500);
     return () => {
       if (timer.current) clearInterval(timer.current);
     };
-  }, [n]);
+  }, [n, slidesReady]);
 
   const pick = (i: number) => {
+    setSlidesReady(true);
     setCur(i);
     if (timer.current) {
       clearInterval(timer.current);
@@ -70,7 +77,7 @@ export default function Hero() {
                 alt={s.alt}
                 style={{ objectPosition: s.pos }}
               />
-            ) : (
+            ) : slidesReady ? (
               <Image
                 src={s.src}
                 alt={s.alt}
@@ -80,7 +87,7 @@ export default function Hero() {
                 loading="lazy"
                 style={{ objectPosition: s.pos }}
               />
-            )}
+            ) : null}
             <figcaption className="sr">{s.cap}</figcaption>
           </figure>
         ))}
