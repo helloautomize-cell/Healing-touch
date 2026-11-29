@@ -82,7 +82,7 @@ export const SITE = {
     { key: "consultation fee", phrase: "Consultation fee: shared at the time of booking" },
     { key: "surgery cost", phrase: "Surgery cost: estimated after the doctor examines you" },
   ],
-  priceLevel: "", // no priceRange until confirmed (schema omits it)
+  priceLevel: "₹₹", // relative price level only, never a fee (agency rule); change if the hospital wants another level
   indexNowKey: "htj-8f3a2c1e9b47d6a5", // generated once; served as /htj-8f3a2c1e9b47d6a5.txt
   verification: {
     google: "", // [CONFIRM: Search Console verification token]

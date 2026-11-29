@@ -137,11 +137,28 @@ export function clinicNode(full = false): Node {
       ? { sameAs: [SITE.profiles.googleMaps, SITE.profiles.practo, SITE.profiles.justdial].filter(Boolean) }
       : {}),
   };
-  if (full)
+  if (full) {
+    // Both units sit inside the hospital: same address, phone, hours and geo.
+    const unit = (id: string, name: string, specialty: string[], img: string, doc: string, page: string): Node => ({
+      "@type": "MedicalClinic",
+      "@id": `${SITE_URL}/#${id}`,
+      name: `${name}, ${SITE.name}`,
+      url: abs(page),
+      image: abs(img),
+      telephone: SITE.phones[0].tel,
+      address: addressNode(),
+      geo: geoNode(),
+      ...hours,
+      ...(SITE.priceLevel ? { priceRange: SITE.priceLevel } : {}),
+      medicalSpecialty: specialty,
+      parentOrganization: { "@id": `${SITE_URL}/#clinic` },
+      employee: { "@id": `${SITE_URL}/#${doc}` },
+    });
     base.department = [
-      { "@type": "MedicalClinic", name: "Gut unit", medicalSpecialty: ["Surgical", "Gastroenterologic"] },
-      { "@type": "MedicalClinic", name: "Women's unit", medicalSpecialty: ["Obstetric", "Gynecologic"] },
+      unit("gut-unit", "Gut unit", ["Surgical", "Gastroenterologic"], "/images/clinic/endoscopy-tower.jpg", "dr-kanwal-jeet-singh", "/doctors/dr-kanwal-jeet-singh/"),
+      unit("womens-unit", "Women's unit", ["Obstetric", "Gynecologic"], "/images/clinic/newborn-warmer-2.jpg", "dr-nivedita-singh", "/doctors/dr-nivedita-singh/"),
     ];
+  }
   return base;
 }
 
@@ -158,6 +175,7 @@ export function physicianStub(slug: string): Node {
     address: addressNode(),
     telephone: SITE.phones[0].tel,
     geo: geoNode(),
+    ...(SITE.priceLevel ? { priceRange: SITE.priceLevel } : {}),
     worksFor: { "@id": `${SITE_URL}/#clinic` },
   };
 }
