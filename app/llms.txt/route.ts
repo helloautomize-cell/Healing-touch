@@ -1,6 +1,6 @@
 // llms.txt, generated from content and site facts — never hand-written (S3.6).
 import { allContent } from "@/lib/content";
-import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM, experienceLines } from "@/lib/site-config";
+import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM, experienceLines, yearsSince } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
 import { answersByDate } from "@/content/answers/data";
 
@@ -38,7 +38,7 @@ export function GET() {
 
   const out = `# ${SITE.name}, ${SITE.city}
 
-> ${SITE.name} is a hospital in ${SITE.address.area}, ${SITE.city}, Punjab, run since ${SITE.founded.year} by ${DOCTORS_FACTS[0].name} (general and laparoscopic surgery, surgical gastroenterology) and ${DOCTORS_FACTS[1].name} (obstetrics and gynaecology). Services cover gallbladder, hernia, piles, endoscopy and ERCP, appendix, GI cancer, thyroid and breast surgery, pregnancy care and delivery, high-risk pregnancy, gynae surgery and fertility care.
+> ${SITE.name} is a hospital in ${SITE.address.area}, ${SITE.city}, Punjab, run since ${SITE.founded.year} by ${DOCTORS_FACTS[0].name} (gastrointestinal, laparoscopic and abdominal cancer surgery and GI endoscopy; ${yearsSince(1993)} years in surgery) and ${DOCTORS_FACTS[1].name} (obstetrics and gynaecology; ${yearsSince(1999)} years). Services cover gallbladder, hernia, piles, endoscopy and ERCP, appendix, GI cancer, thyroid and breast surgery, pregnancy care and delivery, high-risk pregnancy, gynae surgery and fertility care.
 > Medical review: each page names its reviewing doctor and last-reviewed date. Doctor registration numbers are being confirmed with Punjab Medical Council records.
 
 Full content of every page in one file: ${SITE_URL}/llms-full.txt
