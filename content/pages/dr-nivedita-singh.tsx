@@ -8,6 +8,7 @@ import { bookUrl } from "@/lib/whatsapp";
 import { SITE } from "@/lib/site-config";
 import { Scene } from "@/components/illustrations";
 import Link from "next/link";
+import RelatedGuides from "@/components/site/RelatedGuides";
 import { Spot } from "@/components/illustrations";
 
 export default function DrNiveditaSinghBody(): JSX.Element {
@@ -155,7 +156,7 @@ Often, yes. Fibroids can be removed while keeping the womb (myomectomy). Whether
           </details>
         </div>
       </div>
-    </section>{" "}<section className="band sheet ">
+    </section>{" "}<RelatedGuides url="/doctors/dr-nivedita-singh/" />{" "}<section className="band sheet ">
 <div className="wrap">
 <div className="sec-head reveal rule-draw">
 <span className="eyebrow">Related</span><h2>{"Read "}<em>next</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>

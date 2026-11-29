@@ -8,6 +8,7 @@ import { SITE } from "@/lib/site-config";
 import Image from "next/image";
 import { Spot } from "@/components/illustrations";
 import Link from "next/link";
+import RelatedGuides from "@/components/site/RelatedGuides";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 
 export default function PregnancyCareBody(): JSX.Element {
@@ -179,7 +180,7 @@ Usually once labour is well established and the pains are regular. The anaesthet
 <span className="eyebrow">Women's unit</span>{" "}<h3>{"Talk to Dr. Nivedita "}<em>Singh</em>.</h3>{" "}<p>Bring any earlier scans and reports. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
-    </section>{" "}<section className="band sheet">
+    </section>{" "}<RelatedGuides url="/services/pregnancy-care/" />{" "}<section className="band sheet">
 <div className="wrap">
 <div className="sec-head reveal rule-draw">
 <span className="eyebrow">Related</span><h2>{"Also in the "}<em>women's unit</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
@@ -192,8 +193,8 @@ Usually once labour is well established and the pains are regular. The anaesthet
 <Spot k="gyn" cls="spot" /><h3>Fibroids and cysts</h3><p>When surgery is needed, and which kind.</p><span className="more">
 {"See services "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
-          </Link>{" "}<Link className="card tilt" href="/guides/">
-<Spot k="heart" cls="spot" /><h3>Guide: how an epidural works</h3><p>Coming soon in the patient guides.</p><span className="more">
+          </Link>{" "}<Link className="card tilt" href="/guides/is-painless-delivery-safe/">
+<Spot k="heart" cls="spot" /><h3>Guide: is painless delivery safe?</h3><p>How an epidural works, and who can have one.</p><span className="more">
 {"Patient guides "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link>

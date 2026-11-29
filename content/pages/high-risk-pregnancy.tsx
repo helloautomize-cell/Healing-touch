@@ -9,6 +9,7 @@ import Image from "next/image";
 import { Spot } from "@/components/illustrations";
 import { CardIll } from "@/components/illustrations";
 import Link from "next/link";
+import RelatedGuides from "@/components/site/RelatedGuides";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 
 export default function HighRiskPregnancyBody(): JSX.Element {
@@ -152,7 +153,7 @@ Yes. Talk to the doctor before trying, so that blood pressure, sugar and thyroid
 <span className="eyebrow">Women's unit</span>{" "}<h3>{"Talk to Dr. Nivedita "}<em>Singh</em>.</h3>{" "}<p>Bring your pregnancy card and every earlier report. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
-    </section>{" "}<section className="band sheet">
+    </section>{" "}<RelatedGuides url="/services/high-risk-pregnancy/" />{" "}<section className="band sheet">
 <div className="wrap">
 <div className="sec-head reveal rule-draw">
 <span className="eyebrow">Related</span><h2>{"Also in the "}<em>women's unit</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>

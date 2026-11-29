@@ -10,6 +10,7 @@ import { Spot } from "@/components/illustrations";
 import { CardIll } from "@/components/illustrations";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 import Link from "next/link";
+import RelatedGuides from "@/components/site/RelatedGuides";
 
 export default function FibroidsCystsGynaeSurgeryBody(): JSX.Element {
   return (
@@ -142,7 +143,7 @@ A quick test in which a few cells are taken from the neck of the womb to check f
 <span className="eyebrow">Women's unit</span>{" "}<h3>{"Talk to Dr. Nivedita "}<em>Singh</em>.</h3>{" "}<p>Bring earlier scans and your period dates. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
-    </section>{" "}<section className="band sheet">
+    </section>{" "}<RelatedGuides url="/services/fibroids-cysts-gynae-surgery/" />{" "}<section className="band sheet">
 <div className="wrap">
 <div className="sec-head reveal rule-draw">
 <span className="eyebrow">Related</span><h2>{"Also in the "}<em>women's unit</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>

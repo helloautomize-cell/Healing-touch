@@ -4,6 +4,7 @@
 import type { JSX } from "react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import Link from "next/link";
+import RelatedGuides from "@/components/site/RelatedGuides";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 import { Confirm } from "@/components/ui/Confirm";
 import { bookUrl } from "@/lib/whatsapp";
@@ -156,7 +157,7 @@ Yes. Problems after an earlier operation, such as bile leaks or a repeat hernia,
           </details><details name="faq"><summary>Does he do endoscopy himself?</summary><p>Yes. Upper GI endoscopy, colonoscopy and ERCP are done in-house.</p></details>
         </div>
       </div>
-    </section>{" "}<section className="band sheet ">
+    </section>{" "}<RelatedGuides url="/doctors/dr-kanwal-jeet-singh/" />{" "}<section className="band sheet ">
 <div className="wrap">
 <div className="sec-head reveal rule-draw">
 <span className="eyebrow">Related</span><h2>{"Read "}<em>next</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
