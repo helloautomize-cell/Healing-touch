@@ -4,13 +4,14 @@
 import { Fragment, type JSX, type ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
+import AuthorBox, { regNo } from "@/components/site/AuthorBox";
 import { Spot } from "@/components/illustrations";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 import { ANSWERS, type Answer, type AnswerBlock } from "./data";
 
 const DOCTOR_META = [
-  { name: "Dr. Kanwal Jeet Singh", slug: "dr-kanwal-jeet-singh", w: 1312, h: 1199, role: "Surgeon, trained in surgical gastroenterology." },
-  { name: "Dr. Nivedita Singh", slug: "dr-nivedita-singh", w: 1122, h: 1402, role: "Gynaecologist and obstetrician." },
+  { name: "Dr. Kanwal Jeet Singh", slug: "dr-kanwal-jeet-singh", w: 1312, h: 1199, role: DOCTORS_FACTS[0].role },
+  { name: "Dr. Nivedita Singh", slug: "dr-nivedita-singh", w: 1122, h: 1402, role: DOCTORS_FACTS[1].role },
 ] as const;
 
 export function answerCrumbs(a: Answer) {
@@ -72,6 +73,7 @@ const Arrow = () => (
 export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
   const doc = DOCTOR_META[a.doctor];
   const date = formatDate(a.date);
+  const facts = DOCTORS_FACTS[a.doctor];
   const related = a.related
     .map((s) => ANSWERS.find((x) => x.slug === s))
     .filter((x): x is Answer => !!x)
@@ -82,7 +84,7 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
 <div className="wrap" style={{ "maxWidth": "900px" }}>
 <div>
 <Breadcrumbs items={answerCrumbs(a)} />{" "}<span className="eyebrow">{a.category} · Answer</span>{" "}<h1 style={{ "marginTop": "14px" }}>{a.h1}</h1>{" "}<div className="meta" style={{ "display": "flex", "gap": "12px", "alignItems": "center", "marginTop": "22px", "color": "var(--ink-2)", "fontSize": "15.5px" }}>
-<img src={`/images/doctors/${doc.slug}.jpg`} alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={doc.w} height={doc.h} /><span><b style={{ "color": "var(--ink)" }}>{doc.name}</b><br />Published {date} · {a.readMin} min read</span>
+<img src={`/images/doctors/${doc.slug}.jpg`} alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={doc.w} height={doc.h} /><span>{"Written by "}<Link href={`/doctors/${doc.slug}/`} style={{ "color": "var(--ink)", "fontWeight": 700 }}>{doc.name}</Link>{" · Medically reviewed by "}<b style={{ "color": "var(--ink)" }}>{doc.name}</b>{" on " + date}<br />{facts.credentials}{" · PMC No. " + regNo(facts)}<br />{"Published " + date + " · Updated " + date + " · " + a.readMin + " min read"}</span>
           </div>
         </div>
       </div>
@@ -114,13 +116,7 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
             </details>
 ))}
           </div>{" "}<h2 className="reveal">{a.consultTitle}</h2>{" "}
-{a.consult.map((c, i) => <p key={i}><Inline text={c} /></p>)}{" "}<div className="reviewer">
-<img src={`/images/doctors/${doc.slug}.jpg`} alt="" loading="lazy" width={doc.w} height={doc.h} /><div>
-<b>{DOCTORS_FACTS[a.doctor].reviewLine}</b><small>
-Published {date} · Last reviewed {date} · This page is for general information and does not replace a consultation.
-              </small>
-            </div>
-          </div>{" "}<h2 id="refs" className="reveal">References</h2>{" "}<ul className="refs reveal">
+{a.consult.map((c, i) => <p key={i}><Inline text={c} /></p>)}{" "}<AuthorBox doctor={a.doctor} reviewed={date} />{" "}<h2 id="refs" className="reveal">References</h2>{" "}<ul className="refs reveal">
 {a.refs.map((r, i) => <li key={i}>{r}</li>)}
           </ul>{" "}<p className="muted reveal" style={{ "fontSize": "14px" }}>
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.

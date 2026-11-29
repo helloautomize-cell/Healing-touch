@@ -199,9 +199,9 @@ Gut unit
 
 ### Dr. Kanwal Jeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+General, gastrointestinal, laparoscopic and abdominal cancer surgeon, and gastrointestinal endoscopist.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- TrainingFellowship in surgical gastroenterology and laparoscopic surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -209,7 +209,7 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery, gold medal), Fellowship in Surgical Gastroenterology and Laparoscopic Surgery (SGPGIMS Lucknow), Punjab Medical Council No. 27683.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 

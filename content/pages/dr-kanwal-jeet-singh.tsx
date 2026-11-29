@@ -5,7 +5,7 @@ import type { JSX } from "react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import Link from "next/link";
 import RelatedGuides from "@/components/site/RelatedGuides";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 import { Confirm } from "@/components/ui/Confirm";
 import { bookUrl } from "@/lib/whatsapp";
 import { SITE } from "@/lib/site-config";
@@ -23,7 +23,7 @@ export default function DrKanwalJeetSinghBody(): JSX.Element {
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Dr. Kanwal Jeet "}<em>Singh</em>.</h1>{" "}<p className="lede">
 {DOCTORS_FACTS[0].role + " He treats problems of the "}<Link href="/services/gi-cancer-surgery/">food pipe</Link>, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
           </p>{" "}<div className="keyfacts" data-cascade="80">
-<div><small>Qualification</small>{"MBBS "}<Confirm>"college and year"</Confirm>{" · MS (General Surgery), DMC Ludhiana, 1994"}</div>{" "}<div><small>Training</small>{DOCTORS_FACTS[0].training}</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 27683</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
+<div><small>Qualification</small>{"MBBS"}<Confirm>"college and year"</Confirm>{" · " + DOCTORS_FACTS[0].qualifications[0]}</div>{" "}<div><small>Experience</small>{experienceLines(DOCTORS_FACTS[0]).join(" · ")}</div>{" "}<div><small>Training</small>{DOCTORS_FACTS[0].training}</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 27683</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
           </div>{" "}<div className="hero-ctas" style={{ "marginTop": "22px" }}>
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
 {"Book with Dr. Kanwal Jeet Singh "}<span className="end">
@@ -41,7 +41,7 @@ export default function DrKanwalJeetSinghBody(): JSX.Element {
 <p className="scrub" style={{ "fontFamily": "var(--display)", "fontSize": "clamp(24px,2.4vw,32px)", "lineHeight": "1.3", "color": "var(--ink)" }}>
 {"Treating a patient is more than treating a disease. Dr. Kanwal Jeet Singh sees each patient himself, from the first visit to the last check-up, and "}<em>explains</em>{" every option before any operation."}
           </p>{" "}<p>
-After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994, he trained for three years in surgical gastroenterology at SGPGIMS Lucknow.
+After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the gold medal (the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery) in 1994, he completed a three-year fellowship in surgical gastroenterology and laparoscopic surgery at SGPGIMS Lucknow.
           </p>
         </div>
       </div>
@@ -57,7 +57,7 @@ After his MS in general surgery at Dayanand Medical College, Ludhiana, where he 
           </div>{" "}<div className="path-card">
 <span className="yr">1995</span><h3>Senior resident, surgery</h3><p>Government Medical College and Hospital, Chandigarh, December 1995 to July 1997.</p>
           </div>{" "}<div className="path-card">
-<span className="yr">1997</span><h3>Surgical gastroenterology</h3><p>Senior resident, SGPGIMS Lucknow, July 1997 to July 2000.</p>
+<span className="yr">1997</span><h3>Fellowship, surgical gastroenterology</h3><p>Surgical gastroenterology and laparoscopic surgery, SGPGIMS Lucknow, July 1997 to July 2000.</p>
           </div>{" "}<div className="path-card">
 <span className="yr">2000s</span><h3>Head of GI surgery</h3><p>Guru Nanak Mission Hospital and SGL Hospital, Jalandhar, for three years and eight years respectively.</p>
           </div>{" "}<div className="path-card"><span className="yr">2003</span><h3>Poster prize</h3><p>First prize, ASI North Chapter, 2003.</p></div>{" "}<div className="path-card">

@@ -1,7 +1,7 @@
 // Per-page JSON-LD graphs (one @graph per page, stable @ids). Missing or
 // [CONFIRM] facts are omitted per the S5 policy — never empty strings.
 import type { Graph } from "schema-dts";
-import { SITE, DOCTORS_FACTS, OPD_HOURS } from "@/lib/site-config";
+import { SITE, DOCTORS_FACTS, OPD_HOURS, experienceLines } from "@/lib/site-config";
 import { allContent, getContent, plainBody, type ContentPage } from "@/lib/content";
 import { abs, SITE_URL } from "./url";
 
@@ -185,7 +185,7 @@ function physicianFull(slug: string): Node {
   if (!d) return {};
   const creds: Node[] = d.qualifications.map((q) => ({
     "@type": "EducationalOccupationalCredential",
-    credentialCategory: "degree",
+    credentialCategory: /^Fellowship/.test(q) ? "certificate" : "degree",
     name: q,
   }));
   if (d.registration) {
@@ -197,11 +197,14 @@ function physicianFull(slug: string): Node {
   }
   return {
     ...physicianStub(slug),
-    description: d.role,
+    description: `${d.role} ${experienceLines(d).join("; ")}.`,
     ...doctorOpeningHours(),
     knowsAbout: d.knowsAbout,
     knowsLanguage: d.languages,
     hasCredential: creds,
+    ...(d.qualifications.some((q) => /gold medal/.test(q))
+      ? { award: d.qualifications.filter((q) => /gold medal/.test(q)).map((q) => `Gold medal: ${q.replace(/, gold medal/, "")}`) }
+      : {}),
     alumniOf: d.alumniOf.map((a) => ({ "@type": "CollegeOrUniversity", name: a })),
     ...(d.registration ? { identifier: d.registration } : {}),
     hospitalAffiliation: { "@id": `${SITE_URL}/#clinic` },

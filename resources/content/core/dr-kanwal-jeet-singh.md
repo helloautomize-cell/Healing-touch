@@ -1,7 +1,7 @@
 ---
 title: "Dr. Kanwal Jeet Singh, surgeon | Healing Touch Hospital"
 url: "/doctors/dr-kanwal-jeet-singh/"
-description: "Dr. Kanwal Jeet Singh, general and laparoscopic surgeon trained in surgical gastroenterology at SGPGIMS Lucknow. Healing Touch Hospital, Jalandhar."
+description: "Dr. Kanwal Jeet Singh: 33 years in general surgery, 27 in GI, laparoscopic and abdominal cancer surgery. MS gold medal, SGPGIMS fellowship. Jalandhar."
 group: "Core"
 reviewer: "Dr. Kanwal Jeet Singh"
 lastReviewed: "2026-11-26"
@@ -24,11 +24,13 @@ Gut unit
 
 # Dr. Kanwal Jeet *Singh*.
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow. He treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
+General, gastrointestinal, laparoscopic and abdominal cancer surgeon, and gastrointestinal endoscopist. He treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
 
-QualificationMBBS \[CONFIRM: college and year\] · MS (General Surgery), DMC Ludhiana, 1994
+QualificationMBBS · MS (General Surgery), gold medal, DMC Ludhiana, 1994
 
-TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+Experience33 years in general surgery · 27 years in gastrointestinal, laparoscopic and abdominal cancer surgery and GI endoscopy
+
+TrainingFellowship in surgical gastroenterology and laparoscopic surgery, SGPGIMS Lucknow, 1997 to 2000
 
 Registration Punjab Medical Council No. 27683
 
@@ -40,7 +42,7 @@ About
 
 Treating a patient is more than treating a disease. Dr. Kanwal Jeet Singh sees each patient himself, from the first visit to the last check-up, and *explains* every option before any operation.
 
-After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994, he trained for three years in surgical gastroenterology at SGPGIMS Lucknow.
+After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the gold medal (the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery) in 1994, he completed a three-year fellowship in surgical gastroenterology and laparoscopic surgery at SGPGIMS Lucknow.
 
 The path
 
@@ -60,9 +62,9 @@ Government Medical College and Hospital, Chandigarh, December 1995 to July 1997.
 
 1997
 
-### Surgical gastroenterology
+### Fellowship, surgical gastroenterology
 
-Senior resident, SGPGIMS Lucknow, July 1997 to July 2000.
+Surgical gastroenterology and laparoscopic surgery, SGPGIMS Lucknow, July 1997 to July 2000.
 
 2000s
 

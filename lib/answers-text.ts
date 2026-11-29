@@ -37,7 +37,7 @@ function render(a: Answer, md: boolean): string {
   const doc = answerDoctor(a);
   const parts: string[] = [];
   parts.push(h(1, a.h1));
-  parts.push(`${doc.reviewLine} Published and last reviewed ${a.date}.`);
+  parts.push(`Written by ${doc.name}. ${doc.reviewLine} Published ${a.date}, last reviewed ${a.date}.`);
   parts.push(h(2, "Quick answer"), t(a.quick));
   if (a.keyPoints.length) parts.push(h(2, "Key points"), a.keyPoints.map((k) => `- ${t(k)}`).join("\n"));
   for (const s of a.sections) {

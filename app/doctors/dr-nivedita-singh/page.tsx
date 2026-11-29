@@ -3,10 +3,13 @@ import type { Metadata } from "next";
 import Body, { CRUMBS } from "@/content/pages/dr-nivedita-singh";
 import { pageJsonLd } from "@/lib/seo/schema";
 import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
+import { yearsSince } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Dr. Nivedita Singh, obstetrician and gynaecologist | Healing Touch Hospital") },
-  description: fitDescription("Dr. Nivedita Singh, obstetrician and gynaecologist at Healing Touch Hospital, Jalandhar: pregnancy care, delivery, gynae surgery and fertility."),
+  description: fitDescription(
+    `Dr. Nivedita Singh, obstetrician and gynaecologist with ${yearsSince(1999)} years of experience: pregnancy care, delivery, gynae surgery and fertility in Jalandhar.`,
+  ),
   
   alternates: {
     canonical: "/doctors/dr-nivedita-singh/",

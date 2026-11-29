@@ -1,7 +1,7 @@
 ---
 title: "Dr. Nivedita Singh, obstetrician and gynaecologist | Healing Touch Hospital"
 url: "/doctors/dr-nivedita-singh/"
-description: "Dr. Nivedita Singh, obstetrician and gynaecologist at Healing Touch Hospital, Jalandhar: pregnancy care, delivery, gynae surgery and fertility."
+description: "Dr. Nivedita Singh, obstetrician and gynaecologist with 27 years of experience: pregnancy care, delivery, gynae surgery and fertility in Jalandhar."
 group: "Core"
 reviewer: "Dr. Nivedita Singh"
 lastReviewed: "2026-11-26"
@@ -28,7 +28,7 @@ Obstetrician and gynaecologist, and director of Healing Touch Hospital. She look
 
 QualificationMBBS, GMC Chandigarh · MD, PGIMS Rohtak
 
-ExperienceMore than 20 years
+Experience27 years in obstetrics and gynaecology
 
 Registration Punjab Medical Council No. 29621
 

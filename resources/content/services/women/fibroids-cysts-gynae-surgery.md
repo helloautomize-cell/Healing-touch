@@ -205,7 +205,7 @@ Obstetrician and gynaecologist, director of Healing Touch Hospital.
 
 <img src="img/dr-nivedita-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Nivedita Singh, MBBS and MD, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Nivedita Singh, MBBS, MD (Obstetrics and Gynaecology), Punjab Medical Council No. 29621.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Women's unit
 

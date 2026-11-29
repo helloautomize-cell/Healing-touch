@@ -3,10 +3,18 @@ import type { Metadata } from "next";
 import Body, { CRUMBS } from "@/content/pages/dr-kanwal-jeet-singh";
 import { pageJsonLd } from "@/lib/seo/schema";
 import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
+import { yearsSince } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: { absolute: seoTitle("Dr. Kanwal Jeet Singh, surgeon | Healing Touch Hospital") },
-  description: fitDescription("Dr. Kanwal Jeet Singh, general and laparoscopic surgeon trained in surgical gastroenterology at SGPGIMS Lucknow. Healing Touch Hospital, Jalandhar."),
+  title: {
+    absolute: seoTitle(
+      "Dr. Kanwal Jeet Singh, GI & Laparoscopic Surgeon, Jalandhar",
+      "Dr. Kanwal Jeet Singh, GI Surgeon | Healing Touch Hospital",
+    ),
+  },
+  description: fitDescription(
+    `Dr. Kanwal Jeet Singh: ${yearsSince(1993)} years in general surgery, ${yearsSince(1999)} in GI, laparoscopic and abdominal cancer surgery. MS gold medal, SGPGIMS fellowship. Jalandhar.`,
+  ),
   
   alternates: {
     canonical: "/doctors/dr-kanwal-jeet-singh/",

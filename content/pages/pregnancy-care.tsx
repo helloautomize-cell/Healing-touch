@@ -9,7 +9,7 @@ import Image from "next/image";
 import { Spot } from "@/components/illustrations";
 import Link from "next/link";
 import RelatedGuides from "@/components/site/RelatedGuides";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 
 export default function PregnancyCareBody(): JSX.Element {
   return (
@@ -168,7 +168,7 @@ Usually once labour is well established and the pains are regular. The anaesthet
 <img src="/images/doctors/dr-nivedita-singh.jpg" alt="Dr. Nivedita Singh" loading="lazy" width={1122} height={1402} />
             </div><div>
 <span className="eyebrow">Women's unit</span><h3>Dr. Nivedita Singh</h3><p>{DOCTORS_FACTS[1].role.replace(/\.$/, ", director of Healing Touch Hospital.")}</p><ul>
-<li><span>Qualification</span>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 29621</li>
+<li><span>Experience</span>{experienceLines(DOCTORS_FACTS[1]).join(" · ")}</li><li><span>Qualification</span>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 29621</li>
               </ul><Link className="link" href="/doctors/dr-nivedita-singh/">Full profile</Link>
             </div>
           </div>{" "}<div className="reviewer">

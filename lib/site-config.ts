@@ -96,6 +96,12 @@ export const SITE = {
   },
 } as const;
 
+/** Whole years since a start year, e.g. 33 for 1993 in 2026. */
+export const yearsSince = (y: number) => new Date().getFullYear() - y;
+/** "33 years in general surgery" style lines for a doctor. */
+export const experienceLines = (d: { experience: readonly { since: number; what: string }[] }) =>
+  d.experience.map((e) => `${yearsSince(e.since)} years ${e.what}`);
+
 export const DOCTORS_FACTS = [
   {
     slug: "dr-kanwal-jeet-singh",
@@ -103,16 +109,23 @@ export const DOCTORS_FACTS = [
     name: "Dr. Kanwal Jeet Singh",
     unit: "Gut unit",
     unitColor: "#0A7CC2",
-    role: "General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.",
-    // Profile card wording (rendered without the "Senior residency" prefix below).
-    training: "Surgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000",
+    // Wording supplied by the doctor, 29 Nov 2026.
+    role: "General, gastrointestinal, laparoscopic and abdominal cancer surgeon, and gastrointestinal endoscopist.",
+    credentials: "MS (General Surgery), gold medal; Fellowship in Surgical Gastroenterology and Laparoscopic Surgery, SGPGIMS Lucknow",
+    training: "Fellowship in surgical gastroenterology and laparoscopic surgery, SGPGIMS Lucknow, 1997 to 2000",
     qualifications: [
-      "MS (General Surgery), DMC Ludhiana, 1994",
-      "Senior residency: surgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000",
+      "MS (General Surgery), gold medal, DMC Ludhiana, 1994",
+      "Fellowship in Surgical Gastroenterology and Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000",
+    ],
+    // Years are worked out from these start years, so they stay right each year
+    // (33 and 27 years in 2026, as given by the doctor).
+    experience: [
+      { since: 1993, what: "in general surgery" },
+      { since: 1999, what: "in gastrointestinal, laparoscopic and abdominal cancer surgery and GI endoscopy" },
     ],
     registration: "27683 (1992)",
     reviewLine:
-      "Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.",
+      "Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery, gold medal), Fellowship in Surgical Gastroenterology and Laparoscopic Surgery (SGPGIMS Lucknow), Punjab Medical Council No. 27683.",
     specialtySchema: ["Surgical", "Gastroenterologic"],
     alumniOf: ["DMC Ludhiana", "SGPGIMS Lucknow"], // colleges named in qualifications
     languages: ["English", "Punjabi", "Hindi"],
@@ -133,13 +146,15 @@ export const DOCTORS_FACTS = [
     unit: "Women's unit",
     unitColor: "#8E2077",
     role: "Obstetrician and gynaecologist.",
+    credentials: "MBBS; MD (Obstetrics and Gynaecology)",
+    experience: [{ since: 1999, what: "in obstetrics and gynaecology" }],
     qualifications: [
       "MBBS, GMC Chandigarh, 1996",
       "MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001",
     ],
     registration: "29621 (1997)",
     reviewLine:
-      "Medically reviewed by Dr. Nivedita Singh, MBBS and MD, Healing Touch Hospital, Jalandhar.",
+      "Medically reviewed by Dr. Nivedita Singh, MBBS, MD (Obstetrics and Gynaecology), Punjab Medical Council No. 29621.",
     specialtySchema: ["Obstetric", "Gynecologic"],
     alumniOf: ["GMC Chandigarh", "PGIMS Rohtak"], // colleges named in qualifications
     languages: ["English", "Punjabi", "Hindi"],

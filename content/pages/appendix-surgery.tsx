@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site-config";
 import Image from "next/image";
 import { Spot } from "@/components/illustrations";
 import { CardIll } from "@/components/illustrations";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 import Link from "next/link";
 import RelatedGuides from "@/components/site/RelatedGuides";
 
@@ -121,7 +121,7 @@ Yes. Appendicitis in pregnancy is treated, because a burst appendix is a bigger 
 <img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
 <span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
-<li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
+<li><span>Experience</span>{experienceLines(DOCTORS_FACTS[0]).join(" · ")}</li><li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
           </div>{" "}<div className="reviewer">

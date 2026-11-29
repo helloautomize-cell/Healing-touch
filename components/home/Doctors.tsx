@@ -1,4 +1,4 @@
-import { SITE, DOCTORS_FACTS } from "@/lib/site-config";
+import { SITE, DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 import { doctorUrl } from "@/lib/whatsapp";
 import { imgDims } from "@/lib/img-dims";
 import { Arrow, QuoteMark } from "@/components/ui/icons";
@@ -23,13 +23,14 @@ const SPREADS = [
     ],
     spec: [
       ["Qualification", <>{DOCTORS_FACTS[0].qualifications[0]}</>],
+      ["Experience", <>{experienceLines(DOCTORS_FACTS[0]).join(" · ")}</>],
       ["Registration", <>PMC No. {DOCTORS_FACTS[0].registration}</>],
       ["Languages", <>Punjabi, Hindi, English</>],
     ],
     path: [
       ["1994", "Ludhiana · Gold medal"],
       ["1995", "Chandigarh · GMCH"],
-      ["1997", "Lucknow · SGPGIMS"],
+      ["1997", "Lucknow · SGPGIMS fellowship"],
       ["2000s", "Jalandhar · Head, GI surgery"],
       [String(SITE.founded.year), "Healing Touch"],
     ],
@@ -54,6 +55,7 @@ const SPREADS = [
     ],
     spec: [
       ["Qualification", <>{DOCTORS_FACTS[1].qualifications.join(" · ")}</>],
+      ["Experience", <>{experienceLines(DOCTORS_FACTS[1]).join(" · ")}</>],
       ["Registration", <>PMC No. {DOCTORS_FACTS[1].registration}</>],
       ["Languages", <>Punjabi, Hindi, English</>],
     ],

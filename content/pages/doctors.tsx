@@ -5,7 +5,7 @@ import type { JSX } from "react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { bookUrl } from "@/lib/whatsapp";
 import { SITE } from "@/lib/site-config";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 import Link from "next/link";
 
 export default function DoctorsBody(): JSX.Element {
@@ -67,12 +67,12 @@ export default function DoctorsBody(): JSX.Element {
                   </ol>
                 </div>{" "}<div className="dr3-spec">
 <h3 className="dr3-sub">At a glance</h3><dl>
-<div><dt>Qualification</dt><dd>MS (General Surgery), DMC Ludhiana, 1994</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 27683</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
+<div><dt>Qualification</dt><dd>MS (General Surgery), gold medal, DMC Ludhiana, 1994</dd></div><div><dt>Experience</dt><dd>{experienceLines(DOCTORS_FACTS[0]).join(" · ")}</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 27683</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
                   </dl>
                 </div>
               </div>{" "}<div className="dr3-path" aria-label="Career path">
 <span className="dr3-line"><i /></span><ol>
-<li style={{ "--k": "0" }}><b>1994</b><span>Ludhiana · Gold medal</span></li><li style={{ "--k": "1" }}><b>1995</b><span>Chandigarh · GMCH</span></li><li style={{ "--k": "2" }}><b>1997</b><span>Lucknow · SGPGIMS</span></li><li style={{ "--k": "3" }}><b>2000s</b><span>Jalandhar · Head, GI surgery</span></li><li style={{ "--k": "4" }}><b>{SITE.founded.year}</b><span>Healing Touch</span></li>
+<li style={{ "--k": "0" }}><b>1994</b><span>Ludhiana · Gold medal</span></li><li style={{ "--k": "1" }}><b>1995</b><span>Chandigarh · GMCH</span></li><li style={{ "--k": "2" }}><b>1997</b><span>Lucknow · SGPGIMS fellowship</span></li><li style={{ "--k": "3" }}><b>2000s</b><span>Jalandhar · Head, GI surgery</span></li><li style={{ "--k": "4" }}><b>{SITE.founded.year}</b><span>Healing Touch</span></li>
                 </ol>
               </div>{" "}<div className="dr3-cta">
 <Link className="btn primary" href="/doctors/dr-kanwal-jeet-singh/">
@@ -123,7 +123,7 @@ export default function DoctorsBody(): JSX.Element {
                   </ol>
                 </div>{" "}<div className="dr3-spec">
 <h3 className="dr3-sub">At a glance</h3><dl>
-<div><dt>Qualification</dt><dd>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 29621</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
+<div><dt>Qualification</dt><dd>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</dd></div><div><dt>Experience</dt><dd>{experienceLines(DOCTORS_FACTS[1]).join(" · ")}</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 29621</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
                   </dl>
                 </div>
               </div>{" "}<div className="dr3-path" aria-label="Career path">

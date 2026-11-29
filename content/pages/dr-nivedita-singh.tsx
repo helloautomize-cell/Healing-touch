@@ -3,7 +3,7 @@
 /* eslint-disable @next/next/no-img-element */
 import type { JSX } from "react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, experienceLines } from "@/lib/site-config";
 import { bookUrl } from "@/lib/whatsapp";
 import { SITE } from "@/lib/site-config";
 import { Scene } from "@/components/illustrations";
@@ -22,7 +22,7 @@ export default function DrNiveditaSinghBody(): JSX.Element {
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Women's unit</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Dr. Nivedita "}<em>Singh</em>.</h1>{" "}<p className="lede">
 {DOCTORS_FACTS[1].role.replace(/\.$/, ", and director of Healing Touch Hospital.") + " She looks after pregnancy and birth, gynaecology and fertility, and she is in the hospital round the clock for women in labour."}
           </p>{" "}<div className="keyfacts" data-cascade="80">
-<div><small>Qualification</small>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</div>{" "}<div><small>Experience</small>More than 20 years</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 29621</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
+<div><small>Qualification</small>MBBS, GMC Chandigarh, 1996 · MD (Obstetrics and Gynaecology), PGIMS Rohtak, 2001</div>{" "}<div><small>Experience</small>{experienceLines(DOCTORS_FACTS[1]).join(" · ")}</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 29621</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
           </div>{" "}<div className="hero-ctas" style={{ "marginTop": "22px" }}>
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
 {"Book with Dr. Nivedita Singh "}<span className="end">

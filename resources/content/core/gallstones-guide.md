@@ -77,7 +77,7 @@ Stones form in the gallbladder, so once it is removed they do not come back ther
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026 · This guide is for education and does not replace a consultation.
+**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery, gold medal), Fellowship in Surgical Gastroenterology and Laparoscopic Surgery (SGPGIMS Lucknow), Punjab Medical Council No. 27683.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026 · This guide is for education and does not replace a consultation.
 
 Next steps
 

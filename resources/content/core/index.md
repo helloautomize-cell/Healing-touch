@@ -466,7 +466,7 @@ Gut unit**Dr. Kanwal Jeet Singh**At Healing Touch since 2011
 
 ### Dr. Kanwal Jeet *Singh*.
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+General, gastrointestinal, laparoscopic and abdominal cancer surgeon, and gastrointestinal endoscopist.
 
 > He lives on the hospital premises, so he is close by when a patient needs him.
 
@@ -480,7 +480,7 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 #### At a glance
 
 Qualification  
-MS (General Surgery), DMC Ludhiana, 1994
+MS (General Surgery), gold medal, DMC Ludhiana, 1994
 
 Registration Punjab Medical Council No. 27683
 

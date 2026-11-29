@@ -5,6 +5,7 @@ import type { JSX } from "react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { Scene } from "@/components/illustrations";
 import Link from "next/link";
+import AuthorBox from "@/components/site/AuthorBox";
 import { DOCTORS_FACTS } from "@/lib/site-config";
 import { Spot } from "@/components/illustrations";
 
@@ -15,7 +16,7 @@ export default function GallstonesGuideBody(): JSX.Element {
 <div className="wrap" style={{ "maxWidth": "900px" }}>
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Guide</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Gallstones: when does surgery "}<em>help</em>?</h1>{" "}<div className="meta" style={{ "display": "flex", "gap": "12px", "alignItems": "center", "marginTop": "22px", "color": "var(--ink-2)", "fontSize": "15.5px" }}>
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={1312} height={1199} /><span><b style={{ "color": "var(--ink)" }}>Dr. Kanwal Jeet Singh</b><br />Published November 2026 · 6 min read</span>
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={1312} height={1199} /><span>{"Written by "}<Link href="/doctors/dr-kanwal-jeet-singh/" style={{ "color": "var(--ink)", "fontWeight": 700 }}>Dr. Kanwal Jeet Singh</Link>{" · Medically reviewed by "}<b style={{ "color": "var(--ink)" }}>Dr. Kanwal Jeet Singh</b>{" in November 2026"}<br />{DOCTORS_FACTS[0].credentials + " · PMC No. 27683"}<br />Published November 2026 · Updated November 2026 · 6 min read</span>
           </div>
         </div>
       </div>
@@ -62,13 +63,7 @@ Most gallbladder operations are done by keyhole surgery through small cuts. Some
             </details>{" "}<details name="faq">
 <summary>How much does the surgery cost?</summary><p>The cost depends on the operation. A written estimate is given before admission, after the doctor examines you.</p>
             </details>
-          </div>{" "}<div className="reviewer">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" loading="lazy" width={1312} height={1199} /><div>
-<b>{DOCTORS_FACTS[0].reviewLine}</b><small>
-Published November 2026 · Last updated November 2026 · Last reviewed November 2026 · This guide is for education and does not replace a consultation.
-              </small>
-            </div>
-          </div>{" "}<h2 id="refs" className="reveal">References</h2>{" "}<ul className="refs reveal">
+          </div>{" "}<AuthorBox doctor={0} reviewed="November 2026" note="This guide is for education and does not replace a consultation." />{" "}<h2 id="refs" className="reveal">References</h2>{" "}<ul className="refs reveal">
 <li>NICE guideline CG188, Gallstone disease: diagnosis and management (2014)</li>{" "}<li>Tokyo Guidelines 2018 (TG18): diagnostic criteria and severity grading of acute cholecystitis</li>
           </ul>{" "}<p className="muted reveal" style={{ "fontSize": "14px" }}>
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.

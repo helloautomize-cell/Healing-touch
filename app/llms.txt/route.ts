@@ -1,6 +1,6 @@
 // llms.txt, generated from content and site facts — never hand-written (S3.6).
 import { allContent } from "@/lib/content";
-import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM } from "@/lib/site-config";
+import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM, experienceLines } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
 import { answersByDate } from "@/content/answers/data";
 
@@ -46,7 +46,7 @@ Markdown mirror of any page: append index.md to its URL (for example ${SITE_URL}
 
 ## Key facts
 - Name: ${SITE.name} (${SITE.tagline}), ${SITE.city}
-- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name}, ${d.role}`).join("; ")}
+- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name}, ${d.role.replace(/\.$/, "")} (${d.credentials}; ${experienceLines(d).join(", ")}; Punjab Medical Council No. ${d.registration.replace(/\s*\(.*\)$/, "")})`).join("; ")}
 - Founded: May ${SITE.founded.year}, ${SITE.city}
 - Address: ${SITE.address.lines.join(" ")}${SITE.address.pin ? " " + SITE.address.pin : ""}
 - Phones: ${SITE.phones.map((p) => p.label).join(", ")}; WhatsApp ${SITE.phones[0].label}
