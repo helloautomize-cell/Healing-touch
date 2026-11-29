@@ -28,6 +28,11 @@ const EXTRA: Record<string, string[]> = {
   ],
   "/services/gi-cancer-surgery/": ["second-opinion-before-surgery", "how-to-choose-a-surgeon-jalandhar"],
   "/services/thyroid-breast-surgery/": ["second-opinion-before-surgery", "how-to-choose-a-surgeon-jalandhar"],
+  "/services/endoscopy-colonoscopy-ercp/": [
+    "gastroenterologist-vs-surgical-gastroenterologist",
+    "gastrointestinal-problems-treatment-without-surgery",
+    "stomach-problems-see-gastro-surgeon",
+  ],
   "/services/piles-fissure-fistula/": [
     "gastrointestinal-problems-treatment-without-surgery",
     "stomach-problems-see-gastro-surgeon",
