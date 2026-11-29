@@ -29,6 +29,10 @@ const BOTS = [
   "YouBot",
   "DiffBot",
   "Bytespider",
+  "GoogleOther",
+  "Google-CloudVertexBot",
+  "DuckAssistBot",
+  "Meta-ExternalFetcher",
 ];
 
 export function GET() {
@@ -37,7 +41,7 @@ export function GET() {
   if (isIndexable) {
     lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "");
     for (const bot of BOTS) {
-      lines.push(`User-agent: ${bot}`, "Allow: /", "");
+      lines.push(`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "");
     }
   } else {
     lines.push("User-agent: *", "Disallow: /", "");

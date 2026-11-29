@@ -14,7 +14,9 @@ export function seoTitle(base: string, ...fallbacks: string[]): string {
   const room = Math.max(0, 60 - suffix.length);
   const head = base.replace(SUFFIX_RE, "").slice(0, room);
   const cut = head.lastIndexOf(" ");
-  return (cut > 20 ? head.slice(0, cut) : head).trimEnd() + suffix;
+  // never end on a dangling ":" "," "&" or dash
+  const out = (cut > 20 ? head.slice(0, cut) : head).trimEnd().replace(/[\s:;,&\-–—]+$/, "");
+  return out + suffix;
 }
 
 /** Trims at the last sentence end inside 160 chars; falls back to a word cut. */

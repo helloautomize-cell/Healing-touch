@@ -2,6 +2,7 @@
 import { allContent } from "@/lib/content";
 import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
+import { answersByDate } from "@/content/answers/data";
 
 const CONFIRM = /\[\s*CONFIRM|\{\{\s*TODO/i;
 
@@ -19,8 +20,21 @@ export function GET() {
   );
 
   const line = (s: string) => s;
+  const answers = answersByDate();
+  const answerItem = (a: (typeof answers)[number]) =>
+    `- [${a.h1}](${SITE_URL}/guides/${a.slug}/): ${a.description}`;
+  const gutAnswers = answers.filter((a) => a.doctor === 0);
+  const womenAnswers = answers.filter((a) => a.doctor === 1);
+  // one line per Punjabi/Hindi word, with the page it belongs to
+  const words = new Map<string, string[]>();
+  for (const [slug, w] of Object.entries(SITE.localWords)) {
+    const p = pages.find((x) => x.slug === slug);
+    if (!p) continue;
+    const label = p.fm.title.replace(/\s*\|.*$/, "").trim();
+    words.set(w, [...(words.get(w) ?? []), `${label} (${SITE_URL}${p.fm.url})`]);
+  }
   const item = (p: (typeof pages)[number]) =>
-    `- [${p.fm.title.replace(/\s*\|.*$/, "").trim()}](${SITE_URL}${p.fm.url}) — ${p.fm.description}`;
+    `- [${p.fm.title.replace(/\s*\|.*$/, "").trim()}](${SITE_URL}${p.fm.url}): ${p.fm.description}`;
 
   const out = `# ${SITE.name}, ${SITE.city}
 
@@ -32,7 +46,7 @@ Markdown mirror of any page: append index.md to its URL (for example ${SITE_URL}
 
 ## Key facts
 - Name: ${SITE.name} (${SITE.tagline}), ${SITE.city}
-- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name} — ${d.role}`).join("; ")}
+- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name}, ${d.role}`).join("; ")}
 - Founded: May ${SITE.founded.year}, ${SITE.city}
 - Address: ${SITE.address.lines.join(" ")}${SITE.address.pin ? " " + SITE.address.pin : ""}
 - Phones: ${SITE.phones.map((p) => p.label).join(", ")}; WhatsApp ${SITE.phones[0].label}
@@ -48,12 +62,15 @@ ${services
   .slice(0, 16)
   .join("\n")}
 
+## More questions, each answered on its own page
+${answers.map((a) => `- ${a.h1} ${SITE_URL}/guides/${a.slug}/`).join("\n")}
+
 ## Which doctor for my problem
 For stomach, liver, gallbladder, bowel, hernia, piles, appendix, thyroid or breast problems, see ${DOCTORS_FACTS[0].name} in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see ${DOCTORS_FACTS[1].name} in the women's unit. If unsure, message the hospital and they will tell you.
 
 ## Words patients use (English and Punjabi)
-${Object.values(SITE.localWords)
-  .map((w) => `- ${w}`)
+${[...words]
+  .map(([w, where]) => `- "${w}": ${where.join("; ")}`)
   .join("\n")}
 
 ## Services
@@ -61,6 +78,12 @@ ${services.map(item).join("\n")}
 
 ## Guides
 ${guides.map(item).join("\n")}
+
+## Answer guides: surgery and digestive problems (reviewed by ${DOCTORS_FACTS[0].name})
+${gutAnswers.map(answerItem).join("\n")}
+
+## Answer guides: pregnancy, gynaecology and fertility (reviewed by ${DOCTORS_FACTS[1].name})
+${womenAnswers.map(answerItem).join("\n")}
 
 ## About, contact and patients from other cities
 ${core.map(item).join("\n")}

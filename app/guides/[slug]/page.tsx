@@ -20,10 +20,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const a = getAnswer(slug);
   if (!a) return {};
   return {
-    title: { absolute: seoTitle(`${a.title} | Healing Touch Hospital`) },
+    title: {
+      absolute: seoTitle(
+        `${a.seoTitle ?? a.title} | Healing Touch Hospital`,
+        `${a.seoTitle ?? a.title} | Healing Touch`,
+        a.seoTitle ?? a.title,
+        `${a.title.split(":")[0]} | Healing Touch`,
+        a.title.split(":")[0],
+      ),
+    },
     description: fitDescription(a.description),
     openGraph: { type: "article", publishedTime: a.date, modifiedTime: a.date },
-    alternates: { canonical: `/guides/${a.slug}/` },
+    alternates: {
+      canonical: `/guides/${a.slug}/`,
+      types: { "text/markdown": `/guides/${a.slug}/index.md` },
+    },
   };
 }
 
@@ -63,6 +74,7 @@ function jsonLd(a: Answer): string {
         articleSection: "Patient guides",
         keywords: a.keywords.join(", "),
         citation: a.refs,
+        image: abs(`/images/doctors/${docSlug}.jpg`),
         author: docRef,
         reviewedBy: docRef,
         publisher: { "@id": `${SITE_URL}/#organization` },

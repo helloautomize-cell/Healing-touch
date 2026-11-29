@@ -46,6 +46,7 @@ function addressNode() {
     streetAddress: SITE.address.lines.join(" ").replace(/,$/, ""),
     addressLocality: SITE.city,
     addressRegion: "Punjab",
+    ...(SITE.address.pin ? { postalCode: SITE.address.pin } : {}),
     addressCountry: "IN",
   };
 }

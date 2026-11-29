@@ -2,6 +2,8 @@
 import { allContent, plainBody } from "@/lib/content";
 import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
+import { answersByDate } from "@/content/answers/data";
+import { answerPlain } from "@/lib/answers-text";
 
 export function GET() {
   const header = `${SITE.name}, ${SITE.city}
@@ -29,6 +31,12 @@ ${SITE.privateFacts.map((f) => f.phrase).join("\n")}
       : [p.fm.reviewer, p.fm.lastReviewed].filter(Boolean).join(", ") || "Not dated";
     return `${bar}\n${type}: ${p.fm.title.replace(/\s*\|.*$/, "").trim()}\nURL: ${SITE_URL}${p.fm.url}\nLast reviewed: ${reviewed}\n\n${plainBody(p)}`;
   });
+
+  const answerBlocks = answersByDate().map(
+    (a) =>
+      `${"=".repeat(72)}\nANSWER: ${a.h1}\nURL: ${SITE_URL}/guides/${a.slug}/\nLast reviewed: ${DOCTORS_FACTS[a.doctor].name}, ${a.date}\n\n${answerPlain(a)}`,
+  );
+  blocks.push(...answerBlocks);
 
   const footer = `${"=".repeat(72)}
 Medical review: every medical page names its reviewing doctor and last-reviewed date.

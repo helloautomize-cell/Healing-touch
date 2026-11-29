@@ -10,6 +10,8 @@ export type AnswerBlock =
 export type Answer = {
   slug: string;
   title: string;
+  /** Optional shorter <title> when `title` is over 60 characters. */
+  seoTitle?: string;
   description: string;
   doctor: 0 | 1;
   category: string;
