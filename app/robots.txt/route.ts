@@ -1,4 +1,6 @@
-// robots.txt as a route handler so it can switch per environment (S3.1).
+// robots.txt as a route handler so preview hosts stay disallowed while the
+// live custom domain is crawlable (S3.1).
+import { headers } from "next/headers";
 import { isIndexable } from "@/lib/indexing";
 import { SITE } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
@@ -35,10 +37,12 @@ const BOTS = [
   "Meta-ExternalFetcher",
 ];
 
-export function GET() {
+export async function GET() {
+  const host = ((await headers()).get("host") ?? "").toLowerCase();
+  const preview = host.endsWith(".vercel.app") || !!process.env.PREVIEW_PASSWORD;
   const lines: string[] = [];
   lines.push(`# ${SITE.agency.credit} — ${SITE.agency.url}`);
-  if (isIndexable) {
+  if (isIndexable && !preview) {
     lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "");
     for (const bot of BOTS) {
       lines.push(`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "");

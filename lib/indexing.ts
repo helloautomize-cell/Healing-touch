@@ -1,5 +1,3 @@
-// Indexing switch (SEO standard S2): production is indexable by default;
-// previews and local builds stay noindex unless NEXT_PUBLIC_ALLOW_INDEXING.
-export const isIndexable =
-  process.env.VERCEL_ENV === "production" ||
-  process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
+// Indexing switch (SEO standard S2): the canonical domain is live, so the
+// public build is indexable. *.vercel.app hosts still get noindex headers in proxy.ts.
+export const isIndexable = true;
