@@ -98,16 +98,16 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
           </div>{" "}
 {a.sections.map((s, i) => (
   <Fragment key={i}>
-<h2 className="reveal">{s.h}</h2>
+{s.h ? <h2 className="reveal">{s.h}</h2> : null}
 {s.blocks.map((b, j) => <Block key={j} b={b} />)}
   </Fragment>
-))}{" "}<h2 className="reveal">From the clinic</h2>{" "}<p><Inline text={a.clinic} /></p>{" "}<div className="urgent">
+))}{" "}{a.clinic ? (<><h2 className="reveal">From the clinic</h2><p><Inline text={a.clinic} /></p></>) : null}{" "}{a.urgent.length ? (<div className="urgent">
 <h3>{a.urgentLead}</h3><ul>
 {a.urgent.map((u, i) => <li key={i}><Inline text={u} /></li>)}
             </ul><p style={{ "margin": "0" }}>{"In an emergency, call "}<b>108</b>{" or "}<b>112</b>.</p>
-          </div>{" "}<h2 className="reveal">A note from the doctor</h2>{" "}<p className="scrub" style={{ "fontFamily": "var(--display)", "fontSize": "clamp(20px,2vw,25px)", "lineHeight": "1.4", "color": "var(--ink)", "margin": "22px 0" }}>
+          </div>) : null}{" "}{a.note ? (<><h2 className="reveal">A note from the doctor</h2>{" "}<p className="scrub" style={{ "fontFamily": "var(--display)", "fontSize": "clamp(20px,2vw,25px)", "lineHeight": "1.4", "color": "var(--ink)", "margin": "22px 0" }}>
 <Inline text={a.note} />
-          </p>{" "}<h2 className="reveal">Questions</h2>{" "}<div className="faq-list">
+          </p></>) : null}{" "}<h2 className="reveal">Questions</h2>{" "}<div className="faq-list">
 {a.faqs.map((f, i) => (
 <details key={i} name="faq" open={i === 0}>
 <summary>{f.q}</summary><p><Inline text={f.a} /></p>

@@ -41,7 +41,7 @@ function render(a: Answer, md: boolean): string {
   parts.push(h(2, "Quick answer"), t(a.quick));
   if (a.keyPoints.length) parts.push(h(2, "Key points"), a.keyPoints.map((k) => `- ${t(k)}`).join("\n"));
   for (const s of a.sections) {
-    parts.push(h(2, s.h));
+    if (s.h) parts.push(h(2, s.h));
     for (const b of s.blocks) parts.push(block(b, md));
   }
   if (a.clinic) parts.push(h(2, "From the clinic"), t(a.clinic));
