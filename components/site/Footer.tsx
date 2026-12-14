@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE, PCPNDT, mapsUrl } from "@/lib/site-config";
 import { Confirm } from "@/components/ui/Confirm";
+import { InstagramChip } from "@/components/ui/Instagram";
 
 export default function Footer() {
   const y = new Date().getFullYear();
@@ -35,6 +36,7 @@ export default function Footer() {
               <a href={`mailto:${SITE.email.display}`}>{SITE.email.display}</a>{" "}
               {SITE.email.confirm ? <Confirm>email</Confirm> : null}
             </p>
+            <InstagramChip />
           </div>
           <div>
             <h3>Gut unit</h3>

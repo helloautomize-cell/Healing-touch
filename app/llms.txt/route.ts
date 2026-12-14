@@ -54,6 +54,7 @@ Markdown mirror of any page: append index.md to its URL (for example ${SITE_URL}
 - Languages: ${SITE.languages.join(", ")}
 ${SITE.privateFacts.map((f) => `- ${f.phrase}`).join("\n")}
 - Directions: ${SITE.profiles.googleMaps}
+- Instagram: ${SITE.profiles.instagram}
 
 ## Questions patients ask, and the page that answers each
 ${services

@@ -216,4 +216,6 @@ Is cashless insurance accepted? Bring your insurance card and policy papers, and
 
 1-B, Golden Avenue, Phase 2, near the petrol pump, Urban Estate Phase I, Jalandhar.
 
+Or see the hospital on Instagram: [@healingtouchgastrogynaehosp](https://www.instagram.com/healingtouchgastrogynaehosp/)
+
 Travelling in for care? Plan the trip from outside Jalandhar

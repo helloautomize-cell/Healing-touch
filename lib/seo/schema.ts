@@ -37,6 +37,7 @@ export function organizationNode(): Node {
     url: SITE_URL,
     logo: abs("/images/brand/logo-emblem.svg"),
     founder: DOCTORS_FACTS.map((d) => ({ "@id": `${SITE_URL}/${d.id}` })),
+    ...(SITE.profiles.instagram ? { sameAs: [SITE.profiles.instagram] } : {}),
   };
 }
 
@@ -133,9 +134,7 @@ export function clinicNode(full = false): Node {
       })),
     ],
     ...(SITE.profiles.googleMaps ? { hasMap: SITE.profiles.googleMaps } : {}),
-    ...(SITE.profiles.googleMaps
-      ? { sameAs: [SITE.profiles.googleMaps, SITE.profiles.practo, SITE.profiles.justdial].filter(Boolean) }
-      : {}),
+    sameAs: [SITE.profiles.googleMaps, SITE.profiles.practo, SITE.profiles.justdial, SITE.profiles.instagram].filter(Boolean),
   };
   if (full) {
     // Both units sit inside the hospital: same address, phone, hours and geo.

@@ -10,6 +10,7 @@ import Link from "next/link";
 import { Scene } from "@/components/illustrations";
 import LazyMap from "@/components/site/LazyMap";
 import { mapsUrl } from "@/lib/site-config";
+import { InstagramLink } from "@/components/ui/Instagram";
 
 export default function ContactBody(): JSX.Element {
   return (
@@ -86,7 +87,7 @@ Open 24 hours<br /><span className="status" style={{ "marginTop": "8px" }}><span
               </span>
             </div>{" "}<div>
 <small>Phone</small><span><a href={"tel:"+SITE.phones[0].tel}>{SITE.phones[0].label}</a><br /><a href={"tel:"+SITE.phones[1].tel}>{SITE.phones[1].label}</a></span>
-            </div>{" "}<div><small>Emergency</small><span style={{ "color": "var(--alert)", "fontWeight": "600" }}>Medical emergency? Call 108 or 112</span></div>
+            </div>{" "}{SITE.profiles.instagram ? <div><small>Instagram</small><span><InstagramLink /></span></div> : null}{" "}<div><small>Emergency</small><span style={{ "color": "var(--alert)", "fontWeight": "600" }}>Medical emergency? Call 108 or 112</span></div>
           </div>
         </div>
       </div>

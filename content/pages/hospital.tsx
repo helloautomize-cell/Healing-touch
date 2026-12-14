@@ -7,6 +7,7 @@ import { SITE } from "@/lib/site-config";
 import Link from "next/link";
 import { Scene } from "@/components/illustrations";
 import { mapsUrl } from "@/lib/site-config";
+import { InstagramLink } from "@/components/ui/Instagram";
 
 export default function HospitalBody(): JSX.Element {
   return (
@@ -167,7 +168,7 @@ A twin room with monitors and a ventilator, for patients who need closer care af
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link><a className="btn" href={mapsUrl("dir")} target="_blank" rel="noopener">Get directions</a>
-        </div>
+        </div>{" "}{SITE.profiles.instagram ? <p className="ig-note">{"Or see the hospital on Instagram: "}<InstagramLink /></p> : null}
       </div>
     </section>
     </>

@@ -3,6 +3,7 @@ import { SITE, mapsUrl } from "@/lib/site-config";
 import { bookUrl } from "@/lib/whatsapp";
 import { Arrow, Spectrum, Rule } from "@/components/ui/icons";
 import { Confirm } from "@/components/ui/Confirm";
+import { InstagramLink } from "@/components/ui/Instagram";
 import StatusChip from "@/components/site/StatusChip";
 import LazyMap from "@/components/site/LazyMap";
 
@@ -170,6 +171,8 @@ export function Faq() {
     ["Do I need an appointment?", "Yes, please book first. Send a WhatsApp or call, and we will confirm a time. This keeps waiting short, because the doctors are often in the operation theatre."],
     ["What should I bring to my first visit?", "All your old reports, scans and prescriptions, a list of the medicines you take, and one family member if you like. If you are pregnant, bring your antenatal card."],
     ["Is keyhole surgery right for me?", <>Many gallbladder, hernia, <Link href="/services/appendix-surgery/">appendix</Link> and gynae operations can be done through small cuts. The doctor decides after examining you and seeing your reports, and explains why one method suits you better.</>],
+    ["I am overweight or obese. Should I have weight loss surgery (bariatric surgery), or take weight loss injections like Ozempic or Wegovy, as so many people are doing?", ["Weight loss surgery is not only dangerous, it totally and permanently destroys the anatomy and physiology of your gastrointestinal tract.", "The injections are dangerous too. They do reduce weight, but at the huge cost of serious, lifelong side effects. We would not suggest you go in for either of them.", "To explain the why and the what in your case, we would like to go deeper into your body indices and test results."]],
+    ["Should I go to the gym to get fit?", ["Be clear that going to the gym is for body building, not for physical fitness.", "Physical fitness needs more modest activity, like jogging in a park, cycling or swimming, matched to a calculated energy expenditure based on your body indices.", "We specialise in charting out the diet and activity your body needs for physical fitness, based on your body characteristics. We do not recommend going to the gym."]],
     ["Can I have a painless delivery?", "An epidural can be offered to most women in labour. Your doctor and the anaesthetist check that it is safe for you, and you can decide on the day."],
     ["Do you accept health insurance?", <>Please ask at reception for the current list of insurance and cashless panels. <Confirm>insurance and TPA panels</Confirm></>],
     ["What does the consultation cost?", "The consultation fee is shared at the time of booking. Call or WhatsApp and we will tell you before you confirm a time."],
@@ -195,6 +198,12 @@ export function Faq() {
             <div>
               <b>Phone and WhatsApp</b>{SITE.phones[0].label} · {SITE.phones[1].label}
             </div>
+            {SITE.profiles.instagram ? (
+              <div>
+                <b>Instagram</b>
+                <InstagramLink />
+              </div>
+            ) : null}
             <div>
               <b>Emergency</b>
               <span className="em">Medical emergency? Call 108 or 112</span>
@@ -205,7 +214,7 @@ export function Faq() {
           {faqs.map(([q, a], i) => (
             <details key={q as string} name="faq" open={i === 0}>
               <summary>{q}</summary>
-              <p>{a}</p>
+              {Array.isArray(a) ? (a as string[]).map((para) => <p key={para}>{para}</p>) : <p>{a}</p>}
             </details>
           ))}
           <p className="reviewer">

@@ -1361,3 +1361,18 @@ header.site.scrolled .brand .logo{height:48px}
 .phone-mock .mbar a:first-child{background:rgba(0,0,0,.22)}
 .phone-mock .mbar svg{width:20px;height:20px}
 .sg-note{font-size:14.5px;color:var(--ink-2)}
+
+/* Instagram: footer chip, contact row, inline link */
+.f-social{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:8px 18px 8px 8px;min-height:48px;border:1px solid rgba(246,239,226,.22);border-radius:999px;text-decoration:none!important;opacity:1!important;transition:background .25s,border-color .25s,transform .25s}
+.f-social:hover,.f-social:focus-visible{background:rgba(246,239,226,.08);border-color:var(--panel-accent);transform:translateY(-2px)}
+.f-social-ico{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--panel-accent);color:var(--panel);flex:none}
+.f-social-ico svg{width:20px;height:20px}
+.f-social small{display:block;font-family:var(--label);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,239,226,.7)}
+.f-social b{display:block;font-weight:600;font-size:14.5px;overflow-wrap:anywhere}
+.ig-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+.ig-link svg{width:20px;height:20px;color:var(--accent);flex:none}
+.ig-link:hover{color:var(--accent)}
+.ig-note{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;color:var(--ink-2);font-size:16px}
+.nap .ig-link{justify-self:start}
+.faq details p:not(:last-child){padding-bottom:12px}
+.faq-list details p:not(:last-child){margin-bottom:12px}

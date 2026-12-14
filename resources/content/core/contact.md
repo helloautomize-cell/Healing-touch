@@ -54,6 +54,8 @@ OPDMonday to Saturday
 Phone[+91 84274 68855](tel:+918427468855)  
 [+91 98148 28536](tel:+919814828536)
 
+Instagram[@healingtouchgastrogynaehosp](https://www.instagram.com/healingtouchgastrogynaehosp/)
+
 EmergencyMedical emergency? Call 108 or 112
 
 Plan your visit

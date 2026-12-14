@@ -14,6 +14,10 @@ faqs:
     a: "All your old reports, scans and prescriptions, a list of the medicines you take, and one family member if you like. If you are pregnant, bring your antenatal card."
   - q: "Is keyhole surgery right for me?"
     a: "Many gallbladder, hernia, appendix and gynae operations can be done through small cuts. The doctor decides after examining you and seeing your reports, and explains why one method suits you better."
+  - q: "I am overweight or obese. Should I have weight loss surgery (bariatric surgery), or take weight loss injections like Ozempic or Wegovy, as so many people are doing?"
+    a: "Weight loss surgery is not only dangerous, it totally and permanently destroys the anatomy and physiology of your gastrointestinal tract. The injections are dangerous too. They do reduce weight, but at the huge cost of serious, lifelong side effects. We would not suggest you go in for either of them. To explain the why and the what in your case, we would like to go deeper into your body indices and test results."
+  - q: "Should I go to the gym to get fit?"
+    a: "Be clear that going to the gym is for body building, not for physical fitness. Physical fitness needs more modest activity, like jogging in a park, cycling or swimming, matched to a calculated energy expenditure based on your body indices. We specialise in charting out the diet and activity your body needs for physical fitness, based on your body characteristics. We do not recommend going to the gym."
   - q: "Can I have a painless delivery?"
     a: "An epidural can be offered to most women in labour. Your doctor and the anaesthetist check that it is safe for you, and you can decide on the day."
   - q: "Do you accept health insurance?"
@@ -596,6 +600,8 @@ Before you book
 
 **Phone and WhatsApp**+91 84274 68855 · +91 98148 28536
 
+**Instagram**[@healingtouchgastrogynaehosp](https://www.instagram.com/healingtouchgastrogynaehosp/)
+
 **Emergency**Medical emergency? Call 108 or 112
 
 Do I need an appointment?
@@ -609,6 +615,22 @@ All your old reports, scans and prescriptions, a list of the medicines you take,
 Is keyhole surgery right for me?
 
 Many gallbladder, hernia, appendix and gynae operations can be done through small cuts. The doctor decides after examining you and seeing your reports, and explains why one method suits you better.
+
+I am overweight or obese. Should I have weight loss surgery (bariatric surgery), or take weight loss injections like Ozempic or Wegovy, as so many people are doing?
+
+Weight loss surgery is not only dangerous, it totally and permanently destroys the anatomy and physiology of your gastrointestinal tract.
+
+The injections are dangerous too. They do reduce weight, but at the huge cost of serious, lifelong side effects. We would not suggest you go in for either of them.
+
+To explain the why and the what in your case, we would like to go deeper into your body indices and test results.
+
+Should I go to the gym to get fit?
+
+Be clear that going to the gym is for body building, not for physical fitness.
+
+Physical fitness needs more modest activity, like jogging in a park, cycling or swimming, matched to a calculated energy expenditure based on your body indices.
+
+We specialise in charting out the diet and activity your body needs for physical fitness, based on your body characteristics. We do not recommend going to the gym.
 
 Can I have a painless delivery?
 

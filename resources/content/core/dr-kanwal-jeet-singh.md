@@ -10,6 +10,10 @@ previewFile: "resources/preview/dr-kanwal-jeet-singh.html"
 faqs:
   - q: "Does he do keyhole surgery?"
     a: "Yes. Many gallbladder, hernia and appendix operations are done by keyhole (laparoscopic) surgery through small cuts. Sometimes open surgery is safer, and he explains why before you agree."
+  - q: "I am overweight or obese. Should I have weight loss surgery (bariatric surgery), or take weight loss injections like Ozempic or Wegovy, as so many people are doing?"
+    a: "Weight loss surgery is not only dangerous, it totally and permanently destroys the anatomy and physiology of your gastrointestinal tract. The injections are dangerous too. They do reduce weight, but at the huge cost of serious, lifelong side effects. We would not suggest you go in for either of them. To explain the why and the what in your case, we would like to go deeper into your body indices and test results."
+  - q: "Should I go to the gym to get fit?"
+    a: "Be clear that going to the gym is for body building, not for physical fitness. Physical fitness needs more modest activity, like jogging in a park, cycling or swimming, matched to a calculated energy expenditure based on your body indices. We specialise in charting out the diet and activity your body needs for physical fitness, based on your body characteristics. We do not recommend going to the gym."
   - q: "Can he see me if I was operated on elsewhere?"
     a: "Yes. Problems after an earlier operation, such as bile leaks or a repeat hernia, are part of his work. Bring the operation notes and discharge papers from the other hospital."
   - q: "Is he available in an emergency?"
@@ -179,6 +183,22 @@ Questions
 Does he do keyhole surgery?
 
 Yes. Many gallbladder, hernia and appendix operations are done by keyhole (laparoscopic) surgery through small cuts. Sometimes open surgery is safer, and he explains why before you agree.
+
+I am overweight or obese. Should I have weight loss surgery (bariatric surgery), or take weight loss injections like Ozempic or Wegovy, as so many people are doing?
+
+Weight loss surgery is not only dangerous, it totally and permanently destroys the anatomy and physiology of your gastrointestinal tract.
+
+The injections are dangerous too. They do reduce weight, but at the huge cost of serious, lifelong side effects. We would not suggest you go in for either of them.
+
+To explain the why and the what in your case, we would like to go deeper into your body indices and test results.
+
+Should I go to the gym to get fit?
+
+Be clear that going to the gym is for body building, not for physical fitness.
+
+Physical fitness needs more modest activity, like jogging in a park, cycling or swimming, matched to a calculated energy expenditure based on your body indices.
+
+We specialise in charting out the diet and activity your body needs for physical fitness, based on your body characteristics. We do not recommend going to the gym.
 
 Can he see me if I was operated on elsewhere?
 

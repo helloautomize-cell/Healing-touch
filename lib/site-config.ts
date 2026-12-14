@@ -93,6 +93,8 @@ export const SITE = {
     googleMapsDir: "https://www.google.com/maps/dir/?api=1&destination=Healing+Touch+Gastrosurgery+%26+Gynaecology+Hospital+Jalandhar",
     practo: "https://www.practo.com/jalandhar/hospital/healing-touch-gastrosurgery-and-gynae-hospital-golden-avenue",
     justdial: "", // no Justdial listing found; also on Lybrate, Bajaj Finserv, eka.care, Cloudnine (NS)
+    instagram: "https://www.instagram.com/healingtouchgastrogynaehosp/", // the hospital's only social account (sent by the doctor, December 2026)
+    instagramHandle: "@healingtouchgastrogynaehosp",
   },
 } as const;
 
