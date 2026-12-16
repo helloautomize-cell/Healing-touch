@@ -13,6 +13,13 @@ const DOC_IMG = [
   { name: "Dr. Nivedita Singh", src: "/images/doctors/dr-nivedita-singh.jpg", w: 1122, h: 1402 },
 ] as const;
 
+const MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] as const;
+
+function cardDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${MONTHS_SHORT[m - 1]} ${y}`;
+}
+
 export default function HealthLibraryBody(): JSX.Element {
   return (
     <>
@@ -31,7 +38,7 @@ Plain-language guides written and checked by our two doctors. They explain a con
 <div className="cov"><Spot k="gall" cls="spot" /></div><div className="bd">
 <span className="eyebrow">Gut unit · Guide</span><h2>Gallstones: when does surgery help?</h2><p className="muted" style={{ "margin": "0" }}>
 Most gallstones never cause trouble. Here is how to tell when they need treatment, and what the operation involves.
-              </p><div className="meta"><img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" width={1312} height={1199} />Dr. Kanwal Jeet Singh · 6 min read</div>
+              </p><div className="meta"><img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" width={1312} height={1199} /><span className="meta-text"><span>Dr. Kanwal Jeet Singh</span><span>6 min read · <time dateTime="2026-11">Nov 2026</time></span></span></div>
             </div>
           </Link>
         </div>{" "}<div className="sec-head reveal rule-draw" style={{ "marginTop": "clamp(40px,5vw,64px)" }}>
@@ -44,7 +51,7 @@ Most gallstones never cause trouble. Here is how to tell when they need treatmen
 <div className="cov"><Spot k={a.icon} cls="spot" /></div><div className="bd">
 <span className="eyebrow">{a.category}</span><h2>{a.h1}</h2><p className="muted" style={{ "margin": "0" }}>
 {a.description}
-              </p><div className="meta"><img src={d.src} alt="" width={d.w} height={d.h} loading="lazy" />{d.name} · {a.readMin} min read</div>
+              </p><div className="meta"><img src={d.src} alt="" width={d.w} height={d.h} loading="lazy" /><span className="meta-text"><span>{d.name}</span><span>{a.readMin} min read · <time dateTime={a.date}>{cardDate(a.date)}</time></span></span></div>
             </div>
           </Link>
   );

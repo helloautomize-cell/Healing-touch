@@ -721,6 +721,8 @@ nav.main a[aria-current="page"]{background:var(--paper-2)}
 .post-card h3,.post-card h2{font-size:23px}
 .post-card .meta{display:flex;gap:10px;align-items:center;color:var(--ink-2);font-size:14.5px}
 .post-card .meta img{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.post-card .meta-text{display:flex;flex-wrap:wrap;column-gap:8px;row-gap:2px;min-width:0}
+.post-card .meta-text time{white-space:nowrap}
 .post-card.feature{grid-column:span 2;flex-direction:row}
 .post-card.feature .cov{aspect-ratio:auto;flex:1;min-height:300px}
 .post-card.feature .bd{flex:1;align-content:center;padding:36px}
