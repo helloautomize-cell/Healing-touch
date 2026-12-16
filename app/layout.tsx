@@ -8,6 +8,7 @@ import { websiteNode, organizationNode } from "@/lib/seo/schema";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import MobileBar from "@/components/site/MobileBar";
+import { DesktopQuickActions } from "@/components/site/DesktopQuickActions";
 import CookieBanner from "@/components/site/CookieBanner";
 import SiteEffects from "@/components/site/SiteEffects";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -116,6 +117,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="top">{children}</main>
         <Footer />
         <MobileBar />
+        <DesktopQuickActions />
         <CookieBanner />
         {/* Speed Insights script only exists on Vercel; locally it 404s */}
         {process.env.VERCEL ? <SpeedInsights /> : null}
