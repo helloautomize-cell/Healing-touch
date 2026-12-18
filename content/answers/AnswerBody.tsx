@@ -5,7 +5,8 @@ import { Fragment, type JSX, type ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { Spot } from "@/components/illustrations";
-import { DOCTORS_FACTS } from "@/lib/site-config";
+import { DOCTORS_FACTS, SITE } from "@/lib/site-config";
+import { bookUrl, doctorUrl } from "@/lib/whatsapp";
 import { ANSWERS, type Answer, type AnswerBlock } from "./data";
 
 const DOCTOR_META = [
@@ -114,7 +115,11 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
             </details>
 ))}
           </div>{" "}<h2 className="reveal">{a.consultTitle}</h2>{" "}
-{a.consult.map((c, i) => <p key={i}><Inline text={c} /></p>)}{" "}<div className="reviewer">
+{a.consult.map((c, i) => <p key={i}><Inline text={c} /></p>)}{" "}<div className="row" style={{ display: "flex", flexWrap: "wrap", gap: 12, margin: "22px 0 34px" }}>
+<a className="btn primary" target="_blank" rel="noopener" href={bookUrl(a.h1)}>Book a consultation<span className="end"><Arrow /></span></a>
+<a className="btn wa" target="_blank" rel="noopener" href={doctorUrl(doc.name)}>Ask {doc.name.split(" ").slice(0, 2).join(" ")} on WhatsApp</a>
+<a className="btn" href={`tel:${SITE.phones[0].tel}`}>Call the hospital</a>
+          </div>{" "}<div className="reviewer">
 <img src={`/images/doctors/${doc.slug}.jpg`} alt="" loading="lazy" width={doc.w} height={doc.h} /><div>
 <b>{DOCTORS_FACTS[a.doctor].reviewLine}</b><small>
 Published {date} · Last reviewed {date} · This page is for general information and does not replace a consultation.
