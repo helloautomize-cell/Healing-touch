@@ -29,7 +29,7 @@ export const SITE = {
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3406.99!2d75.5943093!3d31.299028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a5bb9d3e41c7f%3A0x10bdb79142987809!2sHealing%20Touch%20Gastrosurgery%20%26%20Gynaecology%20Hospital!5e0!3m2!1sen!2sin!4v1732434000000!5m2!1sen!2sin",
   // Official-format pb embed built from the verified GBP listing (share link below).
   legalLastUpdated: "November 2026",
-  gaId: "", // [CONFIRM: real GA4 ID at launch]
+  gaId: "G-TN4ZYDHNLT", // GA4 property: Healing Touch Hospital
   agency: {
     credit: "Powered by Automize Media Labs",
     name: "Automize Media Labs",
