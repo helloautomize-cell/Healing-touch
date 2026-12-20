@@ -69,7 +69,7 @@ const nextConfig: NextConfig = {
           "font-src 'self'",
           // Google Maps embed (lazy) and YouTube-nocookie facades only.
           "frame-src https://www.google.com https://www.youtube-nocookie.com",
-          "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://vitals.vercel-insights.com",
+          "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://vitals.vercel-insights.com",
           "object-src 'none'",
           "base-uri 'self'",
           "form-action 'self' https://wa.me",

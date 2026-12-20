@@ -21,8 +21,10 @@ function loadGA(id: string) {
   s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
   document.head.appendChild(s);
   window.dataLayer = window.dataLayer || [];
-  window.gtag = function (...args: unknown[]) {
-    window.dataLayer!.push(args);
+  window.gtag = function (..._args: unknown[]) {
+    // gtag.js only reads Arguments objects, not arrays.
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer!.push(arguments);
   };
   // Consent Mode v2: ad signals always denied, analytics only after consent.
   window.gtag("consent", "default", {
