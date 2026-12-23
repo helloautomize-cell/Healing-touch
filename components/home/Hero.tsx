@@ -131,7 +131,7 @@ export default function Hero() {
           <b>Gut surgery</b> and <b>women's health</b>
         </div>
         <div>
-          <small>Your doctors</small>MS, Surgery · MD
+          <small>Your doctors</small>MS Gold Medalist (General Surgery) · MD
         </div>
         <div className="hero-foot-side">
           <div className="shot" id="shot">
