@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Doctors | Healing Touch Hospital, Jalandhar") },
-  description: fitDescription("Dr. Kanwal Jeet Singh, surgeon, and Dr. Nivedita Singh, obstetrician and gynaecologist, at Healing Touch Hospital, Jalandhar."),
+  description: fitDescription("Dr. Kanwaljeet Singh, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, and Dr. Nivedita Singh, obstetrician and gynaecologist, at Healing Touch Hospital, Jalandhar."),
   
   alternates: {
     canonical: "/doctors/",

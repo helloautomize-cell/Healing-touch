@@ -16,7 +16,7 @@ export default function ServicesBody(): JSX.Element {
 <span className="blob" style={{ "width": "340px", "height": "340px", "background": "#F2A25C", "left": "-80px", "top": "40px" }} />{" "}<span className="blob" style={{ "width": "300px", "height": "300px", "background": "#0A7CC2", "right": "-60px", "bottom": "-40px", "opacity": ".18" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Two units, one roof</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"What we "}<em>treat</em>.</h1>{" "}<p className="lede">
-{"Healing Touch has two units. The gut unit, led by Dr. Kanwal Jeet Singh, treats problems of the "}<Link href="/services/gi-cancer-surgery/">food pipe</Link>, stomach, liver, gallbladder, pancreas and bowel, and the belly wall. The women's unit, led by Dr. Nivedita Singh, cares for pregnancy, birth, gynaecology and fertility.
+{"Healing Touch has two units. The gut unit, led by Dr. Kanwaljeet Singh, treats problems of the "}<Link href="/services/gi-cancer-surgery/">food pipe</Link>, stomach, liver, gallbladder, pancreas and bowel, and the belly wall. The women's unit, led by Dr. Nivedita Singh, cares for pregnancy, birth, gynaecology and fertility.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
 {"Book a consultation "}<span className="end">
@@ -40,7 +40,7 @@ export default function ServicesBody(): JSX.Element {
 <span className="eyebrow">Where to start</span><h2>{"Match what you feel to the "}<em>right doctor</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p className="lede">Not a diagnosis. Just a guide to which unit to book, so your first visit is with the right person.</p>
         </div>{" "}<div className="sym-map" data-cascade="90">
 <div className="sym-col" style={{ "--dc": "#0A7CC2" }}>
-<div className="sym-h"><span>Gut unit</span><b>Dr. Kanwal Jeet Singh</b></div>{" "}<Link href="/services/gallbladder-stones/"><span>Pain after meals in the upper right belly</span><i>Gallbladder</i></Link>{" "}<a href="#gut"><span>Burning, acidity or trouble swallowing</span><i>Endoscopy</i></a>{" "}<a href="#gut"><span>A bulge in the groin or near the navel</span><i>Hernia</i></a>{" "}<a href="#gut"><span>Bleeding or pain when passing stool</span><i>Piles and fissure</i></a>{" "}<a href="#gut"><span>Yellow eyes, weight loss or a change in bowel habit</span><i>Further tests</i></a>
+<div className="sym-h"><span>Gut unit</span><b>Dr. Kanwaljeet Singh</b></div>{" "}<Link href="/services/gallbladder-stones/"><span>Pain after meals in the upper right belly</span><i>Gallbladder</i></Link>{" "}<a href="#gut"><span>Burning, acidity or trouble swallowing</span><i>Endoscopy</i></a>{" "}<a href="#gut"><span>A bulge in the groin or near the navel</span><i>Hernia</i></a>{" "}<a href="#gut"><span>Bleeding or pain when passing stool</span><i>Piles and fissure</i></a>{" "}<a href="#gut"><span>Yellow eyes, weight loss or a change in bowel habit</span><i>Further tests</i></a>
           </div>{" "}<div className="sym-col" style={{ "--dc": "#8E2077" }}>
 <div className="sym-h"><span>Women's unit</span><b>Dr. Nivedita Singh</b></div>{" "}<Link href="/services/pregnancy-care/"><span>A positive pregnancy test</span><i>Pregnancy care</i></Link>{" "}<a href="#women"><span>Heavy, painful or irregular periods</span><i>Gynaecology</i></a>{" "}<a href="#women"><span>A lump or swelling found on a scan</span><i>Fibroids and cysts</i></a>{" "}<a href="#women"><span>Trying for a baby for a year or more</span><i>Help to conceive</i></a>{" "}<a href="#women"><span>A heavy feeling or something coming down</span><i>Prolapse</i></a>
           </div>
@@ -50,8 +50,8 @@ export default function ServicesBody(): JSX.Element {
 <div className="wrap">
 <div className="unit-head reveal rule-draw">
 <div>
-<span className="eyebrow">Gut unit · Dr. Kanwal Jeet Singh</span><h2 style={{ "marginTop": "12px" }}>{"The digestive system, "}<em>end to end</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p>From the food pipe to the bowel, including emergencies and problems after surgery done elsewhere.</p>
-          </div>{" "}<Link className="btn" href="/doctors/dr-kanwal-jeet-singh/">Meet Dr. Kanwal Jeet Singh</Link>
+<span className="eyebrow">Gut unit · Dr. Kanwaljeet Singh</span><h2 style={{ "marginTop": "12px" }}>{"The digestive system, "}<em>end to end</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p>From the food pipe to the bowel, including emergencies and problems after surgery done elsewhere.</p>
+          </div>{" "}<Link className="btn" href="/doctors/dr-kanwal-jeet-singh/">Meet Dr. Kanwaljeet Singh</Link>
         </div>{" "}<div className="cards" data-cascade="90">
 <Link className="card tilt" href="/services/gallbladder-stones/">
 <Spot k="gall" cls="spot" /><h3>Gallbladder and bile duct</h3><p>Gallstones, stones in the bile duct and jaundice. Keyhole gallbladder removal and ERCP.</p><span className="more">
@@ -147,7 +147,7 @@ You tell us what is wrong in your own words. The doctor examines you and reads e
 <div className="split">
 <div>
 <span className="eyebrow">Step 02</span><h3 style={{ "fontSize": "clamp(28px,3vw,40px)", "marginTop": "10px" }}>Only the tests that matter.</h3><p style={{ "fontSize": "17.5px", "marginTop": "12px" }}>
-Dr. Kanwal Jeet Singh or Dr. Nivedita Singh decides the right tests after examining you, so nothing is repeated or wasted.
+Dr. Kanwaljeet Singh or Dr. Nivedita Singh decides the right tests after examining you, so nothing is repeated or wasted.
                 </p>
               </div><div style={{ "justifySelf": "center", "width": "180px" }}><Spot k="scope" cls="spot" /></div>
             </div>
@@ -177,7 +177,7 @@ A clear next date, and a number to call or WhatsApp if something worries you aft
         </div>{" "}<div className="faq-list" data-cascade="80">
 <details name="faq" open>
 <summary>Which doctor should I see?</summary><p>
-{"For stomach, liver, gallbladder, bowel, hernia or "}<Link href="/services/piles-fissure-fistula/">piles</Link>, see Dr. Kanwal Jeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you.
+{"For stomach, liver, gallbladder, bowel, hernia or "}<Link href="/services/piles-fissure-fistula/">piles</Link>, see Dr. Kanwaljeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you.
             </p>
           </details>{" "}<details name="faq">
 <summary>Do I need a referral letter?</summary><p>No. You can book directly. If another doctor has seen you, bring their notes and reports, because they help us plan without repeating tests.</p>
@@ -197,7 +197,7 @@ Yes. Bring all your reports, scans and the notes from the doctor you saw. The do
             </p>
           </details>
         </div>{" "}<div className="reviewer" style={{ "gridColumn": "2" }}>
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" loading="lazy" width={1312} height={1199} /><div><b>Reviewed by Dr. Kanwal Jeet Singh and Dr. Nivedita Singh</b><small>Last reviewed November 2026</small></div>
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" loading="lazy" width={1312} height={1199} /><div><b>Reviewed by Dr. Kanwaljeet Singh and Dr. Nivedita Singh</b><small>Last reviewed November 2026</small></div>
         </div>
       </div>
     </section>{" "}<section>

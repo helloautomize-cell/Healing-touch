@@ -1,9 +1,9 @@
 ---
 title: "Thyroid and breast surgery | Healing Touch Hospital"
 url: "/services/thyroid-breast-surgery/"
-description: "Scans, needle tests and surgery for thyroid swellings and breast lumps, with Dr. Kanwal Jeet Singh at Healing Touch Hospital, Jalandhar."
+description: "Scans, needle tests and surgery for thyroid swellings and breast lumps, with Dr. Kanwaljeet Singh at Healing Touch Hospital, Jalandhar."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "thyroid"
 previewFile: "resources/preview/thyroid-breast-surgery.html"
@@ -30,7 +30,7 @@ Gut unit · General surgery
 
 # Thyroid and breast *surgery*.
 
-A lump in the neck or the breast is worrying, but most are not cancer. Dr. Kanwal Jeet Singh checks each lump with a scan and, when needed, a needle test, and explains whether it can be watched or needs surgery.
+A lump in the neck or the breast is worrying, but most are not cancer. Dr. Kanwaljeet Singh checks each lump with a scan and, when needed, a needle test, and explains whether it can be watched or needs surgery.
 
 <img src="img/neck-mirror.jpg" style="object-position:28% 50%" data-fetchpriority="high" alt="A woman gently touching the front of her neck while looking in a mirror" />
 
@@ -190,15 +190,15 @@ The cost depends on the operation. A written estimate is given before admission,
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -206,11 +206,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 Bring every scan and needle test report. We will confirm a time on WhatsApp.
 
@@ -240,8 +240,8 @@ Groin, navel and scar hernias.
 
 Read the guide <a href="dr-kanwal-jeet-singh.html" class="card tilt">{{illustration:gall}}</a>
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
 Meet the doctor

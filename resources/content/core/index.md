@@ -1,7 +1,7 @@
 ---
 title: "Healing Touch Hospital, Jalandhar"
 url: "/"
-description: "Gut surgery, endoscopy and women's care at Healing Touch Hospital, Urban Estate, Jalandhar, led by Dr. Kanwal Jeet Singh and Dr. Nivedita Singh."
+description: "Gut surgery, endoscopy and women's care at Healing Touch Hospital, Urban Estate, Jalandhar, led by Dr. Kanwaljeet Singh and Dr. Nivedita Singh."
 group: "Core"
 reviewer: ""
 lastReviewed: "2026-11-26"
@@ -26,9 +26,9 @@ faqs:
     a: "The consultation fee is shared at the time of booking. Call or WhatsApp and we will tell you before you confirm a time."
 ---
 
-<img src="img/doctors-corridor.jpg" style="object-position:62% 30%" data-fetchpriority="high" alt="Dr. Kanwal Jeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" />
+<img src="img/doctors-corridor.jpg" style="object-position:62% 30%" data-fetchpriority="high" alt="Dr. Kanwaljeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" />
 
-<img src="img/doctors-desk.jpg" style="object-position:58% 35%" loading="lazy" alt="Dr. Nivedita Singh and Dr. Kanwal Jeet Singh reviewing a file together at a desk" />
+<img src="img/doctors-desk.jpg" style="object-position:58% 35%" loading="lazy" alt="Dr. Nivedita Singh and Dr. Kanwaljeet Singh reviewing a file together at a desk" />
 
 <img src="img/building-front.jpg" style="object-position:50% 30%" loading="lazy" alt="The front of Healing Touch Hospital with its signboard, Golden Avenue, Urban Estate, Jalandhar" />
 
@@ -36,7 +36,7 @@ Gastro surgery and women's health · Jalandhar
 
 # Gut surgery and women's care, *plainly* explained.
 
-Healing Touch is a hospital in Urban Estate Phase I, Jalandhar. Dr. Kanwal Jeet Singh, a general and laparoscopic surgeon trained in surgical gastroenterology, and Dr. Nivedita Singh, an obstetrician and gynaecologist, have looked after patients here since 2011.
+Healing Touch is a hospital in Urban Estate Phase I, Jalandhar. Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, and Dr. Nivedita Singh, an obstetrician and gynaecologist, have looked after patients here since 2011.
 
 **Open now**Open 24 hours, every day
 
@@ -58,7 +58,7 @@ Treating a disease is different from treating a person. Your work, your family, 
 
 When surgery helps, we say so and explain why. When it does not, we say that too. Every option, including waiting and watching, is laid out before you choose.
 
-> "We start every day hoping we can help each patient who walks in. The treatment is ours to plan carefully. The decision is always yours."Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
+> "We start every day hoping we can help each patient who walks in. The treatment is ours to plan carefully. The decision is always yours."Dr. Kanwaljeet Singh and Dr. Nivedita Singh
 
 [01 · You](#story)
 
@@ -272,7 +272,7 @@ Gut unit
 
 <figcaption>A typical path. Every patient's plan is made for them.</figcaption>
 
-Gut unit · Dr. Kanwal Jeet Singh
+Gut unit · Dr. Kanwaljeet Singh
 
 Liver and gallbladder
 
@@ -460,17 +460,17 @@ Your doctors
 
 You see the same senior doctor at every visit, from the first conversation to the last check-up.
 
-<img src="img/dr-kanwal-jeet-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
-Gut unit**Dr. Kanwal Jeet Singh**At Healing Touch since 2011
+Gut unit**Dr. Kanwaljeet Singh**At Healing Touch since 2011
 
 01
 
 01 · Gut unit
 
-### Dr. Kanwal Jeet *Singh*.
+### Dr. Kanwaljeet *Singh*.
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
 > He lives on the hospital premises, so he is close by when a patient needs him.
 
@@ -484,7 +484,7 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 #### At a glance
 
 Qualification  
-MS (General Surgery), DMC Ludhiana, 1994
+MS Gold Medalist (General Surgery), DMC Ludhiana, 1994
 
 Registration Punjab Medical Council No. 27683
 
@@ -497,7 +497,7 @@ Punjabi, Hindi, English.
 4.  **2000s**Jalandhar · Head, GI surgery
 5.  **2011**Healing Touch
 
-<a href="dr-kanwal-jeet-singh.html" class="btn primary">Full profile </a><a href="https://wa.me/918427468855?text=Hello%2C%20I%20would%20like%20to%20see%20Dr.%20Kanwal%20Jeet%20Singh." class="btn wa" rel="noopener" target="_blank">Ask Dr. Kanwal on WhatsApp</a>
+<a href="dr-kanwal-jeet-singh.html" class="btn primary">Full profile </a><a href="https://wa.me/918427468855?text=Hello%2C%20I%20would%20like%20to%20see%20Dr.%20Kanwaljeet%20Singh." class="btn wa" rel="noopener" target="_blank">Ask Dr. Kanwaljeet Singh on WhatsApp</a>
 
 <img src="img/dr-nivedita-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Nivedita Singh" />
 
@@ -576,7 +576,7 @@ Gut unit
 
 ### Gallstones: when does surgery help?
 
-Dr. Kanwal Jeet Singh · 6 min read <a href="pregnancy-care.html#painless" class="tilt"></a>
+Dr. Kanwaljeet Singh · 6 min read <a href="pregnancy-care.html#painless" class="tilt"></a>
 
 Women's unit
 
@@ -644,7 +644,7 @@ What does the consultation cost?
 
 The consultation fee is shared at the time of booking. Call or WhatsApp and we will tell you before you confirm a time.
 
-Medically reviewed by Dr. Kanwal Jeet Singh and Dr. Nivedita Singh. Last reviewed November 2026.
+Medically reviewed by Dr. Kanwaljeet Singh and Dr. Nivedita Singh. Last reviewed November 2026.
 
 ## Start with a *conversation*.
 

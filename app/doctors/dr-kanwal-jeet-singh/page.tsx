@@ -5,8 +5,8 @@ import { pageJsonLd } from "@/lib/seo/schema";
 import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
-  title: { absolute: seoTitle("Dr. Kanwal Jeet Singh, surgeon | Healing Touch Hospital") },
-  description: fitDescription("Dr. Kanwal Jeet Singh, general and laparoscopic surgeon trained in surgical gastroenterology at SGPGIMS Lucknow. Healing Touch Hospital, Jalandhar."),
+  title: { absolute: seoTitle("Dr. Kanwaljeet Singh | Healing Touch Hospital, Jalandhar") },
+  description: fitDescription("Dr. Kanwaljeet Singh, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar."),
   
   alternates: {
     canonical: "/doctors/dr-kanwal-jeet-singh/",

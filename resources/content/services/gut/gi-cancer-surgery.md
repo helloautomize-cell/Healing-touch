@@ -1,15 +1,15 @@
 ---
 title: "GI cancer and repeat surgery | Healing Touch Hospital"
 url: "/services/gi-cancer-surgery/"
-description: "Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and repair after earlier surgery, with Dr. Kanwal Jeet Singh in Jalandhar."
+description: "Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and repair after earlier surgery, with Dr. Kanwaljeet Singh in Jalandhar."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "complex"
 previewFile: "resources/preview/gi-cancer-surgery.html"
 faqs:
   - q: "Should I get a second opinion?"
-    a: "If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwal Jeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one."
+    a: "If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwaljeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one."
   - q: "Will I need chemotherapy?"
     a: "It depends on the type of cancer, where it is and how far it has spread, which the tests and the biopsy show. If chemotherapy or radiotherapy is advised, it is arranged with a cancer centre and timed around your surgery."
   - q: "Is the Whipple operation done here?"
@@ -30,7 +30,7 @@ Gut unit · Complex care
 
 # GI cancer and repeat *surgery*.
 
-Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and care for problems after an earlier operation, such as bile leaks and bowel fistulas. Dr. Kanwal Jeet Singh plans each operation with the patient and family.
+Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and care for problems after an earlier operation, such as bile leaks and bowel fistulas. Dr. Kanwaljeet Singh plans each operation with the patient and family.
 
 <img src="img/couple-scan-review.jpg" style="object-position:58% 40%" data-fetchpriority="high" alt="An older couple going through scan reports with their surgeon" />
 
@@ -178,7 +178,7 @@ In an emergency, call **108** or **112**, or come to the hospital.
 
 Should I get a second opinion?
 
-If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwal Jeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one.
+If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwaljeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one.
 
 Will I need chemotherapy?
 
@@ -208,15 +208,15 @@ The cost depends on the operation. A written estimate is given before admission,
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -224,11 +224,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 Bring every scan, biopsy and operation note. We will confirm a time on WhatsApp.
 

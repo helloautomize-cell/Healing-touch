@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("GI cancer and repeat surgery | Healing Touch Hospital") },
-  description: fitDescription("Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and repair after earlier surgery, with Dr. Kanwal Jeet Singh in Jalandhar."),
+  description: fitDescription("Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and repair after earlier surgery, with Dr. Kanwaljeet Singh in Jalandhar."),
   
   alternates: {
     canonical: "/services/gi-cancer-surgery/",

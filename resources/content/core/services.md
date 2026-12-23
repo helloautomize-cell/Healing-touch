@@ -9,7 +9,7 @@ illustration: "both"
 previewFile: "resources/preview/services.html"
 faqs:
   - q: "Which doctor should I see?"
-    a: "For stomach, liver, gallbladder, bowel, hernia or piles, see Dr. Kanwal Jeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you."
+    a: "For stomach, liver, gallbladder, bowel, hernia or piles, see Dr. Kanwaljeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you."
   - q: "Do I need a referral letter?"
     a: "No. You can book directly. If another doctor has seen you, bring their notes and reports, because they help us plan without repeating tests."
   - q: "Is endoscopy done at the hospital?"
@@ -26,7 +26,7 @@ Two units, one roof
 
 # What we *treat*.
 
-Healing Touch has two units. The gut unit, led by Dr. Kanwal Jeet Singh, treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and the belly wall. The women's unit, led by Dr. Nivedita Singh, cares for pregnancy, birth, gynaecology and fertility.
+Healing Touch has two units. The gut unit, led by Dr. Kanwaljeet Singh, treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and the belly wall. The women's unit, led by Dr. Nivedita Singh, cares for pregnancy, birth, gynaecology and fertility.
 
 Open since**May 2011**Urban Estate, Jalandhar
 
@@ -42,7 +42,7 @@ Where to start
 
 Not a diagnosis. Just a guide to which unit to book, so your first visit is with the right person.
 
-Gut unit**Dr. Kanwal Jeet Singh**
+Gut unit**Dr. Kanwaljeet Singh**
 
 [Pain after meals in the upper right belly*Gallbladder*](gallbladder-stones.html) [Burning, acidity or trouble swallowing*Endoscopy*](#gut) [A bulge in the groin or near the navel*Hernia*](#gut) [Bleeding or pain when passing stool*Piles and fissure*](#gut) [Yellow eyes, weight loss or a change in bowel habit*Further tests*](#gut)
 
@@ -50,13 +50,13 @@ Women's unit**Dr. Nivedita Singh**
 
 [A positive pregnancy test*Pregnancy care*](pregnancy-care.html) [Heavy, painful or irregular periods*Gynaecology*](#women) [A lump or swelling found on a scan*Fibroids and cysts*](#women) [Trying for a baby for a year or more*Help to conceive*](#women) [A heavy feeling or something coming down*Prolapse*](#women)
 
-Gut unit · Dr. Kanwal Jeet Singh
+Gut unit · Dr. Kanwaljeet Singh
 
 ## The digestive system, *end to end*.
 
 From the food pipe to the bowel, including emergencies and problems after surgery done elsewhere.
 
-<a href="dr-kanwal-jeet-singh.html" class="btn">Meet Dr. Kanwal Jeet Singh</a>
+<a href="dr-kanwal-jeet-singh.html" class="btn">Meet Dr. Kanwaljeet Singh</a>
 
 <a href="gallbladder-stones.html" class="card tilt">{{illustration:gall}}</a>
 
@@ -174,7 +174,7 @@ Step 02
 
 ### Only the tests that matter.
 
-Dr. Kanwal Jeet Singh or Dr. Nivedita Singh decides the right tests after examining you, so nothing is repeated or wasted.
+Dr. Kanwaljeet Singh or Dr. Nivedita Singh decides the right tests after examining you, so nothing is repeated or wasted.
 
 Step 03
 
@@ -196,7 +196,7 @@ Short answers. The doctor will go through the details with you.
 
 Which doctor should I see?
 
-For stomach, liver, gallbladder, bowel, hernia or piles, see Dr. Kanwal Jeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you.
+For stomach, liver, gallbladder, bowel, hernia or piles, see Dr. Kanwaljeet Singh in the gut unit. For pregnancy, periods, fibroids, cysts or fertility, see Dr. Nivedita Singh in the women's unit. If you are not sure, message us and we will tell you.
 
 Do I need a referral letter?
 
@@ -216,7 +216,7 @@ Yes. Bring all your reports, scans and the notes from the doctor you saw. The do
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Reviewed by Dr. Kanwal Jeet Singh and Dr. Nivedita Singh**Last reviewed November 2026
+**Reviewed by Dr. Kanwaljeet Singh and Dr. Nivedita Singh**Last reviewed November 2026
 
 ## Not sure where to *start*?
 

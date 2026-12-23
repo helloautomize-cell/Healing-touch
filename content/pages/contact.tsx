@@ -34,7 +34,7 @@ Mobile number<input name="phone" type="tel" inputMode="tel" autoComplete="tel" p
             </div>{" "}<div className="row">
 <label>
 Which doctor<select name="unit">
-<option>Dr. Kanwal Jeet Singh, gut unit</option><option>Dr. Nivedita Singh, women's unit</option><option>Not sure, please advise</option>
+<option>Dr. Kanwaljeet Singh, gut unit</option><option>Dr. Nivedita Singh, women's unit</option><option>Not sure, please advise</option>
                 </select>
               </label>{" "}<label>
 Reason for visit<select name="reason">
@@ -121,7 +121,7 @@ Open 24 hours<br /><span className="status" style={{ "marginTop": "8px" }}><span
 <span className="eyebrow">Hours</span><h2>{"When to "}<em>come in</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         </div>{" "}<div className="opd-grid" data-cascade="110">
 <div className="opd" style={{ "--dc": "#0A7CC2" }}>
-<small>Gut unit</small><h3>Dr. Kanwal Jeet Singh</h3><div className="opd-week" aria-hidden="true">
+<small>Gut unit</small><h3>Dr. Kanwaljeet Singh</h3><div className="opd-week" aria-hidden="true">
 <span data-day="Monday">Mon</span><span data-day="Tuesday">Tue</span><span data-day="Wednesday">Wed</span><span data-day="Thursday">Thu</span><span data-day="Friday">Fri</span><span data-day="Saturday">Sat</span><span data-day="Sunday">Sun</span>
             </div><ul><li data-days="0-6"><span>Every day</span><b>Open 24 hours</b></li></ul>
           </div><div className="opd" style={{ "--dc": "#8E2077" }}>

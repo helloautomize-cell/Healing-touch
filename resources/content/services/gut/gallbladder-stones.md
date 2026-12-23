@@ -1,15 +1,15 @@
 ---
 title: "Gallbladder stones and surgery | Healing Touch Hospital"
 url: "/services/gallbladder-stones/"
-description: "Gallstones, bile duct stones and keyhole gallbladder removal at Healing Touch Hospital, Jalandhar, with Dr. Kanwal Jeet Singh."
+description: "Gallstones, bile duct stones and keyhole gallbladder removal at Healing Touch Hospital, Jalandhar, with Dr. Kanwaljeet Singh."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "gall"
 previewFile: "resources/preview/gallbladder-stones.html"
 faqs:
   - q: "Can gallstones be dissolved with medicines?"
-    a: "Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwal Jeet Singh will explain whether surgery is needed in your case."
+    a: "Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwaljeet Singh will explain whether surgery is needed in your case."
   - q: "Can I live normally without a gallbladder?"
     a: "Yes. The gallbladder only stores bile. After it is removed, bile flows straight from the liver into the gut. Most people eat a normal diet afterwards."
   - q: "What is ERCP and when is it needed?"
@@ -17,7 +17,7 @@ faqs:
   - q: "Will it be keyhole or open surgery?"
     a: "Most gallbladder operations are done by keyhole surgery. Sometimes, for safety, the surgeon changes to an open operation during surgery. The doctor will talk about this with you before you agree."
   - q: "Is it safe to wait if my pain has settled?"
-    a: "If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwal Jeet Singh will talk through the risks of waiting and of surgery in your case."
+    a: "If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwaljeet Singh will talk through the risks of waiting and of surgery in your case."
   - q: "Will I have scars?"
     a: "Keyhole surgery leaves three or four small scars, usually less than a centimetre or two each, one of them near the navel. They fade over the following months. An open operation, when needed, leaves one longer scar under the right ribs."
   - q: "Can stones come back after the gallbladder is removed?"
@@ -32,7 +32,7 @@ Gut unit · Liver and gallbladder
 
 # Gallbladder stones and *surgery*.
 
-Gallstones are small, hard stones that form in the gallbladder. Many cause no trouble and need no treatment. When they cause pain, infection or jaundice, the usual treatment is to remove the gallbladder through small cuts, and Dr. Kanwal Jeet Singh does this at Healing Touch. In Punjabi, gallstones are called pitte ki pathri.
+Gallstones are small, hard stones that form in the gallbladder. Many cause no trouble and need no treatment. When they cause pain, infection or jaundice, the usual treatment is to remove the gallbladder through small cuts, and Dr. Kanwaljeet Singh does this at Healing Touch. In Punjabi, gallstones are called pitte ki pathri.
 
 <img src="img/gallstone-model.jpg" style="object-position:52% 50%" data-fetchpriority="high" alt="A surgeon points to stones inside the gallbladder on a model of the liver" />
 
@@ -70,7 +70,7 @@ Stones found by chance, with no symptoms, often need no surgery. The doctor will
 
 ## Your options
 
-There is more than one way forward. Dr. Kanwal Jeet Singh explains each one that fits you, and you decide after thinking it over.
+There is more than one way forward. Dr. Kanwaljeet Singh explains each one that fits you, and you decide after thinking it over.
 
 Option A**Watch and wait**
 
@@ -110,10 +110,10 @@ Depends on how unwell you were. The doctor plans the timing with you.
 
 ## What happens at the hospital
 
-1.  **Consultation**Dr. Kanwal Jeet Singh asks about your symptoms, examines you and reads your reports.
+1.  **Consultation**Dr. Kanwaljeet Singh asks about your symptoms, examines you and reads your reports.
 2.  **Tests**Usually an ultrasound and blood tests. If a stone may be in the bile duct, more tests are planned, and sometimes an ERCP to clear it first.
 3.  **Surgery**Keyhole gallbladder removal (laparoscopic cholecystectomy) under general anaesthesia, through three or four small cuts.
-4.  **Going home**Dr. Kanwal Jeet Singh will tell you how long you are likely to stay, based on your health and the surgery.
+4.  **Going home**Dr. Kanwaljeet Singh will tell you how long you are likely to stay, based on your health and the surgery.
 
 <img src="img/operation-theatre.jpg" loading="lazy" alt="The operation theatre at Healing Touch Hospital, second view" />
 
@@ -144,7 +144,7 @@ Eat normally, in smaller meals at first. There is no special diet for life after
 
 ## Recovery, step by step
 
-Everyone heals at their own pace. This is a typical path, and Dr. Kanwal Jeet Singh will give you advice for your own case.
+Everyone heals at their own pace. This is a typical path, and Dr. Kanwaljeet Singh will give you advice for your own case.
 
 1.  The day of surgery**Up and walking**
 
@@ -181,7 +181,7 @@ In an emergency, call **108** or **112**, or come to the hospital.
 
 Can gallstones be dissolved with medicines?
 
-Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwal Jeet Singh will explain whether surgery is needed in your case.
+Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwaljeet Singh will explain whether surgery is needed in your case.
 
 Can I live normally without a gallbladder?
 
@@ -197,7 +197,7 @@ Most gallbladder operations are done by keyhole surgery. Sometimes, for safety, 
 
 Is it safe to wait if my pain has settled?
 
-If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwal Jeet Singh will talk through the risks of waiting and of surgery in your case.
+If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwaljeet Singh will talk through the risks of waiting and of surgery in your case.
 
 Will I have scars?
 
@@ -217,15 +217,15 @@ The cost depends on the operation. A written estimate is given before admission,
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -233,11 +233,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 Bring your ultrasound and blood reports. We will confirm a time on WhatsApp.
 
@@ -270,6 +270,6 @@ See services  <a href="gallstones-guide.html" class="card tilt">{{illustration:g
 
 ### Guide: when does surgery help?
 
-A plain-language guide to gallstones by Dr. Kanwal Jeet Singh.
+A plain-language guide to gallstones by Dr. Kanwaljeet Singh.
 
 Read the guide

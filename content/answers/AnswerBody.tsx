@@ -10,7 +10,7 @@ import { bookUrl, doctorUrl } from "@/lib/whatsapp";
 import { ANSWERS, type Answer, type AnswerBlock } from "./data";
 
 const DOCTOR_META = [
-  { name: "Dr. Kanwal Jeet Singh", slug: "dr-kanwal-jeet-singh", w: 1312, h: 1199, role: "Surgeon, trained in surgical gastroenterology." },
+  { name: "Dr. Kanwaljeet Singh", slug: "dr-kanwal-jeet-singh", w: 1312, h: 1199, role: DOCTORS_FACTS[0].role },
   { name: "Dr. Nivedita Singh", slug: "dr-nivedita-singh", w: 1122, h: 1402, role: "Gynaecologist and obstetrician." },
 ] as const;
 
@@ -117,7 +117,7 @@ export default function AnswerBody({ a }: { a: Answer }): JSX.Element {
           </div>{" "}<h2 className="reveal">{a.consultTitle}</h2>{" "}
 {a.consult.map((c, i) => <p key={i}><Inline text={c} /></p>)}{" "}<div className="row" style={{ display: "flex", flexWrap: "wrap", gap: 12, margin: "22px 0 34px" }}>
 <a className="btn primary" target="_blank" rel="noopener" href={bookUrl(a.h1)}>Book a consultation<span className="end"><Arrow /></span></a>
-<a className="btn wa" target="_blank" rel="noopener" href={doctorUrl(doc.name)}>Ask {doc.name.split(" ").slice(0, 2).join(" ")} on WhatsApp</a>
+<a className="btn wa" target="_blank" rel="noopener" href={doctorUrl(doc.name)}>Ask {a.doctor === 0 ? doc.name : doc.name.split(" ").slice(0, 2).join(" ")} on WhatsApp</a>
 <a className="btn" href={`tel:${SITE.phones[0].tel}`}>Call the hospital</a>
           </div>{" "}<div className="reviewer">
 <img src={`/images/doctors/${doc.slug}.jpg`} alt="" loading="lazy" width={doc.w} height={doc.h} /><div>

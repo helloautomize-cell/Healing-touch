@@ -1,3 +1,4 @@
+import { KJS_DESIGNATION } from "@/lib/site-config";
 import type { SpotKey } from "@/components/illustrations";
 
 export type ServiceItem = { href: string; title: string; sub: string; icon: SpotKey };
@@ -22,9 +23,9 @@ export const WOMENS_UNIT: ServiceItem[] = [
 export const DOCTORS = [
   {
     href: "/doctors/dr-kanwal-jeet-singh/",
-    name: "Dr. Kanwal Jeet Singh",
+    name: "Dr. Kanwaljeet Singh",
     unit: "Gut unit",
-    role: "General and laparoscopic surgeon",
+    role: KJS_DESIGNATION, // menu card: his title line only (full designation is on the profile)
     color: "#0A7CC2",
     avatar: "/images/doctors/dr-kanwal-jeet-singh-avatar.jpg",
     links: [

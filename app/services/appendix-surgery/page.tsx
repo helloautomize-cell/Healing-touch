@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Appendix pain and surgery | Healing Touch Hospital") },
-  description: fitDescription("Appendicitis signs, tests and keyhole or open removal of the appendix, with Dr. Kanwal Jeet Singh at Healing Touch Hospital, Jalandhar."),
+  description: fitDescription("Appendicitis signs, tests and keyhole or open removal of the appendix, with Dr. Kanwaljeet Singh at Healing Touch Hospital, Jalandhar."),
   
   alternates: {
     canonical: "/services/appendix-surgery/",

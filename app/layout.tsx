@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     template: "%s | Healing Touch Hospital, Jalandhar",
   },
   description:
-    `Healing Touch is a hospital in ${SITE.address.area}, Jalandhar, run by Dr. Kanwal Jeet Singh (gut surgery) and Dr. Nivedita Singh (women's health) since ${SITE.founded.year}.`,
+    `Healing Touch is a hospital in ${SITE.address.area}, Jalandhar, run by Dr. Kanwaljeet Singh, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, and Dr. Nivedita Singh, obstetrician and gynaecologist, since ${SITE.founded.year}.`,
   icons: { icon: "/images/brand/logo-mark-favicon.svg" },
   manifest: "/manifest.json",
   openGraph: {

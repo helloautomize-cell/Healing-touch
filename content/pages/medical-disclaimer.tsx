@@ -26,7 +26,7 @@ The information on this website explains health conditions and the care offered 
           </p>{" "}<h2 id="no-advice">2. Not personal medical advice</h2>{" "}<p>
 Nothing on this website replaces a consultation. Only a doctor who has examined you can advise on your diagnosis and treatment. Do not start, stop or change any treatment because of something you read here.
           </p>{" "}<h2 id="emergency">3. Emergencies</h2>{" "}<p>{"In a medical emergency, call "}<b>108</b>{" or "}<b>112</b>, or go to the nearest hospital. Do not use WhatsApp booking for emergencies.</p>{" "}<h2 id="review">4. How we review content</h2>{" "}<p>
-Each page about a condition or treatment is reviewed by Dr. Kanwal Jeet Singh or Dr. Nivedita Singh, and shows the date it was last reviewed. Medical knowledge changes, and we update pages when it does.
+Each page about a condition or treatment is reviewed by Dr. Kanwaljeet Singh or Dr. Nivedita Singh, and shows the date it was last reviewed. Medical knowledge changes, and we update pages when it does.
           </p>{" "}<h2 id="images">5. Illustrations and photos</h2>{" "}<p>
 Illustrations of the body are simplified and are not to scale. Photos of the hospital were taken at Healing Touch Hospital. Some lifestyle images are AI-generated and approved by the doctors. No patient photos are shown.
           </p>{" "}<h2 id="contact">6. Contact</h2>{" "}<p>{"Questions about this page: write to kanjeets@yahoo.com or call " + SITE.phones[0].label + "."}</p>{" "}<p>{"How pages are written and reviewed is set out in our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.</p>{" "}<p className="muted" style={{ "marginTop": "32px", "fontSize": "15px" }}>

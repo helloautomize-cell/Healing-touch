@@ -154,7 +154,7 @@ export default function Services() {
             <figcaption>A typical path. Every patient's plan is made for them.</figcaption>
           </figure>
           <div className="acc" id="acc" ref={acc}>
-            <p className="unit-label">Gut unit · Dr. Kanwal Jeet Singh</p>
+            <p className="unit-label">Gut unit · Dr. Kanwaljeet Singh</p>
             {ITEMS.map((it, i) => renderDetails(it, i === 0))}
             <p className="unit-label">Women's unit · Dr. Nivedita Singh</p>
             {WOMEN_ITEMS.map((it) => renderDetails(it, false))}

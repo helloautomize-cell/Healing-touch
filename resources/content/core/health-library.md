@@ -23,7 +23,7 @@ Gut unit · Guide
 
 Most gallstones never cause trouble. Here is how to tell when they need treatment, and what the operation involves.
 
-![](img/dr-kanwal-jeet-singh.jpg)Dr. Kanwal Jeet Singh · 6 min read
+![](img/dr-kanwal-jeet-singh.jpg)Dr. Kanwaljeet Singh · 6 min read
 
 More guides are on the way. Each one is published only after the doctor has reviewed it.
 

@@ -197,6 +197,7 @@ function physicianFull(slug: string): Node {
   return {
     ...physicianStub(slug),
     description: d.role,
+    ...("designation" in d ? { jobTitle: d.designation } : {}),
     ...doctorOpeningHours(),
     knowsAbout: d.knowsAbout,
     knowsLanguage: d.languages,

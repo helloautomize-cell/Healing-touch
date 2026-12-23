@@ -19,10 +19,10 @@ export default function HerniaRepairBody(): JSX.Element {
 <span className="blob" style={{ "width": "340px", "height": "340px", "background": "#F2A25C", "right": "4%", "top": "20px", "opacity": ".22" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Belly wall</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Hernia "}<em>repair</em>.</h1>{" "}<p className="lede">
-A hernia is a bulge where part of the gut or fat pushes through a weak spot in the belly wall. Dr. Kanwal Jeet Singh repairs groin, navel and scar hernias at Healing Touch, including large hernias and hernias that have come back. In Punjabi, a hernia is called antra ki phitki.
+A hernia is a bulge where part of the gut or fat pushes through a weak spot in the belly wall. Dr. Kanwaljeet Singh repairs groin, navel and scar hernias at Healing Touch, including large hernias and hernias that have come back. In Punjabi, a hernia is called antra ki phitki.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -50,7 +50,7 @@ The belly wall is made of layers of muscle and tough tissue. Where it is weak, t
 <div><small>Groin</small><b>Inguinal hernia</b><p>The most common kind, more often in men. A bulge in the groin that can reach the scrotum.</p></div><div><small>Navel</small><b>Umbilical hernia</b><p>A bulge at or near the belly button. In adults it often follows pregnancy or weight gain.</p></div><div><small>Old scar</small><b>Incisional hernia</b><p>A bulge through the scar of an earlier operation. These can grow large over time.</p></div>
           </div>{" "}<h2 id="who" className="reveal">Who should consider repair</h2>{" "}<ul data-cascade="70">
 <li>A bulge in the groin, at the navel or along a scar that comes and goes.</li><li>An ache or dragging feeling that is worse by the end of the day.</li><li>A hernia that is slowly getting bigger.</li><li>A hernia that has come back after an earlier repair.</li>
-          </ul>{" "}<p>A small groin hernia with no symptoms can sometimes be watched. Dr. Kanwal Jeet Singh will tell you which group you are in.</p>{" "}<h2 id="options" className="reveal">Your options</h2>{" "}<div className="opts-list" data-cascade="110">
+          </ul>{" "}<p>A small groin hernia with no symptoms can sometimes be watched. Dr. Kanwaljeet Singh will tell you which group you are in.</p>{" "}<h2 id="options" className="reveal">Your options</h2>{" "}<div className="opts-list" data-cascade="110">
 <div className="opt-row">
 <div className="opt-h"><small>Option A</small><b>Watch and wait</b></div><dl>
 <div><dt>Who it suits</dt><dd>Small groin hernias that cause no pain, in some people.</dd></div><div><dt>What it involves</dt><dd>No operation. You learn the warning signs and come back if the hernia grows or hurts.</dd></div><div><dt>Recovery</dt><dd>Nothing to recover from. A review date is set.</dd></div>
@@ -67,7 +67,7 @@ The belly wall is made of layers of muscle and tough tissue. Where it is weak, t
           </div>{" "}<figure className="photo-c wipe">
 <img src="/images/services/keyhole-tray-mesh.jpg" alt="Keyhole instruments and a square of surgical mesh on a sterile tray" loading="lazy" style={{ "objectPosition": "50% 50%" }} width={1536} height={1024} /><figcaption>A mesh strengthens the weak spot in the wall.</figcaption>
           </figure>{" "}<h2 id="visit" className="reveal">What happens at the hospital</h2>{" "}<ol className="timeline-v" data-cascade="140">
-<li><b>Consultation</b>Dr. Kanwal Jeet Singh examines you standing and lying down, and asks you to cough, to feel the hernia.</li><li><b>Tests</b>Usually blood tests and a check that you are fit for anaesthesia. Sometimes an ultrasound if the hernia is hard to feel.</li><li><b>Surgery</b>Keyhole or open mesh repair, as agreed with you beforehand.</li><li><b>Going home</b>The doctor will tell you how long you are likely to stay.</li>
+<li><b>Consultation</b>Dr. Kanwaljeet Singh examines you standing and lying down, and asks you to cough, to feel the hernia.</li><li><b>Tests</b>Usually blood tests and a check that you are fit for anaesthesia. Sometimes an ultrasound if the hernia is hard to feel.</li><li><b>Surgery</b>Keyhole or open mesh repair, as agreed with you beforehand.</li><li><b>Going home</b>The doctor will tell you how long you are likely to stay.</li>
           </ol>{" "}<h2 id="prepare" className="reveal">How to prepare</h2>{" "}<div className="chk-grid" data-cascade="110">
 <div className="chk">
 <b>Bring with you</b><ul>
@@ -97,7 +97,7 @@ The belly wall is made of layers of muscle and tough tissue. Where it is weak, t
           </div>{" "}<h2 id="faq" className="reveal">Questions</h2>{" "}<div className="faq-list">
 <details name="faq" open>
 <summary>Will a hernia go away on its own?</summary><p>
-No. A hernia is a gap in the muscle wall, and it does not close by itself. Some small hernias stay the same for years, while others slowly grow. Dr. Kanwal Jeet Singh will tell you whether yours is safe to watch for now.
+No. A hernia is a gap in the muscle wall, and it does not close by itself. Some small hernias stay the same for years, while others slowly grow. Dr. Kanwaljeet Singh will tell you whether yours is safe to watch for now.
               </p>
             </details><details name="faq">
 <summary>Can a belt or truss fix a hernia?</summary><p>
@@ -113,7 +113,7 @@ Sometimes, though a mesh repair makes it less likely. You can lower the chance b
               </p>
             </details><details name="faq">
 <summary>Keyhole or open: which is better for me?</summary><p>
-It depends on the type and size of the hernia, whether it is on one or both sides, any earlier operations and your general health. Both work well. Dr. Kanwal Jeet Singh explains which he advises and why.
+It depends on the type and size of the hernia, whether it is on one or both sides, any earlier operations and your general health. Both work well. Dr. Kanwaljeet Singh explains which he advises and why.
               </p>
             </details><details name="faq">
 <summary>When can I drive again?</summary><p>
@@ -126,9 +126,9 @@ Usually when you can press the brake hard and turn to look over your shoulder wi
             </details>
           </div>{" "}<h2 id="doctor" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -138,7 +138,7 @@ Usually when you can press the brake hard and turn to look over your shoulder wi
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>Bring any scans and notes from an earlier repair. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>Bring any scans and notes from an earlier repair. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/hernia-repair/" />{" "}<section className="band sheet">

@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Gallstones: when does surgery help? | Healing Touch Hospital") },
-  description: fitDescription("A plain-language guide to gallstones by Dr. Kanwal Jeet Singh: symptoms, when surgery helps, and what to expect after the operation."),
+  description: fitDescription("A plain-language guide to gallstones by Dr. Kanwaljeet Singh: symptoms, when surgery helps, and what to expect after the operation."),
   openGraph: { type: "article" },
   alternates: {
     canonical: "/guides/gallstones-when-does-surgery-help/",

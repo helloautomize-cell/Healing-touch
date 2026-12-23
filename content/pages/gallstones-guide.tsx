@@ -15,7 +15,7 @@ export default function GallstonesGuideBody(): JSX.Element {
 <div className="wrap" style={{ "maxWidth": "900px" }}>
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Guide</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Gallstones: when does surgery "}<em>help</em>?</h1>{" "}<div className="meta" style={{ "display": "flex", "gap": "12px", "alignItems": "center", "marginTop": "22px", "color": "var(--ink-2)", "fontSize": "15.5px" }}>
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={1312} height={1199} /><span><b style={{ "color": "var(--ink)" }}>Dr. Kanwal Jeet Singh</b><br />Published November 2026 · 6 min read</span>
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" style={{ "width": "44px", "height": "44px", "borderRadius": "50%", "objectFit": "cover" }} width={1312} height={1199} /><span><b style={{ "color": "var(--ink)" }}>Dr. Kanwaljeet Singh</b><br />Published November 2026 · 6 min read</span>
           </div>
         </div>
       </div>
@@ -36,7 +36,7 @@ The gallbladder is a small pouch under the liver. It stores bile, a fluid that h
 <li>Pain in the upper right or middle of the belly, often after a heavy meal</li>{" "}<li>Pain that spreads to the right shoulder or back</li>{" "}<li>Nausea or vomiting with the pain</li>{" "}<li>Fever, or yellow eyes and skin</li>
           </ul>{" "}<h2 className="reveal">When surgery helps</h2>{" "}<p>
 If stones have caused pain more than once, or have caused infection, jaundice or pancreatitis, removing the gallbladder stops it happening again. Medicines rarely clear stones for good.
-          </p>{" "}<p>Dr. Kanwal Jeet Singh decides the right tests and treatment for you after examining you.</p>{" "}<div className="urgent">
+          </p>{" "}<p>Dr. Kanwaljeet Singh decides the right tests and treatment for you after examining you.</p>{" "}<div className="urgent">
 <h3>Go to a doctor the same day if</h3><ul>
 <li>Pain is severe and lasts more than a few hours</li><li>You have fever or shivering with the pain</li><li>Your eyes or skin turn yellow</li>
             </ul><p style={{ "margin": "0" }}>{"In an emergency, call "}<b>108</b>{" or "}<b>112</b>.</p>
@@ -85,7 +85,7 @@ Published November 2026 · Last updated November 2026 · Last reviewed November 
 {"Read more "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link>{" "}<Link className="card tilt" href="/doctors/dr-kanwal-jeet-singh/">
-<Spot k="complex" cls="spot" /><h3>Dr. Kanwal Jeet Singh</h3><p>Surgeon, trained in surgical gastroenterology.</p><span className="more">
+<Spot k="complex" cls="spot" /><h3>Dr. Kanwaljeet Singh</h3><p>MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.</p><span className="more">
 {"Profile "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link>{" "}<Link className="card tilt" href="/contact/">

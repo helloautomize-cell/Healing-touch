@@ -19,10 +19,10 @@ export default function PilesFissureFistulaBody(): JSX.Element {
 <span className="blob" style={{ "width": "340px", "height": "340px", "background": "#E9A0A6", "right": "4%", "top": "20px", "opacity": ".22" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Lower bowel</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Piles, fissure and "}<em>fistula</em>.</h1>{" "}<p className="lede">
-Piles, fissures and fistulas are common problems near the anus that cause bleeding, pain or swelling. Most piles and fissures settle with diet changes and medicines. When they do not, Dr. Kanwal Jeet Singh explains the procedures and surgery available, step by step. In Punjabi, piles are called bawaseer.
+Piles, fissures and fistulas are common problems near the anus that cause bleeding, pain or swelling. Most piles and fissures settle with diet changes and medicines. When they do not, Dr. Kanwaljeet Singh explains the procedures and surgery available, step by step. In Punjabi, piles are called bawaseer.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -67,7 +67,7 @@ Piles, fissures and fistulas are common problems near the anus that cause bleedi
               </dl>
             </div>
           </div>{" "}<h2 id="visit" className="reveal">What happens at the hospital</h2>{" "}<ol className="timeline-v" data-cascade="140">
-<li><b>Consultation</b>Dr. Kanwal Jeet Singh asks about your symptoms and bowel habits, in a private room.</li><li><b>Examination</b>Only with your consent. Often a short look inside with a small tube (proctoscopy). It takes a minute or two.</li><li>
+<li><b>Consultation</b>Dr. Kanwaljeet Singh asks about your symptoms and bowel habits, in a private room.</li><li><b>Examination</b>Only with your consent. Often a short look inside with a small tube (proctoscopy). It takes a minute or two.</li><li>
 <b>Tests, if needed</b>{"A "}<Link href="/services/endoscopy-colonoscopy-ercp/">colonoscopy</Link>{" if bleeding comes with other signs, or an MRI scan for some fistulas."}
             </li><li><b>Your plan</b>What to change at home, the medicines, and whether a procedure is needed.</li>
           </ol>{" "}<h2 id="prepare" className="reveal">Good habits that help</h2>{" "}<div className="chk-grid" data-cascade="110">
@@ -128,9 +128,9 @@ Yes. You are seen in a private room, the examination is done only with your cons
             </details>
           </div>{" "}<h2 id="doctor" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -140,7 +140,7 @@ Yes. You are seen in a private room, the examination is done only with your cons
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>A short, private visit. Bring any earlier reports. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>A short, private visit. Bring any earlier reports. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/piles-fissure-fistula/" />{" "}<section className="band sheet">

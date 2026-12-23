@@ -29,7 +29,7 @@ In a medical emergency, call **108** or **112**, or go to the nearest hospital. 
 
 ## 4. How we review content
 
-Each page about a condition or treatment is reviewed by Dr. Kanwal Jeet Singh or Dr. Nivedita Singh, and shows the date it was last reviewed. Medical knowledge changes, and we update pages when it does.
+Each page about a condition or treatment is reviewed by Dr. Kanwaljeet Singh or Dr. Nivedita Singh, and shows the date it was last reviewed. Medical knowledge changes, and we update pages when it does.
 
 ## 5. Illustrations and photos
 

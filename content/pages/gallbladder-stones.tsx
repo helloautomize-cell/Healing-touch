@@ -19,10 +19,10 @@ export default function GallbladderStonesBody(): JSX.Element {
 <span className="blob" style={{ "width": "320px", "height": "320px", "background": "#49AE6E", "right": "6%", "top": "30px", "opacity": ".2" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Liver and gallbladder</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Gallbladder stones and "}<em>surgery</em>.</h1>{" "}<p className="lede">
-Gallstones are small, hard stones that form in the gallbladder. Many cause no trouble and need no treatment. When they cause pain, infection or jaundice, the usual treatment is to remove the gallbladder through small cuts, and Dr. Kanwal Jeet Singh does this at Healing Touch. In Punjabi, gallstones are called pitte ki pathri.
+Gallstones are small, hard stones that form in the gallbladder. Many cause no trouble and need no treatment. When they cause pain, infection or jaundice, the usual treatment is to remove the gallbladder through small cuts, and Dr. Kanwaljeet Singh does this at Healing Touch. In Punjabi, gallstones are called pitte ki pathri.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -58,7 +58,7 @@ They are more common in women, after pregnancy, with extra weight, after fast we
             </div>
           </div>{" "}<h2 id="who" className="reveal">Who should consider it</h2>{" "}<ul data-cascade="70">
 <li>Pain in the upper right or middle of the belly, often after a heavy or fatty meal, that lasts from minutes to hours.</li>{" "}<li>An ultrasound that shows gallstones, with symptoms.</li>{" "}<li>An earlier attack of gallbladder infection (cholecystitis) or pancreatitis caused by stones.</li>{" "}<li>Yellow eyes or skin (jaundice) from a stone stuck in the bile duct.</li>
-          </ul>{" "}<p>Stones found by chance, with no symptoms, often need no surgery. The doctor will tell you which group you are in.</p>{" "}<h2 id="options" className="reveal">Your options</h2>{" "}<p>There is more than one way forward. Dr. Kanwal Jeet Singh explains each one that fits you, and you decide after thinking it over.</p>{" "}<div className="opts-list" data-cascade="110">
+          </ul>{" "}<p>Stones found by chance, with no symptoms, often need no surgery. The doctor will tell you which group you are in.</p>{" "}<h2 id="options" className="reveal">Your options</h2>{" "}<p>There is more than one way forward. Dr. Kanwaljeet Singh explains each one that fits you, and you decide after thinking it over.</p>{" "}<div className="opts-list" data-cascade="110">
 <div className="opt-row">
 <div className="opt-h"><small>Option A</small><b>Watch and wait</b></div><dl>
 <div><dt>Who it suits</dt><dd>Stones found by chance, with no pain or other trouble.</dd></div><div><dt>What it involves</dt><dd>No surgery. You learn which symptoms to look out for, and come back if they start.</dd></div><div><dt>Recovery</dt><dd>Nothing to recover from. The doctor tells you when to come back.</dd></div>
@@ -77,9 +77,9 @@ They are more common in women, after pregnancy, with extra weight, after fast we
           </div>{" "}<figure className="photo-c wipe">
 <img src="/images/services/liver-model-consult.jpg" alt="A surgeon explains the gallbladder on a model while the patient holds an ultrasound report" loading="lazy" style={{ "objectPosition": "50% 50%" }} width={1536} height={1024} /><figcaption>Each option is explained before you decide.</figcaption>
           </figure>{" "}<h2 id="visit" className="reveal">What happens at the hospital</h2>{" "}<ol className="timeline-v" data-cascade="140">
-<li><b>Consultation</b>Dr. Kanwal Jeet Singh asks about your symptoms, examines you and reads your reports.</li>{" "}<li>
+<li><b>Consultation</b>Dr. Kanwaljeet Singh asks about your symptoms, examines you and reads your reports.</li>{" "}<li>
 <b>Tests</b>{"Usually an ultrasound and blood tests. If a stone may be in the bile duct, more tests are planned, and sometimes an "}<Link href="/services/endoscopy-colonoscopy-ercp/">ERCP</Link>{" to clear it first."}
-            </li>{" "}<li><b>Surgery</b>Keyhole gallbladder removal (laparoscopic cholecystectomy) under general anaesthesia, through three or four small cuts.</li>{" "}<li><b>Going home</b>Dr. Kanwal Jeet Singh will tell you how long you are likely to stay, based on your health and the surgery.</li>
+            </li>{" "}<li><b>Surgery</b>Keyhole gallbladder removal (laparoscopic cholecystectomy) under general anaesthesia, through three or four small cuts.</li>{" "}<li><b>Going home</b>Dr. Kanwaljeet Singh will tell you how long you are likely to stay, based on your health and the surgery.</li>
           </ol>{" "}<figure className="photo-r wipe" style={{ "margin": "28px 0" }}>
 <img src="/images/clinic/operation-theatre.jpg" alt="The operation theatre at Healing Touch Hospital, second view" loading="lazy" width={733} height={1100} />
           </figure>{" "}<h2 id="prepare" className="reveal">How to prepare</h2>{" "}<div className="chk-grid" data-cascade="110">
@@ -96,7 +96,7 @@ They are more common in women, after pregnancy, with extra weight, after fast we
 <img src="/images/services/ultrasound-gallstones.jpg" alt="An ultrasound of the belly, with gallstones showing on the screen" loading="lazy" style={{ "objectPosition": "50% 50%" }} width={1536} height={1024} /><figcaption>An ultrasound is the usual first test for gallstones.</figcaption>
           </figure>{" "}<h2 id="after" className="reveal">After surgery</h2>{" "}<p>
 You may have some pain around the small cuts and in the shoulder for a few days. Walking early helps. Most people return to light work once they feel comfortable, and the doctor will give you a date for your check-up.
-          </p>{" "}<p>Eat normally, in smaller meals at first. There is no special diet for life after gallbladder removal.</p>{" "}<h2 id="recovery" className="reveal">Recovery, step by step</h2>{" "}<p>Everyone heals at their own pace. This is a typical path, and Dr. Kanwal Jeet Singh will give you advice for your own case.</p>{" "}<ol className="recover" data-cascade="120">
+          </p>{" "}<p>Eat normally, in smaller meals at first. There is no special diet for life after gallbladder removal.</p>{" "}<h2 id="recovery" className="reveal">Recovery, step by step</h2>{" "}<p>Everyone heals at their own pace. This is a typical path, and Dr. Kanwaljeet Singh will give you advice for your own case.</p>{" "}<ol className="recover" data-cascade="120">
 <li>
 <small>The day of surgery</small><b>Up and walking</b><p>You wake in the recovery area. Once you are fully awake you start sips of water, then light food, and walk with help.</p>
             </li><li>
@@ -121,7 +121,7 @@ You may have some pain around the small cuts and in the shoulder for a few days.
           </div>{" "}<h2 id="faq" className="reveal">Questions</h2>{" "}<div className="faq-list">
 <details name="faq" open>
 <summary>Can gallstones be dissolved with medicines?</summary><p>
-Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwal Jeet Singh will explain whether surgery is needed in your case.
+Medicines rarely clear gallstones and the stones often come back. For stones that cause symptoms, removing the gallbladder is the usual treatment. Dr. Kanwaljeet Singh will explain whether surgery is needed in your case.
               </p>
             </details>{" "}<details name="faq">
 <summary>Can I live normally without a gallbladder?</summary><p>
@@ -137,7 +137,7 @@ Most gallbladder operations are done by keyhole surgery. Sometimes, for safety, 
               </p>
             </details>{" "}<details name="faq">
 <summary>Is it safe to wait if my pain has settled?</summary><p>
-If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwal Jeet Singh will talk through the risks of waiting and of surgery in your case.
+If you have had one attack of gallstone pain, more attacks are likely, and some people go on to develop infection, jaundice or pancreatitis. Waiting can be reasonable for some people. Dr. Kanwaljeet Singh will talk through the risks of waiting and of surgery in your case.
               </p>
             </details>{" "}<details name="faq">
 <summary>Will I have scars?</summary><p>
@@ -154,9 +154,9 @@ Stones cannot form in the gallbladder once it is removed. Rarely, a stone forms 
             </details>
           </div>{" "}<h2 id="surgeon" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -168,7 +168,7 @@ Stones cannot form in the gallbladder once it is removed. Rarely, a stone forms 
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>Bring your ultrasound and blood reports. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>Bring your ultrasound and blood reports. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/gallbladder-stones/" />{" "}<section className="band sheet">
@@ -185,7 +185,7 @@ Stones cannot form in the gallbladder once it is removed. Rarely, a stone forms 
 {"See services "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link>{" "}<Link className="card tilt" href="/guides/gallstones-when-does-surgery-help/">
-<Spot k="gall" cls="spot" /><h3>Guide: when does surgery help?</h3><p>A plain-language guide to gallstones by Dr. Kanwal Jeet Singh.</p><span className="more">
+<Spot k="gall" cls="spot" /><h3>Guide: when does surgery help?</h3><p>A plain-language guide to gallstones by Dr. Kanwaljeet Singh.</p><span className="more">
 {"Read the guide "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </Link>

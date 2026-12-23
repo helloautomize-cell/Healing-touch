@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Thyroid and breast surgery | Healing Touch Hospital") },
-  description: fitDescription("Scans, needle tests and surgery for thyroid swellings and breast lumps, with Dr. Kanwal Jeet Singh at Healing Touch Hospital, Jalandhar."),
+  description: fitDescription("Scans, needle tests and surgery for thyroid swellings and breast lumps, with Dr. Kanwaljeet Singh at Healing Touch Hospital, Jalandhar."),
   
   alternates: {
     canonical: "/services/thyroid-breast-surgery/",

@@ -33,7 +33,7 @@ export function Why() {
           &quot;We start every day hoping we can help each patient who walks in. The treatment is ours to plan
           carefully. The decision is always yours.&quot;
           <cite>
-            Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
+            Dr. Kanwaljeet Singh and Dr. Nivedita Singh
           </cite>
         </blockquote>
         <div className="chain" data-cascade="140">
@@ -109,7 +109,7 @@ export function Library() {
       ),
       small: "Gut unit",
       h: "Gallstones: when does surgery help?",
-      meta: "Dr. Kanwal Jeet Singh · 6 min read",
+      meta: "Dr. Kanwaljeet Singh · 6 min read",
     },
     {
       href: "/services/pregnancy-care/#painless",
@@ -218,7 +218,7 @@ export function Faq() {
             </details>
           ))}
           <p className="reviewer">
-            Medically reviewed by Dr. Kanwal Jeet Singh and Dr. Nivedita Singh. Last reviewed November 2026.
+            Medically reviewed by Dr. Kanwaljeet Singh and Dr. Nivedita Singh. Last reviewed November 2026.
           </p>
         </div>
       </div>

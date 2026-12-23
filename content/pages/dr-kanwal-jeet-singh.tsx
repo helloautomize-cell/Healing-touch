@@ -18,15 +18,17 @@ export default function DrKanwalJeetSinghBody(): JSX.Element {
 <section className="p-hero dr-hero">
 <span className="blob" style={{ "width": "360px", "height": "360px", "background": "#F2A25C", "left": "-60px", "top": "80px", "opacity": ".25" }} />{" "}<div className="wrap">
 <div className="dr-photo wipe">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" fetchPriority="high" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" fetchPriority="high" width={1312} height={1199} />
         </div>{" "}<div>
-<Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Dr. Kanwal Jeet "}<em>Singh</em>.</h1>{" "}<p className="lede">
-{DOCTORS_FACTS[0].role + " He treats problems of the "}<Link href="/services/gi-cancer-surgery/">food pipe</Link>, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
+<Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Dr. Kanwaljeet "}<em>Singh</em>.</h1>{" "}<p className="dr-desig">
+<span>{DOCTORS_FACTS[0].credentials}</span>{" "}<span>{DOCTORS_FACTS[0].designation}</span>
+          </p>{" "}<p className="lede">
+{"He treats problems of the "}<Link href="/services/gi-cancer-surgery/">food pipe</Link>, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
           </p>{" "}<div className="keyfacts" data-cascade="80">
-<div><small>Qualification</small>{"MBBS "}<Confirm>"college and year"</Confirm>{" · MS (General Surgery), DMC Ludhiana, 1994"}</div>{" "}<div><small>Training</small>{DOCTORS_FACTS[0].training}</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 27683</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
+<div><small>Qualification</small>{"MBBS "}<Confirm>"college and year"</Confirm>{" · MS Gold Medalist (General Surgery), DMC Ludhiana, 1994"}</div>{" "}<div><small>Training</small>{DOCTORS_FACTS[0].training}</div>{" "}<div><small>Registration</small>Punjab Medical Council No. 27683</div>{" "}<div><small>Languages</small>Punjabi, Hindi, English</div>
           </div>{" "}<div className="hero-ctas" style={{ "marginTop": "22px" }}>
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a>
@@ -39,9 +41,9 @@ export default function DrKanwalJeetSinghBody(): JSX.Element {
 <span className="eyebrow">About</span><h2>{"A surgeon who "}<em>explains</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         </div>{" "}<div className="prose">
 <p className="scrub" style={{ "fontFamily": "var(--display)", "fontSize": "clamp(24px,2.4vw,32px)", "lineHeight": "1.3", "color": "var(--ink)" }}>
-{"Treating a patient is more than treating a disease. Dr. Kanwal Jeet Singh sees each patient himself, from the first visit to the last check-up, and "}<em>explains</em>{" every option before any operation."}
+{"Treating a patient is more than treating a disease. Dr. Kanwaljeet Singh sees each patient himself, from the first visit to the last check-up, and "}<em>explains</em>{" every option before any operation."}
           </p>{" "}<p>
-After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994, he trained for three years in surgical gastroenterology at SGPGIMS Lucknow.
+He is an MS Gold Medalist (General Surgery) from Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994. He then completed his 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery at SGPGIMS Lucknow.
           </p>
         </div>
       </div>
@@ -53,11 +55,11 @@ After his MS in general surgery at Dayanand Medical College, Ludhiana, where he 
           </div>
         </div>{" "}<div className="h-row">
 <div className="path-card">
-<span className="yr">1994</span><h3>MS, general surgery</h3><p>Dayanand Medical College, Ludhiana. Best postgraduate in surgery award.</p>
+<span className="yr">1994</span><h3>MS Gold Medalist (General Surgery)</h3><p>Dayanand Medical College, Ludhiana. Best postgraduate in surgery award.</p>
           </div>{" "}<div className="path-card">
 <span className="yr">1995</span><h3>Senior resident, surgery</h3><p>Government Medical College and Hospital, Chandigarh, December 1995 to July 1997.</p>
           </div>{" "}<div className="path-card">
-<span className="yr">1997</span><h3>Surgical gastroenterology</h3><p>Senior resident, SGPGIMS Lucknow, July 1997 to July 2000.</p>
+<span className="yr">1997</span><h3>3 Yr. Fellowship Gastrointestinal &amp; Laparoscopic Surgery</h3><p>SGPGIMS Lucknow, July 1997 to July 2000.</p>
           </div>{" "}<div className="path-card">
 <span className="yr">2000s</span><h3>Head of GI surgery</h3><p>Guru Nanak Mission Hospital and SGL Hospital, Jalandhar, for three years and eight years respectively.</p>
           </div>{" "}<div className="path-card"><span className="yr">2003</span><h3>Poster prize</h3><p>First prize, ASI North Chapter, 2003.</p></div>{" "}<div className="path-card">
@@ -107,9 +109,9 @@ After his MS in general surgery at Dayanand Medical College, Ludhiana, where he 
 <div className="wrap split" style={{ "alignItems": "start" }}>
 <div>
 <div className="sec-head reveal rule-draw" style={{ "margin": "0" }}>
-<span className="eyebrow">Your first visit</span><h2>{"A first visit with "}<em>Dr. Kanwal Jeet Singh</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p className="lede">What happens, in order. Most first visits take longer than later ones.</p>
+<span className="eyebrow">Your first visit</span><h2>{"A first visit with "}<em>Dr. Kanwaljeet Singh</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p className="lede">What happens, in order. Most first visits take longer than later ones.</p>
           </div>{" "}<figure className="photo-c wipe" style={{ "marginBottom": "0" }}>
-<img src="/images/doctors/dr-kanwal-consult.jpg" alt="Dr. Kanwal Jeet Singh explaining a gallbladder ultrasound report to a patient, a liver model and CT films on the desk" loading="lazy" style={{ "objectPosition": "50% 50%" }} width={1672} height={941} /><figcaption>Explaining every option before any operation.</figcaption>
+<img src="/images/doctors/dr-kanwal-consult.jpg" alt="Dr. Kanwaljeet Singh explaining a gallbladder ultrasound report to a patient, a liver model and CT films on the desk" loading="lazy" style={{ "objectPosition": "50% 50%" }} width={1672} height={941} /><figcaption>Explaining every option before any operation.</figcaption>
           </figure>
         </div>{" "}<ol className="visit-steps" style={{ "--dc": "#0A7CC2" }} data-cascade="120">
 <li><b>Your story</b><p>He asks what is wrong, since when, and what makes it better or worse.</p></li><li><b>Examination and reports</b><p>He examines you and reads every report and scan you bring.</p></li><li>
@@ -133,7 +135,7 @@ After his MS in general surgery at Dayanand Medical College, Ludhiana, where he 
 <span className="eyebrow">OPD</span><h2>{"When he sees "}<em>patients</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         </div>{" "}<div className="opd-grid" data-cascade="110">
 <div className="opd" style={{ "--dc": "#0A7CC2" }}>
-<h3>Dr. Kanwal Jeet Singh</h3><div className="opd-week" aria-hidden="true">
+<h3>Dr. Kanwaljeet Singh</h3><div className="opd-week" aria-hidden="true">
 <span data-day="Monday">Mon</span><span data-day="Tuesday">Tue</span><span data-day="Wednesday">Wed</span><span data-day="Thursday">Thu</span><span data-day="Friday">Fri</span><span data-day="Saturday">Sat</span><span data-day="Sunday">Sun</span>
             </div><ul><li data-days="0-6"><span>Every day</span><b>Open 24 hours</b></li></ul>
           </div>
@@ -142,7 +144,7 @@ After his MS in general surgery at Dayanand Medical College, Ludhiana, where he 
     </section>{" "}<section>
 <div className="wrap split" style={{ "alignItems": "start" }}>
 <div className="sec-head reveal rule-draw" style={{ "margin": "0" }}>
-<span className="eyebrow">Questions</span><h2>{"Asked about "}<em>Dr. Kanwal Jeet Singh</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
+<span className="eyebrow">Questions</span><h2>{"Asked about "}<em>Dr. Kanwaljeet Singh</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
         </div>{" "}<div className="faq-list" data-cascade="80">
 <details name="faq" open>
 <summary>Does he do keyhole surgery?</summary><p>
@@ -181,7 +183,7 @@ Yes. Problems after an earlier operation, such as bile leaks or a repeat hernia,
 <div className="wrap cta reveal">
 <svg className="ecg" viewBox="0 0 520 60" aria-hidden="true">
 <path pathLength="1" d="M0 34 H170 L184 34 L194 14 L206 54 L216 6 L228 46 L236 34 H330 L340 26 L350 34 H520" />
-        </svg>{" "}<h2>{"Book with Dr. Kanwal Jeet "}<em>Singh</em>.</h2>{" "}<p className="lede">Bring every report you have. We will confirm a time on WhatsApp.</p>{" "}<div className="hero-ctas">
+        </svg>{" "}<h2>{"Book with Dr. Kanwaljeet "}<em>Singh</em>.</h2>{" "}<p className="lede">Bring every report you have. We will confirm a time on WhatsApp.</p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
 {"Book a consultation "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
@@ -195,4 +197,4 @@ Yes. Problems after an earlier operation, such as bile leaks or a repeat hernia,
 }
 
 // The trail Breadcrumbs renders; pageJsonLd mirrors it as BreadcrumbList.
-export const CRUMBS = [{ label: "Home", href: "/" }, { label: "Doctors", href: "/doctors/" }, { label: "Dr. Kanwal Jeet Singh" }];
+export const CRUMBS = [{ label: "Home", href: "/" }, { label: "Doctors", href: "/doctors/" }, { label: "Dr. Kanwaljeet Singh" }];

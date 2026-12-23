@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Piles, fissure and fistula | Healing Touch Hospital") },
-  description: fitDescription("Treatment for piles, anal fissure and fistula, from diet and medicines to surgery, with Dr. Kanwal Jeet Singh at Healing Touch, Jalandhar."),
+  description: fitDescription("Treatment for piles, anal fissure and fistula, from diet and medicines to surgery, with Dr. Kanwaljeet Singh at Healing Touch, Jalandhar."),
   
   alternates: {
     canonical: "/services/piles-fissure-fistula/",

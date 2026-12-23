@@ -22,7 +22,7 @@ export default function EndoscopyColonoscopyErcpBody(): JSX.Element {
 An endoscopy is a look inside the gut with a thin, flexible camera. At Healing Touch, upper GI endoscopy, colonoscopy and ERCP are done in-house, and many problems are treated in the same sitting.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -138,9 +138,9 @@ Not after sedation. Please bring someone to take you home, and avoid driving or 
             </details>
           </div>{" "}<h2 id="doctor" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -150,7 +150,7 @@ Not after sedation. Please bring someone to take you home, and avoid driving or 
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>Ask when you book how long to fast. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>Ask when you book how long to fast. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/endoscopy-colonoscopy-ercp/" />{" "}<section className="band sheet">

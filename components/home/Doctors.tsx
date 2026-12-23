@@ -11,8 +11,8 @@ const SPREADS = [
     dc: "#0A7CC2",
     soft: "#E3EEF7",
     img: "/images/doctors/dr-kanwal-jeet-singh.jpg",
-    name: "Dr. Kanwal Jeet Singh",
-    title: <>Dr. Kanwal Jeet <em>Singh</em>.</>,
+    name: "Dr. Kanwaljeet Singh",
+    title: <>Dr. Kanwaljeet <em>Singh</em>.</>,
     role: DOCTORS_FACTS[0].role,
     quote: <>He lives on the hospital premises, so he is close by when a patient needs him.</>,
     focus: [
@@ -34,7 +34,7 @@ const SPREADS = [
       [String(SITE.founded.year), "Healing Touch"],
     ],
     profile: "/doctors/dr-kanwal-jeet-singh/",
-    ask: "Dr. Kanwal",
+    ask: "Dr. Kanwaljeet Singh",
   },
   {
     n: "02",

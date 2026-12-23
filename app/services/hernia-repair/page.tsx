@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Hernia repair | Healing Touch Hospital, Jalandhar") },
-  description: fitDescription("Groin, navel and scar hernia repair, keyhole or open, with Dr. Kanwal Jeet Singh at Healing Touch Hospital, Jalandhar. Most patients walk the same day."),
+  description: fitDescription("Groin, navel and scar hernia repair, keyhole or open, with Dr. Kanwaljeet Singh at Healing Touch Hospital, Jalandhar. Most patients walk the same day."),
   
   alternates: {
     canonical: "/services/hernia-repair/",

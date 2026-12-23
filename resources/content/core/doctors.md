@@ -1,7 +1,7 @@
 ---
 title: "Doctors | Healing Touch Hospital, Jalandhar"
 url: "/doctors/"
-description: "Dr. Kanwal Jeet Singh, surgeon, and Dr. Nivedita Singh, obstetrician and gynaecologist, at Healing Touch Hospital, Jalandhar."
+description: "Dr. Kanwaljeet Singh, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, and Dr. Nivedita Singh, obstetrician and gynaecologist, at Healing Touch Hospital, Jalandhar."
 group: "Core"
 reviewer: ""
 lastReviewed: "2026-11-26"
@@ -9,7 +9,7 @@ illustration: ""
 previewFile: "resources/preview/doctors.html"
 faqs:
   - q: "Can I choose which doctor I see?"
-    a: "Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or piles, it is Dr. Kanwal Jeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh."
+    a: "Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or piles, it is Dr. Kanwaljeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh."
   - q: "Will I see a junior doctor instead?"
     a: "No. Healing Touch is run by two senior doctors, and you see the doctor you booked at every visit."
   - q: "Can I get a second opinion here?"
@@ -26,17 +26,17 @@ Your doctors
 
 You see the same senior doctor at every visit, from the first conversation to the last check-up. No hand-offs, no new faces.
 
-<img src="img/dr-kanwal-jeet-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
-Gut unit**Dr. Kanwal Jeet Singh**At Healing Touch since 2011
+Gut unit**Dr. Kanwaljeet Singh**At Healing Touch since 2011
 
 01
 
 01 · Gut unit
 
-## Dr. Kanwal Jeet *Singh*.
+## Dr. Kanwaljeet *Singh*.
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
 > He lives on the hospital premises, so he is close by when a patient needs him.
 
@@ -50,7 +50,7 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 ### At a glance
 
 Qualification  
-MS (General Surgery), DMC Ludhiana, 1994
+MS Gold Medalist (General Surgery), DMC Ludhiana, 1994
 
 Registration Punjab Medical Council No. 27683
 
@@ -63,7 +63,7 @@ Punjabi, Hindi, English.
 4.  **2000s**Jalandhar · Head, GI surgery
 5.  **2011**Healing Touch
 
-<a href="dr-kanwal-jeet-singh.html" class="btn primary">Full profile </a><a href="https://wa.me/918427468855?text=Hello%2C%20I%20would%20like%20to%20see%20Dr.%20Kanwal%20Jeet%20Singh." class="btn wa" rel="noopener" target="_blank">Ask Dr. Kanwal on WhatsApp</a>
+<a href="dr-kanwal-jeet-singh.html" class="btn primary">Full profile </a><a href="https://wa.me/918427468855?text=Hello%2C%20I%20would%20like%20to%20see%20Dr.%20Kanwaljeet%20Singh." class="btn wa" rel="noopener" target="_blank">Ask Dr. Kanwaljeet Singh on WhatsApp</a>
 
 <img src="img/dr-nivedita-singh.jpg" data-parallax="0.06" loading="lazy" alt="Dr. Nivedita Singh" />
 
@@ -106,7 +106,7 @@ Punjabi, Hindi, English.
 
 "We start every day hoping we can help each patient who walks in. The treatment is ours to plan carefully. The decision is always *yours*."
 
-Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
+Dr. Kanwaljeet Singh and Dr. Nivedita Singh
 
 Seeing your doctor
 
@@ -136,7 +136,7 @@ Where to start
 
 Match what you feel to the right unit. If you are still not sure, message us and we will tell you.
 
-Gut unit**Dr. Kanwal Jeet Singh**
+Gut unit**Dr. Kanwaljeet Singh**
 
 [Pain after meals in the upper right belly*Gallbladder*](gallbladder-stones.html) [Burning, acidity or trouble swallowing*Endoscopy*](#gut) [A bulge in the groin or near the navel*Hernia*](#gut) [Bleeding or pain when passing stool*Piles and fissure*](#gut) [Yellow eyes, weight loss or a change in bowel habit*Further tests*](#gut)
 
@@ -150,7 +150,7 @@ OPD
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
 - Every day**Open 24 hours**
 
@@ -160,7 +160,7 @@ Women's unit
 
 - Every day**Open 24 hours**
 
-<img src="img/doctors-corridor.jpg" style="object-position:50% 40%" loading="lazy" alt="Dr. Kanwal Jeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" />
+<img src="img/doctors-corridor.jpg" style="object-position:50% 40%" loading="lazy" alt="Dr. Kanwaljeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" />
 
 <figcaption>Both doctors, at Healing Touch.</figcaption>
 
@@ -170,7 +170,7 @@ Questions
 
 Can I choose which doctor I see?
 
-Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or piles, it is Dr. Kanwal Jeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh.
+Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or piles, it is Dr. Kanwaljeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh.
 
 Will I see a junior doctor instead?
 

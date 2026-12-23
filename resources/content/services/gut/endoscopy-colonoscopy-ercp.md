@@ -1,9 +1,9 @@
 ---
 title: "Endoscopy, colonoscopy and ERCP | Healing Touch Hospital"
 url: "/services/endoscopy-colonoscopy-ercp/"
-description: "Upper GI endoscopy, colonoscopy and ERCP done in-house at Healing Touch Hospital, Jalandhar, with Dr. Kanwal Jeet Singh."
+description: "Upper GI endoscopy, colonoscopy and ERCP done in-house at Healing Touch Hospital, Jalandhar, with Dr. Kanwaljeet Singh."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "scope"
 previewFile: "resources/preview/endoscopy-colonoscopy-ercp.html"
@@ -206,15 +206,15 @@ The cost depends on the test or procedure. A written estimate is given before it
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -222,11 +222,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 Ask when you book how long to fast. We will confirm a time on WhatsApp.
 

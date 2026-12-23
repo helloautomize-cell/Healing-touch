@@ -19,10 +19,10 @@ export default function AppendixSurgeryBody(): JSX.Element {
 <span className="blob" style={{ "width": "340px", "height": "340px", "background": "#E9A0A6", "right": "4%", "top": "20px", "opacity": ".22" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Emergency surgery</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"Appendix pain and "}<em>surgery</em>.</h1>{" "}<p className="lede">
-Appendicitis causes sudden pain in the lower right belly and needs a doctor the same day. Dr. Kanwal Jeet Singh diagnoses and treats appendicitis at Healing Touch, usually by keyhole surgery, in adults and children.
+Appendicitis causes sudden pain in the lower right belly and needs a doctor the same day. Dr. Kanwaljeet Singh diagnoses and treats appendicitis at Healing Touch, usually by keyhole surgery, in adults and children.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -53,7 +53,7 @@ The appendix is a small, finger-shaped pouch joined to the large bowel, low on t
           </div>{" "}<h2 id="who" className="reveal">Who should be checked the same day</h2>{" "}<ul data-cascade="70">
 <li>Pain in the lower right belly that is getting worse over hours.</li><li>Pain that is worse when you walk, cough or go over a bump in the car.</li><li>Belly pain with fever and vomiting.</li><li>A child who will not eat, lies still and holds the right side of the belly.</li><li>Pregnant women with new pain on the right side, as the appendix can sit higher in pregnancy.</li>
           </ul>{" "}<p>Do not take strong painkillers or a laxative before you are seen, because they can hide the signs or make things worse.</p>{" "}<h2 id="tests" className="reveal">How it is diagnosed</h2>{" "}<ol className="timeline-v" data-cascade="140">
-<li><b>Examination</b>Dr. Kanwal Jeet Singh asks about the pain and gently presses on your belly.</li><li><b>Blood and urine tests</b>To look for signs of infection, and to rule out a urine infection or kidney stone.</li><li><b>Scan</b>An ultrasound, and sometimes a CT scan, to see the appendix and check for other causes.</li><li><b>Decision</b>Whether you need surgery now, and which kind.</li>
+<li><b>Examination</b>Dr. Kanwaljeet Singh asks about the pain and gently presses on your belly.</li><li><b>Blood and urine tests</b>To look for signs of infection, and to rule out a urine infection or kidney stone.</li><li><b>Scan</b>An ultrasound, and sometimes a CT scan, to see the appendix and check for other causes.</li><li><b>Decision</b>Whether you need surgery now, and which kind.</li>
           </ol>{" "}<h2 id="options" className="reveal">Your options</h2>{" "}<div className="opts-list" data-cascade="110">
 <div className="opt-row">
 <div className="opt-h"><small>Most people</small><b>Keyhole removal</b></div><dl>
@@ -118,9 +118,9 @@ Yes. Appendicitis in pregnancy is treated, because a burst appendix is a bigger 
             </details>
           </div>{" "}<h2 id="doctor" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -130,7 +130,7 @@ Yes. Appendicitis in pregnancy is treated, because a burst appendix is a bigger 
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>For sudden severe pain, call or come in. Do not wait for a booking. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>For sudden severe pain, call or come in. Do not wait for a booking. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/appendix-surgery/" />{" "}<section className="band sheet">

@@ -1,9 +1,9 @@
 ---
 title: "Piles, fissure and fistula | Healing Touch Hospital"
 url: "/services/piles-fissure-fistula/"
-description: "Treatment for piles, anal fissure and fistula, from diet and medicines to surgery, with Dr. Kanwal Jeet Singh at Healing Touch, Jalandhar."
+description: "Treatment for piles, anal fissure and fistula, from diet and medicines to surgery, with Dr. Kanwaljeet Singh at Healing Touch, Jalandhar."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "piles"
 previewFile: "resources/preview/piles-fissure-fistula.html"
@@ -30,7 +30,7 @@ Gut unit · Lower bowel
 
 # Piles, fissure and *fistula*.
 
-Piles, fissures and fistulas are common problems near the anus that cause bleeding, pain or swelling. Most piles and fissures settle with diet changes and medicines. When they do not, Dr. Kanwal Jeet Singh explains the procedures and surgery available, step by step. In Punjabi, piles are called bawaseer.
+Piles, fissures and fistulas are common problems near the anus that cause bleeding, pain or swelling. Most piles and fissures settle with diet changes and medicines. When they do not, Dr. Kanwaljeet Singh explains the procedures and surgery available, step by step. In Punjabi, piles are called bawaseer.
 
 <img src="img/examination-room.jpg" style="object-position:40% 50%" data-fetchpriority="high" alt="An examination couch in a private examination room" />
 
@@ -104,7 +104,7 @@ A few weeks of care at home, with warm water baths and soft stool.
 
 ## What happens at the hospital
 
-1.  **Consultation**Dr. Kanwal Jeet Singh asks about your symptoms and bowel habits, in a private room.
+1.  **Consultation**Dr. Kanwaljeet Singh asks about your symptoms and bowel habits, in a private room.
 2.  **Examination**Only with your consent. Often a short look inside with a small tube (proctoscopy). It takes a minute or two.
 3.  **Tests, if needed**A colonoscopy if bleeding comes with other signs, or an MRI scan for some fistulas.
 4.  **Your plan**What to change at home, the medicines, and whether a procedure is needed.
@@ -194,15 +194,15 @@ The cost depends on the operation. A written estimate is given before admission,
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -210,11 +210,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 A short, private visit. Bring any earlier reports. We will confirm a time on WhatsApp.
 

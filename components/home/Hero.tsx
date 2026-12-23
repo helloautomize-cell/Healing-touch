@@ -11,14 +11,14 @@ import StatusChip from "@/components/site/StatusChip";
 const SHOTS = [
   {
     src: "/images/doctors/doctors-corridor.jpg",
-    alt: "Dr. Kanwal Jeet Singh and Dr. Nivedita Singh standing together in a hospital corridor",
+    alt: "Dr. Kanwaljeet Singh and Dr. Nivedita Singh standing together in a hospital corridor",
     cap: "Your doctors",
     pos: "62% 30%",
     label: "Photo 1, both doctors",
   },
   {
     src: "/images/doctors/doctors-desk.jpg",
-    alt: "Dr. Nivedita Singh and Dr. Kanwal Jeet Singh reviewing a file together at a desk",
+    alt: "Dr. Nivedita Singh and Dr. Kanwaljeet Singh reviewing a file together at a desk",
     cap: "Reviewing a case together",
     pos: "58% 35%",
     label: "Photo 2, doctors at a desk",
@@ -101,8 +101,8 @@ export default function Hero() {
             Gut surgery and women's care, <em>plainly</em> explained.
           </h1>
           <p className="lede">
-            Healing Touch is a hospital in {SITE.address.area}, Jalandhar. Dr. Kanwal Jeet Singh, a
-            general and laparoscopic surgeon trained in surgical gastroenterology, and Dr. Nivedita
+            Healing Touch is a hospital in {SITE.address.area}, Jalandhar. Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow,
+            Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, and Dr. Nivedita
             Singh, an obstetrician and gynaecologist, have looked after patients here since{" "}
             {SITE.founded.year}.
           </p>

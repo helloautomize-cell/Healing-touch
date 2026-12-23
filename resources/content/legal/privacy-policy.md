@@ -88,7 +88,7 @@ We protect data with access controls, passwords and secure storage. If a breach 
 
 ## 11. Privacy contact and complaints
 
-Privacy contact: Dr. Kanwal Jeet Singh, Director, kanjeets@yahoo.com, +91 84274 68855.
+Privacy contact: Dr. Kanwaljeet Singh, Director, kanjeets@yahoo.com, +91 84274 68855.
 
 If you are not happy with our answer, you can complain to the Data Protection Board of India.
 

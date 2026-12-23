@@ -1,9 +1,9 @@
 ---
 title: "Appendix pain and surgery | Healing Touch Hospital"
 url: "/services/appendix-surgery/"
-description: "Appendicitis signs, tests and keyhole or open removal of the appendix, with Dr. Kanwal Jeet Singh at Healing Touch Hospital, Jalandhar."
+description: "Appendicitis signs, tests and keyhole or open removal of the appendix, with Dr. Kanwaljeet Singh at Healing Touch Hospital, Jalandhar."
 group: "Gut unit service"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "appendix"
 previewFile: "resources/preview/appendix-surgery.html"
@@ -30,7 +30,7 @@ Gut unit · Emergency surgery
 
 # Appendix pain and *surgery*.
 
-Appendicitis causes sudden pain in the lower right belly and needs a doctor the same day. Dr. Kanwal Jeet Singh diagnoses and treats appendicitis at Healing Touch, usually by keyhole surgery, in adults and children.
+Appendicitis causes sudden pain in the lower right belly and needs a doctor the same day. Dr. Kanwaljeet Singh diagnoses and treats appendicitis at Healing Touch, usually by keyhole surgery, in adults and children.
 
 <img src="img/appendix-sofa.jpg" style="object-position:50% 40%" data-fetchpriority="high" alt="A young man lying on a sofa holding his lower right belly while his mother sits beside him with a phone" />
 
@@ -69,7 +69,7 @@ Do not take strong painkillers or a laxative before you are seen, because they c
 
 ## How it is diagnosed
 
-1.  **Examination**Dr. Kanwal Jeet Singh asks about the pain and gently presses on your belly.
+1.  **Examination**Dr. Kanwaljeet Singh asks about the pain and gently presses on your belly.
 2.  **Blood and urine tests**To look for signs of infection, and to rule out a urine infection or kidney stone.
 3.  **Scan**An ultrasound, and sometimes a CT scan, to see the appendix and check for other causes.
 4.  **Decision**Whether you need surgery now, and which kind.
@@ -191,15 +191,15 @@ The cost depends on the operation. A written estimate is given before admission,
 
 ## Your surgeon
 
-<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
-- TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+- Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 - At Healing TouchSince 2011
 - Registration Punjab Medical Council No. 27683
 
@@ -207,11 +207,11 @@ General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIM
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026
 
 Gut unit
 
-### Talk to Dr. Kanwal Jeet *Singh*.
+### Talk to Dr. Kanwaljeet *Singh*.
 
 For sudden severe pain, call or come in. Do not wait for a booking. We will confirm a time on WhatsApp.
 

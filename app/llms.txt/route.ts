@@ -1,6 +1,6 @@
 // llms.txt, generated from content and site facts — never hand-written (S3.6).
 import { allContent } from "@/lib/content";
-import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM } from "@/lib/site-config";
+import { SITE, DOCTORS_FACTS, OPD_HOURS_CONFIRM, KJS_STANDARD } from "@/lib/site-config";
 import { SITE_URL } from "@/lib/seo/url";
 import { answersByDate } from "@/content/answers/data";
 
@@ -38,7 +38,7 @@ export function GET() {
 
   const out = `# ${SITE.name}, ${SITE.city}
 
-> ${SITE.name} is a hospital in ${SITE.address.area}, ${SITE.city}, Punjab, run since ${SITE.founded.year} by ${DOCTORS_FACTS[0].name} (general and laparoscopic surgery, surgical gastroenterology) and ${DOCTORS_FACTS[1].name} (obstetrics and gynaecology). Services cover gallbladder, hernia, piles, endoscopy and ERCP, appendix, GI cancer, thyroid and breast surgery, pregnancy care and delivery, high-risk pregnancy, gynae surgery and fertility care.
+> ${SITE.name} is a hospital in ${SITE.address.area}, ${SITE.city}, Punjab, run since ${SITE.founded.year} by ${DOCTORS_FACTS[0].name}, ${KJS_STANDARD}, and ${DOCTORS_FACTS[1].name} (obstetrics and gynaecology). Services cover gallbladder, hernia, piles, endoscopy and ERCP, appendix, GI cancer, thyroid and breast surgery, pregnancy care and delivery, high-risk pregnancy, gynae surgery and fertility care.
 > Medical review: each page names its reviewing doctor and last-reviewed date. Doctor registration numbers are being confirmed with Punjab Medical Council records.
 
 Full content of every page in one file: ${SITE_URL}/llms-full.txt
@@ -46,7 +46,7 @@ Markdown mirror of any page: append index.md to its URL (for example ${SITE_URL}
 
 ## Key facts
 - Name: ${SITE.name} (${SITE.tagline}), ${SITE.city}
-- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name}, ${d.role}`).join("; ")}
+- Doctors: ${DOCTORS_FACTS.map((d) => `${d.name}, ${d.role.replace(/\.$/, "")}`).join("; ")}
 - Founded: May ${SITE.founded.year}, ${SITE.city}
 - Address: ${SITE.address.lines.join(" ")}${SITE.address.pin ? " " + SITE.address.pin : ""}
 - Phones: ${SITE.phones.map((p) => p.label).join(", ")}; WhatsApp ${SITE.phones[0].label}

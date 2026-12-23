@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Gallbladder stones and surgery | Healing Touch Hospital") },
-  description: fitDescription("Gallstones, bile duct stones and keyhole gallbladder removal at Healing Touch Hospital, Jalandhar, with Dr. Kanwal Jeet Singh."),
+  description: fitDescription("Gallstones, bile duct stones and keyhole gallbladder removal at Healing Touch Hospital, Jalandhar, with Dr. Kanwaljeet Singh."),
   
   alternates: {
     canonical: "/services/gallbladder-stones/",

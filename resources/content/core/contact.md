@@ -28,7 +28,7 @@ Fill in a few details and your message opens in WhatsApp, ready to send. We repl
 
 Patient's name Mobile number
 
-Which doctorDr. Kanwal Jeet Singh, gut unitDr. Nivedita Singh, women's unitNot sure, please advise Preferred dayAny dayMondayTuesdayWednesdayThursdayFridaySaturday
+Which doctorDr. Kanwaljeet Singh, gut unitDr. Nivedita Singh, women's unitNot sure, please advise Preferred dayAny dayMondayTuesdayWednesdayThursdayFridaySaturday
 
 What is the problem? (optional)
 
@@ -104,7 +104,7 @@ Hours
 
 Gut unit
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
 - Every day**Open 24 hours**
 

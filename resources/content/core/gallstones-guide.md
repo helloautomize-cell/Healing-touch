@@ -1,9 +1,9 @@
 ---
 title: "Gallstones: when does surgery help? | Healing Touch Hospital"
 url: "/guides/gallstones-when-does-surgery-help/"
-description: "A plain-language guide to gallstones by Dr. Kanwal Jeet Singh: symptoms, when surgery helps, and what to expect after the operation."
+description: "A plain-language guide to gallstones by Dr. Kanwaljeet Singh: symptoms, when surgery helps, and what to expect after the operation."
 group: "Core"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "gall"
 previewFile: "resources/preview/gallstones-guide.html"
@@ -26,7 +26,7 @@ Gut unit · Guide
 
 # Gallstones: when does surgery *help*?
 
-<img src="img/dr-kanwal-jeet-singh.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover" />**Dr. Kanwal Jeet Singh**  
+<img src="img/dr-kanwal-jeet-singh.jpg" style="width:44px;height:44px;border-radius:50%;object-fit:cover" />**Dr. Kanwaljeet Singh**  
 Published November 2026 · 6 min read
 
 **Quick answer:** Stones that cause no symptoms usually need no treatment. If gallstones cause repeated pain, infection or jaundice, removing the gallbladder by keyhole surgery stops it happening again, and you can live normally without one. Medicines rarely clear stones for good.
@@ -55,7 +55,7 @@ The question is not whether you have stones. It is whether they are *causing* tr
 
 If stones have caused pain more than once, or have caused infection, jaundice or pancreatitis, removing the gallbladder stops it happening again. Medicines rarely clear stones for good.
 
-Dr. Kanwal Jeet Singh decides the right tests and treatment for you after examining you.
+Dr. Kanwaljeet Singh decides the right tests and treatment for you after examining you.
 
 ### Go to a doctor the same day if
 
@@ -77,7 +77,7 @@ Stones form in the gallbladder, so once it is removed they do not come back ther
 
 <img src="img/dr-kanwal-jeet-singh.jpg" loading="lazy" />
 
-**Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026 · This guide is for education and does not replace a consultation.
+**Medically reviewed by Dr. Kanwaljeet Singh, MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar.**Published November 2026 · Last updated November 2026 · Last reviewed November 2026 · This guide is for education and does not replace a consultation.
 
 Next steps
 
@@ -116,9 +116,9 @@ What happens at Healing Touch, step by step.
 
 Read more  <a href="dr-kanwal-jeet-singh.html" class="card tilt">{{illustration:complex}}</a>
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
-Surgeon, trained in surgical gastroenterology.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon.
 
 Profile  <a href="contact.html" class="card tilt">{{illustration:scope}}</a>
 

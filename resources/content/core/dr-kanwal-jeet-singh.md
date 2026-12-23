@@ -1,9 +1,9 @@
 ---
-title: "Dr. Kanwal Jeet Singh, surgeon | Healing Touch Hospital"
+title: "Dr. Kanwaljeet Singh | Healing Touch Hospital, Jalandhar"
 url: "/doctors/dr-kanwal-jeet-singh/"
-description: "Dr. Kanwal Jeet Singh, general and laparoscopic surgeon trained in surgical gastroenterology at SGPGIMS Lucknow. Healing Touch Hospital, Jalandhar."
+description: "Dr. Kanwaljeet Singh, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon, Healing Touch Hospital, Jalandhar."
 group: "Core"
-reviewer: "Dr. Kanwal Jeet Singh"
+reviewer: "Dr. Kanwaljeet Singh"
 lastReviewed: "2026-11-26"
 illustration: "stetho"
 previewFile: "resources/preview/dr-kanwal-jeet-singh.html"
@@ -22,17 +22,17 @@ faqs:
     a: "Yes. Upper GI endoscopy, colonoscopy and ERCP are done in-house."
 ---
 
-<img src="img/dr-kanwal-jeet-singh.jpg" data-fetchpriority="high" alt="Dr. Kanwal Jeet Singh" />
+<img src="img/dr-kanwal-jeet-singh.jpg" data-fetchpriority="high" alt="Dr. Kanwaljeet Singh" />
 
 Gut unit
 
-# Dr. Kanwal Jeet *Singh*.
+# Dr. Kanwaljeet *Singh*.
 
-General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow. He treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
+MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon. He treats problems of the food pipe, stomach, liver, gallbladder, pancreas and bowel, and he lives on the hospital premises.
 
-QualificationMBBS \[CONFIRM: college and year\] · MS (General Surgery), DMC Ludhiana, 1994
+QualificationMBBS \[CONFIRM: college and year\] · MS Gold Medalist (General Surgery), DMC Ludhiana, 1994
 
-TrainingSurgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000
+Training3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000
 
 Registration Punjab Medical Council No. 27683
 
@@ -42,9 +42,9 @@ About
 
 ## A surgeon who *explains*.
 
-Treating a patient is more than treating a disease. Dr. Kanwal Jeet Singh sees each patient himself, from the first visit to the last check-up, and *explains* every option before any operation.
+Treating a patient is more than treating a disease. Dr. Kanwaljeet Singh sees each patient himself, from the first visit to the last check-up, and *explains* every option before any operation.
 
-After his MS in general surgery at Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994, he trained for three years in surgical gastroenterology at SGPGIMS Lucknow.
+He is an MS Gold Medalist (General Surgery) from Dayanand Medical College, Ludhiana, where he received the Chaudhary Raghubir Singh Memorial Award as the best postgraduate in surgery in 1994. He then completed his 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery at SGPGIMS Lucknow.
 
 The path
 
@@ -52,7 +52,7 @@ The path
 
 1994
 
-### MS, general surgery
+### MS Gold Medalist (General Surgery)
 
 Dayanand Medical College, Ludhiana. Best postgraduate in surgery award.
 
@@ -64,9 +64,9 @@ Government Medical College and Hospital, Chandigarh, December 1995 to July 1997.
 
 1997
 
-### Surgical gastroenterology
+### 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery
 
-Senior resident, SGPGIMS Lucknow, July 1997 to July 2000.
+SGPGIMS Lucknow, July 1997 to July 2000.
 
 2000s
 
@@ -124,7 +124,7 @@ Faculty at national surgical meetings, a paper in the Annals of Surgery (2008) a
 
 Your first visit
 
-## A first visit with *Dr. Kanwal Jeet Singh*.
+## A first visit with *Dr. Kanwaljeet Singh*.
 
 What happens, in order. Most first visits take longer than later ones.
 
@@ -144,7 +144,7 @@ What happens, in order. Most first visits take longer than later ones.
 
     Each option, including waiting, with the recovery and the visits. You decide at your pace.
 
-<img src="img/dr-kanwal-consult.jpg" style="object-position:50% 50%" loading="lazy" alt="Dr. Kanwal Jeet Singh explaining a gallbladder ultrasound report to a patient, a liver model and CT films on the desk" />
+<img src="img/dr-kanwal-consult.jpg" style="object-position:50% 50%" loading="lazy" alt="Dr. Kanwaljeet Singh explaining a gallbladder ultrasound report to a patient, a liver model and CT films on the desk" />
 
 <figcaption>Explaining every option before any operation.</figcaption>
 
@@ -172,13 +172,13 @@ OPD
 
 ## When he sees *patients*.
 
-### Dr. Kanwal Jeet Singh
+### Dr. Kanwaljeet Singh
 
 - Every day**Open 24 hours**
 
 Questions
 
-## Asked about *Dr. Kanwal Jeet Singh*.
+## Asked about *Dr. Kanwaljeet Singh*.
 
 Does he do keyhole surgery?
 
@@ -236,6 +236,6 @@ A thin camera to look inside and treat.
 
 See services 
 
-## Book with Dr. Kanwal Jeet *Singh*.
+## Book with Dr. Kanwaljeet *Singh*.
 
 Bring every report you have. We will confirm a time on WhatsApp.

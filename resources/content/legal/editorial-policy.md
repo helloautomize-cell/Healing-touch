@@ -28,7 +28,7 @@ Patients and families often have the same questions before and after a visit. Ou
 
 ## 3. Medical review
 
-Every page about a condition or treatment is reviewed before it is published. Gut and surgery pages are reviewed by Dr. Kanwal Jeet Singh. Pregnancy and women's health pages are reviewed by Dr. Nivedita Singh. The reviewer's name and the date of the last review appear at the end of each page.
+Every page about a condition or treatment is reviewed before it is published. Gut and surgery pages are reviewed by Dr. Kanwaljeet Singh. Pregnancy and women's health pages are reviewed by Dr. Nivedita Singh. The reviewer's name and the date of the last review appear at the end of each page.
 
 ## 4. Sources we use
 

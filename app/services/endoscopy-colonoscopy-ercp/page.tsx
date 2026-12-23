@@ -6,7 +6,7 @@ import { seoTitle, fitDescription } from "@/lib/seo/meta-fit";
 
 export const metadata: Metadata = {
   title: { absolute: seoTitle("Endoscopy, colonoscopy and ERCP | Healing Touch Hospital") },
-  description: fitDescription("Upper GI endoscopy, colonoscopy and ERCP done in-house at Healing Touch Hospital, Jalandhar, with Dr. Kanwal Jeet Singh."),
+  description: fitDescription("Upper GI endoscopy, colonoscopy and ERCP done in-house at Healing Touch Hospital, Jalandhar, with Dr. Kanwaljeet Singh."),
   
   alternates: {
     canonical: "/services/endoscopy-colonoscopy-ercp/",

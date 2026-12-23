@@ -81,7 +81,7 @@ function ServicesPanel() {
   return (
     <div className="mm-grid">
       <div>
-        <p className="mm-h">Gut unit · Dr. Kanwal Jeet Singh</p>
+        <p className="mm-h">Gut unit · Dr. Kanwaljeet Singh</p>
         {GUT_UNIT.slice(0, 5).map((s) => (
           <a className="mm-item" href={s.href} key={s.href}>
             <span className="mm-ico">

@@ -19,10 +19,10 @@ export default function GiCancerSurgeryBody(): JSX.Element {
 <span className="blob" style={{ "width": "340px", "height": "340px", "background": "#0A7CC2", "right": "4%", "top": "20px", "opacity": ".22" }} />{" "}<div className="wrap">
 <div>
 <Breadcrumbs items={CRUMBS} />{" "}<span className="eyebrow">Gut unit · Complex care</span>{" "}<h1 style={{ "marginTop": "14px" }}>{"GI cancer and repeat "}<em>surgery</em>.</h1>{" "}<p className="lede">
-{"Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and care for problems after an earlier operation, such as bile leaks and bowel "}<Link href="/services/piles-fissure-fistula/">fistula</Link>s. Dr. Kanwal Jeet Singh plans each operation with the patient and family.
+{"Surgery for cancers of the food pipe, stomach, liver, pancreas and bowel, and care for problems after an earlier operation, such as bile leaks and bowel "}<Link href="/services/piles-fissure-fistula/">fistula</Link>s. Dr. Kanwaljeet Singh plans each operation with the patient and family.
           </p>{" "}<div className="hero-ctas">
 <a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">
-{"Book with Dr. Kanwal Jeet Singh "}<span className="end">
+{"Book with Dr. Kanwaljeet Singh "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
             </a><a className="btn" href={"tel:"+SITE.phones[0].tel}>
@@ -105,7 +105,7 @@ export default function GiCancerSurgeryBody(): JSX.Element {
           </div>{" "}<h2 id="faq" className="reveal">Questions</h2>{" "}<div className="faq-list">
 <details name="faq" open>
 <summary>Should I get a second opinion?</summary><p>
-If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwal Jeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one.
+If you have been advised major surgery, a second opinion is reasonable and common. Bring every report, scan CD and biopsy result. Dr. Kanwaljeet Singh will tell you plainly what he thinks, including when the plan you already have is a good one.
               </p>
             </details><details name="faq">
 <summary>Will I need chemotherapy?</summary><p>
@@ -134,9 +134,9 @@ Come with every operation note, discharge paper and scan. Many leaks and fistula
             </details>
           </div>{" "}<h2 id="doctor" className="reveal">Your surgeon</h2>{" "}<div className="your-dr reveal" style={{ "--dc": "#0A7CC2" }}>
 <div className="your-dr-img">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
             </div><div>
-<span className="eyebrow">Gut unit</span><h3>Dr. Kanwal Jeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
+<span className="eyebrow">Gut unit</span><h3>Dr. Kanwaljeet Singh</h3><p>{DOCTORS_FACTS[0].role}</p><ul>
 <li><span>Training</span>{DOCTORS_FACTS[0].training}</li><li><span>At Healing Touch</span>{"Since " + SITE.founded.year}</li><li><span>Registration</span>Punjab Medical Council No. 27683</li>
               </ul><Link className="link" href="/doctors/dr-kanwal-jeet-singh/">Full profile</Link>
             </div>
@@ -146,7 +146,7 @@ Come with every operation note, discharge paper and scan. Many leaks and fistula
 {"Content is reviewed against our "}<Link href="/editorial-policy/">editorial and medical review policy</Link>.
           </p>
         </article>{" "}<aside className="aside-card reveal">
-<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwal Jeet "}<em>Singh</em>.</h3>{" "}<p>Bring every scan, biopsy and operation note. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
+<span className="eyebrow">Gut unit</span>{" "}<h3>{"Talk to Dr. Kanwaljeet "}<em>Singh</em>.</h3>{" "}<p>Bring every scan, biopsy and operation note. We will confirm a time on WhatsApp.</p>{" "}<a className="btn primary" href={bookUrl()} target="_blank" rel="noopener">Book on WhatsApp</a>{" "}<a className="btn" href={"tel:"+SITE.phones[0].tel}>Call the hospital</a>{" "}<div className="status"><span className="dot" /><strong>Open now</strong><span>Open 24 hours</span></div>
         </aside>
       </div>
     </section>{" "}<RelatedGuides url="/services/gi-cancer-surgery/" />{" "}<section className="band sheet">

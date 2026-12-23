@@ -29,12 +29,12 @@ export default function DoctorsBody(): JSX.Element {
 <article className="dr3" id="gut" style={{ "--dc": "#0A7CC2", "--soft": "#E3EEF7" }}>
 <div className="dr3-media">
 <span className="dr3-block" aria-hidden="true" />{" "}<div className="dr3-img para">
-<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwal Jeet Singh" loading="lazy" width={1312} height={1199} />
+<img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="Dr. Kanwaljeet Singh" loading="lazy" width={1312} height={1199} />
               </div>{" "}<div className="dr3-card">
-<small>Gut unit</small><b>Dr. Kanwal Jeet Singh</b><span><i />{"At Healing Touch " + "since " + SITE.founded.year}</span>
+<small>Gut unit</small><b>Dr. Kanwaljeet Singh</b><span><i />{"At Healing Touch " + "since " + SITE.founded.year}</span>
               </div>{" "}<span className="dr3-big" aria-hidden="true">01</span>
             </div>{" "}<div className="dr3-body">
-<span className="dr3-eyebrow">01 · Gut unit</span>{" "}<h2 className="dr3-name">{"Dr. Kanwal Jeet "}<em>Singh</em>.</h2>{" "}<p className="dr3-role">{DOCTORS_FACTS[0].role}</p>{" "}<blockquote className="dr3-q">
+<span className="dr3-eyebrow">01 · Gut unit</span>{" "}<h2 className="dr3-name">{"Dr. Kanwaljeet "}<em>Singh</em>.</h2>{" "}<p className="dr3-role">{DOCTORS_FACTS[0].role}</p>{" "}<blockquote className="dr3-q">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c0-6 2-10 7-12l1 2c-3 2-4 4-4 6h3v4H4zm9 0c0-6 2-10 7-12l1 2c-3 2-4 4-4 6h3v4h-7z" /></svg>He lives on the hospital premises, so he is close by when a patient needs him.
               </blockquote>{" "}<div className="dr3-cols">
 <div className="dr3-focus">
@@ -67,7 +67,7 @@ export default function DoctorsBody(): JSX.Element {
                   </ol>
                 </div>{" "}<div className="dr3-spec">
 <h3 className="dr3-sub">At a glance</h3><dl>
-<div><dt>Qualification</dt><dd>MS (General Surgery), DMC Ludhiana, 1994</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 27683</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
+<div><dt>Qualification</dt><dd>MS Gold Medalist (General Surgery), DMC Ludhiana, 1994</dd></div><div><dt>Registration</dt><dd>Punjab Medical Council No. 27683</dd></div><div><dt>Languages</dt><dd>Punjabi, Hindi, English</dd></div>
                   </dl>
                 </div>
               </div>{" "}<div className="dr3-path" aria-label="Career path">
@@ -79,7 +79,7 @@ export default function DoctorsBody(): JSX.Element {
 {"Full profile "}<span className="end">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
                   </span>
-                </Link><a className="btn wa" target="_blank" rel="noopener" href={bookUrl()}>Ask Dr. Kanwal on WhatsApp</a>
+                </Link><a className="btn wa" target="_blank" rel="noopener" href={bookUrl()}>Ask Dr. Kanwaljeet Singh on WhatsApp</a>
               </div>
             </div>
           </article>{" "}<article className="dr3 flip" id="women" style={{ "--dc": "#8E2077", "--soft": "#F3E4EF" }}>
@@ -146,7 +146,7 @@ export default function DoctorsBody(): JSX.Element {
 <p className="why-big scrub" style={{ "maxWidth": "26ch" }}>
 {"\"We start every day hoping we can help each patient who walks in. The treatment is ours to plan carefully. The decision is always "}<em>yours</em>{".\""}
         </p>{" "}<p className="muted" style={{ "marginTop": "18px", "fontFamily": "var(--label)", "fontSize": "12px", "letterSpacing": ".12em", "textTransform": "uppercase" }}>
-Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
+Dr. Kanwaljeet Singh and Dr. Nivedita Singh
         </p>
       </div>
     </section>{" "}<section className="sec-tight">
@@ -171,7 +171,7 @@ Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
 <span className="eyebrow">Where to start</span><h2>{"Which doctor should "}<em>I see</em>?</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span><p className="lede">Match what you feel to the right unit. If you are still not sure, message us and we will tell you.</p>
         </div>{" "}<div className="sym-map" data-cascade="90">
 <div className="sym-col" style={{ "--dc": "#0A7CC2" }}>
-<div className="sym-h"><span>Gut unit</span><b>Dr. Kanwal Jeet Singh</b></div>{" "}<Link href="/services/gallbladder-stones/"><span>Pain after meals in the upper right belly</span><i>Gallbladder</i></Link>{" "}<a href="#gut"><span>Burning, acidity or trouble swallowing</span><i>Endoscopy</i></a>{" "}<a href="#gut"><span>A bulge in the groin or near the navel</span><i>Hernia</i></a>{" "}<a href="#gut"><span>Bleeding or pain when passing stool</span><i>Piles and fissure</i></a>{" "}<a href="#gut"><span>Yellow eyes, weight loss or a change in bowel habit</span><i>Further tests</i></a>
+<div className="sym-h"><span>Gut unit</span><b>Dr. Kanwaljeet Singh</b></div>{" "}<Link href="/services/gallbladder-stones/"><span>Pain after meals in the upper right belly</span><i>Gallbladder</i></Link>{" "}<a href="#gut"><span>Burning, acidity or trouble swallowing</span><i>Endoscopy</i></a>{" "}<a href="#gut"><span>A bulge in the groin or near the navel</span><i>Hernia</i></a>{" "}<a href="#gut"><span>Bleeding or pain when passing stool</span><i>Piles and fissure</i></a>{" "}<a href="#gut"><span>Yellow eyes, weight loss or a change in bowel habit</span><i>Further tests</i></a>
           </div>{" "}<div className="sym-col" style={{ "--dc": "#8E2077" }}>
 <div className="sym-h"><span>Women's unit</span><b>Dr. Nivedita Singh</b></div>{" "}<Link href="/services/pregnancy-care/"><span>A positive pregnancy test</span><i>Pregnancy care</i></Link>{" "}<a href="#women"><span>Heavy, painful or irregular periods</span><i>Gynaecology</i></a>{" "}<a href="#women"><span>A lump or swelling found on a scan</span><i>Fibroids and cysts</i></a>{" "}<a href="#women"><span>Trying for a baby for a year or more</span><i>Help to conceive</i></a>{" "}<a href="#women"><span>A heavy feeling or something coming down</span><i>Prolapse</i></a>
           </div>
@@ -184,7 +184,7 @@ Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
 <span className="eyebrow">OPD</span><h2>{"When the doctors "}<em>see patients</em>.</h2><span className="rule" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
           </div>{" "}<div className="opd-grid" data-cascade="110">
 <div className="opd" style={{ "--dc": "#0A7CC2" }}>
-<small>Gut unit</small><h3>Dr. Kanwal Jeet Singh</h3><div className="opd-week" aria-hidden="true">
+<small>Gut unit</small><h3>Dr. Kanwaljeet Singh</h3><div className="opd-week" aria-hidden="true">
 <span data-day="Monday">Mon</span><span data-day="Tuesday">Tue</span><span data-day="Wednesday">Wed</span><span data-day="Thursday">Thu</span><span data-day="Friday">Fri</span><span data-day="Saturday">Sat</span><span data-day="Sunday">Sun</span>
               </div><ul><li data-days="0-6"><span>Every day</span><b>Open 24 hours</b></li></ul>
             </div><div className="opd" style={{ "--dc": "#8E2077" }}>
@@ -194,7 +194,7 @@ Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
             </div>
           </div>
         </div>{" "}<figure className="photo-c wipe">
-<img src="/images/doctors/doctors-corridor.jpg" alt="Dr. Kanwal Jeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" loading="lazy" style={{ "objectPosition": "50% 40%" }} width={1536} height={1024} /><figcaption>Both doctors, at Healing Touch.</figcaption>
+<img src="/images/doctors/doctors-corridor.jpg" alt="Dr. Kanwaljeet Singh and Dr. Nivedita Singh standing together in a hospital corridor" loading="lazy" style={{ "objectPosition": "50% 40%" }} width={1536} height={1024} /><figcaption>Both doctors, at Healing Touch.</figcaption>
         </figure>
       </div>
     </section>{" "}<section className="band sheet">
@@ -204,7 +204,7 @@ Dr. Kanwal Jeet Singh and Dr. Nivedita Singh
         </div>{" "}<div className="faq-list" data-cascade="80">
 <details name="faq" open>
 <summary>Can I choose which doctor I see?</summary><p>
-{"Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or "}<Link href="/services/piles-fissure-fistula/">piles</Link>, it is Dr. Kanwal Jeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh.
+{"Yes. Pick the doctor when you book. For stomach, liver, gallbladder, bowel, hernia or "}<Link href="/services/piles-fissure-fistula/">piles</Link>, it is Dr. Kanwaljeet Singh. For pregnancy, periods, fibroids, cysts or fertility, it is Dr. Nivedita Singh.
             </p>
           </details><details name="faq">
 <summary>Will I see a junior doctor instead?</summary><p>No. Healing Touch is run by two senior doctors, and you see the doctor you booked at every visit.</p>

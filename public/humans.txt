@@ -1,6 +1,6 @@
 /* TEAM */
 Site: Healing Touch Hospital, Jalandhar
-Doctors: Dr. Kanwal Jeet Singh (gut unit), Dr. Nivedita Singh (women's unit)
+Doctors: Dr. Kanwaljeet Singh (gut unit), Dr. Nivedita Singh (women's unit)
 Since: May 2011
 Location: Urban Estate Phase I, Jalandhar, Punjab, India
 

@@ -260,7 +260,7 @@ export default function Styleguide() {
           <div className="sg-role">
             <p>Label · IBM Plex Mono, uppercase</p>
             <span className="eyebrow" style={{ marginBottom: 10 }}>
-              Gut unit · Dr. Kanwal Jeet Singh
+              Gut unit · Dr. Kanwaljeet Singh
             </span>
             <br />
             <span

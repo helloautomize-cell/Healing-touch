@@ -3,7 +3,7 @@
 import { SITE } from "./site-config";
 import { whatsappUrl } from "./whatsapp";
 
-const KJS = "Dr. Kanwal Jeet Singh, gut unit";
+const KJS = "Dr. Kanwaljeet Singh, gut unit";
 const NIV = "Dr. Nivedita Singh, women's unit";
 
 /** slug (without /services/ prefix) -> default unit + reason for the form/message. */

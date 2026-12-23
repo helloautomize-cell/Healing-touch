@@ -687,6 +687,9 @@ nav.main a[aria-current="page"]{background:var(--paper-2)}
 
 /* doctor profile */
 .dr-hero .wrap{grid-template-columns:.8fr 1.2fr;align-items:end}
+.dr-desig{margin-top:16px;display:flex;flex-direction:column;gap:6px;max-width:40em;padding-left:14px;border-left:3px solid var(--h-blue)}
+.dr-desig span:first-child{font-size:1rem;color:var(--ink-2);line-height:1.45}
+.dr-desig span:last-child{font-family:var(--display);font-size:clamp(19px,1.9vw,23px);line-height:1.25;color:var(--ink)}
 .dr-photo{position:relative;border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;aspect-ratio:4/5;background:var(--paper-2)}
 .dr-photo img{width:100%;height:100%;object-fit:cover}
 .dr-photo .ph-note{position:absolute;left:14px;bottom:14px;background:var(--confirm-bg);color:var(--confirm-ink);border-radius:999px;padding:4px 10px;font:500 12px var(--label)}

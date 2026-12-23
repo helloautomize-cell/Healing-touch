@@ -98,23 +98,34 @@ export const SITE = {
   },
 } as const;
 
+// Dr. Kanwaljeet Singh's standard designation (sent by the doctor, December 2026).
+// One wording, no variations, on every page, byline, schema node and llms.txt.
+export const KJS_CREDENTIALS =
+  "MS Gold Medalist (General Surgery), 3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow";
+export const KJS_DESIGNATION =
+  "Senior Consultant Gastrointestinal, Laparoscopic, General & Abdominal Cancer Surgeon";
+export const KJS_STANDARD = `${KJS_CREDENTIALS}, ${KJS_DESIGNATION}`;
+
 export const DOCTORS_FACTS = [
   {
     slug: "dr-kanwal-jeet-singh",
     id: "#dr-kanwal-jeet-singh",
-    name: "Dr. Kanwal Jeet Singh",
+    name: "Dr. Kanwaljeet Singh",
     unit: "Gut unit",
     unitColor: "#0A7CC2",
-    role: "General and laparoscopic surgeon, trained in surgical gastroenterology at SGPGIMS Lucknow.",
-    // Profile card wording (rendered without the "Senior residency" prefix below).
-    training: "Surgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000",
+    // Standard designation, exactly as Dr. Kanwaljeet Singh sent it (December 2026).
+    // Use these words everywhere; never reword, abbreviate or add titles.
+    credentials: KJS_CREDENTIALS,
+    designation: KJS_DESIGNATION,
+    role: `${KJS_STANDARD}.`,
+    training: "3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000",
     qualifications: [
-      "MS (General Surgery), DMC Ludhiana, 1994",
-      "Senior residency: surgical gastroenterology, SGPGIMS Lucknow, 1997 to 2000",
+      "MS Gold Medalist (General Surgery), DMC Ludhiana, 1994",
+      "3 Yr. Fellowship Gastrointestinal & Laparoscopic Surgery, SGPGIMS Lucknow, 1997 to 2000",
     ],
     registration: "27683 (1992)",
     reviewLine:
-      "Medically reviewed by Dr. Kanwal Jeet Singh, MS (General Surgery), Healing Touch Hospital, Jalandhar.",
+      `Medically reviewed by Dr. Kanwaljeet Singh, ${KJS_STANDARD}, Healing Touch Hospital, Jalandhar.`,
     specialtySchema: ["Surgical", "Gastroenterologic"],
     alumniOf: ["DMC Ludhiana", "SGPGIMS Lucknow"], // colleges named in qualifications
     languages: ["English", "Punjabi", "Hindi"],

@@ -9,7 +9,7 @@ import { Spot } from "@/components/illustrations";
 import { answersByDate } from "@/content/answers/data";
 
 const DOC_IMG = [
-  { name: "Dr. Kanwal Jeet Singh", src: "/images/doctors/dr-kanwal-jeet-singh.jpg", w: 1312, h: 1199 },
+  { name: "Dr. Kanwaljeet Singh", src: "/images/doctors/dr-kanwal-jeet-singh.jpg", w: 1312, h: 1199 },
   { name: "Dr. Nivedita Singh", src: "/images/doctors/dr-nivedita-singh.jpg", w: 1122, h: 1402 },
 ] as const;
 
@@ -38,7 +38,7 @@ Plain-language guides written and checked by our two doctors. They explain a con
 <div className="cov"><Spot k="gall" cls="spot" /></div><div className="bd">
 <span className="eyebrow">Gut unit · Guide</span><h2>Gallstones: when does surgery help?</h2><p className="muted" style={{ "margin": "0" }}>
 Most gallstones never cause trouble. Here is how to tell when they need treatment, and what the operation involves.
-              </p><div className="meta"><img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" width={1312} height={1199} /><span className="meta-text"><span>Dr. Kanwal Jeet Singh</span><span>6 min read · <time dateTime="2026-11">Nov 2026</time></span></span></div>
+              </p><div className="meta"><img src="/images/doctors/dr-kanwal-jeet-singh.jpg" alt="" width={1312} height={1199} /><span className="meta-text"><span>Dr. Kanwaljeet Singh</span><span>6 min read · <time dateTime="2026-11">Nov 2026</time></span></span></div>
             </div>
           </Link>
         </div>{" "}<div className="sec-head reveal rule-draw" style={{ "marginTop": "clamp(40px,5vw,64px)" }}>
