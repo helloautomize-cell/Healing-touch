@@ -130,7 +130,7 @@ export default function Hero() {
           <small>Two units</small>
           <b>Gut surgery</b> and <b>women's health</b>
         </div>
-        <div>
+        <div className="hf-docs">
           <small>Your doctors</small>MS Gold Medalist (General Surgery) · MD
         </div>
         <div className="hero-foot-side">

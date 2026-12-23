@@ -158,6 +158,7 @@ html.js .reveal.pre{opacity:.001;transform:translateY(14px)}
 .hero-foot-side{display:flex;align-items:center;justify-content:flex-end;gap:22px;justify-self:end;border-top:0;padding-top:0}
 .hero-foot small{display:block;font-family:var(--label);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 .hero-foot b{color:var(--ink);font-weight:600}
+.hero-foot .hf-docs{white-space:nowrap}
 .cue{justify-self:end;display:flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;min-height:48px}
 .cue span{width:1px;height:38px;background:var(--line);position:relative;overflow:hidden}
 .cue span::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--accent);animation:drip 2.2s ease-in-out infinite}
@@ -177,6 +178,7 @@ html.js .reveal.pre{opacity:.001;transform:translateY(14px)}
   .shot .lbl{display:none}
   .shot .segs button{width:36px;height:44px}
   .hero-foot{grid-template-columns:1fr 1fr;padding-bottom:8px}
+  .hero-foot .hf-docs{white-space:normal}
   .hero-foot .cue{display:none}
 }
 @media (max-width:520px){.hero-foot{grid-template-columns:1fr}}
