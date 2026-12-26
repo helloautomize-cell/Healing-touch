@@ -10,10 +10,12 @@ import pages7 from "./pages-7.json";
 import pages8 from "./pages-8.json";
 import pages9 from "./pages-9.json";
 import pages10 from "./pages-10.json";
+import pages11 from "./pages-11.json";
+import pages12 from "./pages-12.json";
 
 export type { Answer, AnswerBlock } from "./types";
 
-export const ANSWERS: Answer[] = [...pages1, ...pages2, ...pages3, ...pages4, ...pages5, ...pages6, ...pages7, ...pages8, ...pages9, ...pages10] as Answer[];
+export const ANSWERS: Answer[] = [...pages1, ...pages2, ...pages3, ...pages4, ...pages5, ...pages6, ...pages7, ...pages8, ...pages9, ...pages10, ...pages11, ...pages12] as Answer[];
 
 export function getAnswer(slug: string): Answer | undefined {
   return ANSWERS.find((a) => a.slug === slug);
