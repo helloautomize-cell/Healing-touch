@@ -9,7 +9,9 @@ import { NextResponse, type NextRequest } from "next/server";
 import { isIndexable } from "@/lib/indexing";
 import { SITE_URL } from "@/lib/seo/url";
 
-const GONE = /^\/(wp-content\/.*|wp-json(\/.*)?|xmlrpc\.php|feed(\/.*)?)$/;
+// css/ and js/ are the old site's theme folders; this build serves its own
+// files from /_next/, so those paths only ever 404.
+const GONE = /^\/(wp-content\/.*|wp-json(\/.*)?|xmlrpc\.php|feed(\/.*)?|css\/.*|js\/.*)$/;
 const CANON_HOST = new URL(SITE_URL).host;
 
 export function proxy(req: NextRequest) {

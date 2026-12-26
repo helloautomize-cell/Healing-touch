@@ -43,9 +43,9 @@ export async function GET() {
   const lines: string[] = [];
   lines.push(`# ${SITE.agency.credit} — ${SITE.agency.url}`);
   if (isIndexable && !preview) {
-    lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "");
+    lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", "");
     for (const bot of BOTS) {
-      lines.push(`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "");
+      lines.push(`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", "");
     }
   } else {
     lines.push("User-agent: *", "Disallow: /", "");
